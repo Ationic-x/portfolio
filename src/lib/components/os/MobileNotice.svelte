@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { ui } from '#lib/i18n/ui';
 	import { i18n } from '#lib/i18n/lang.svelte';
+	import { resolve } from '$app/paths';
 
 	const strings = $derived(ui[i18n.lang]);
 
@@ -43,7 +44,7 @@
 			</div>
 			<div class="actions">
 				<button class="btn" onclick={dismiss}>{strings.mobile.dismiss}</button>
-				<a class="btn btn-primary" href={`/web?lang=${i18n.lang}`}>
+				<a class="btn btn-primary" href={resolve(`/web?lang=${i18n.lang}`)}>
 					{strings.mobile.goWeb}
 				</a>
 			</div>

@@ -1,5 +1,6 @@
 import type { Lang } from '../i18n/lang.svelte';
 import { ui } from '../i18n/ui';
+import { staticUrl } from '#lib/paths';
 
 export type ProjectType = 'game' | 'tool' | 'web' | 'other';
 export type ProjectStatus = 'released' | 'inProgress' | 'onHold';
@@ -172,7 +173,7 @@ function build(p: Blueprint, lang: Lang): Project {
 		features: list(t, 'feat'),
 		tech: p.tech,
 		shots: p.shots.map((file, i) => ({
-			src: `/projects/${p.slug}/${file}`,
+			src: staticUrl(`/projects/${p.slug}/${file}`),
 			caption: t[`shot${i + 1}`] ?? ''
 		})),
 		links: p.hrefs.map((href, i) => ({ label: t['link' + (i + 1)], href }))

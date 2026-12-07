@@ -42,7 +42,7 @@
 		>
 			<img
 				class="photo"
-				src="/me.png"
+				src={staticUrl("/me.png")}
 				alt={strings.about.photo}
 				width="120"
 				height="160"
@@ -79,7 +79,7 @@
 			<span class="cv-note">{strings.about.cvNote}</span>
 			<a
 				class="btn"
-				href={i18n.lang === 'en' ? '/CV_EN.pdf' : '/CV_ES.pdf'}
+				href={i18n.lang === 'en' ? staticUrl('/CV_EN.pdf') : staticUrl('/CV_ES.pdf')}
 				download="CV - Ismael García.pdf">{strings.about.cvButton}</a
 			>
 		</div>
@@ -87,7 +87,7 @@
 
 {#if photo !== null}
 	<ShotViewer
-		shots={[{ src: '/me.png', caption: strings.about.photoCaption }]}
+		shots={[{ src: staticUrl('/me.png'), caption: strings.about.photoCaption }]}
 		start={photo}
 		onclose={closePhoto}
 	/>

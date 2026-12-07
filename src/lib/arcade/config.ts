@@ -1,5 +1,6 @@
 /** AT://arcade, every tunable of the game, so balance tweaks never touch the loop. */
 import type { EnemyKind } from './types';
+import { staticUrl } from '#lib/paths';
 
 /** Seconds of each normal wave (boss waves last until the boss dies). */
 export const SECONDS_PER_WAVE = 20;
@@ -126,7 +127,7 @@ export const STREAK_TEAR_MAX = 20;
 export const STREAK_TEAR_BIAS = 5;
 
 /** Music and sfx live in static/arcade with these names; a missing file stays silent. */
-export const AUDIO_DIR = '/arcade/';
+export const AUDIO_DIR = staticUrl('/arcade/');
 export const AUDIO_FILES = {
 	musica: 'musica.wav',
 	laser: 'laser.wav',

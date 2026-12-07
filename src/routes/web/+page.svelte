@@ -10,6 +10,7 @@
 	import { holdRepeat } from '#lib/os/scrollhold';
 	import { i18n, toggleLang } from '#lib/i18n/lang.svelte';
 	import { ui } from '#lib/i18n/ui';
+	import { staticUrl } from '#lib/paths';
 	import { resolve } from '$app/paths';
 	import CustomCursor from '#lib/components/os/CustomCursor.svelte';
 
@@ -214,7 +215,7 @@
 <div class="web-root" data-scheme={scheme} bind:this={scroller}>
 <header class="top">
 	<div class="bar">
-		<a class="brand" href="/web">{site.logo}<span> · {site.name}</span></a>
+		<a class="brand" href={resolve("/web")}>{site.logo}<span> · {site.name}</span></a>
 		<nav aria-label={strings.web.nav.about}>
 			<a href="#about-me">{strings.web.nav.about}</a>
 			<a href="#projects">{strings.web.nav.projects}</a>
@@ -239,7 +240,7 @@
 	<!-- Mode notice + way back to the OS (also lives in the footer) -->
 	<div class="modebar">
 		<p>{@html rich(strings.web.classicNote)}</p>
-		<a class="btn" href={`/?lang=${lang}`}>{strings.web.osMode}</a>
+		<a class="btn" href={resolve(`/?lang=${lang}`)}>{strings.web.osMode}</a>
 	</div>
 
 	<section id="about-me">
@@ -265,7 +266,7 @@
 			>
 				<img
 					class="photo"
-					src="/me.png"
+					src={staticUrl("/me.png")}
 					alt={strings.about.photo}
 					width="120"
 					height="160"
@@ -301,7 +302,7 @@
 			<span class="cv-note">{strings.about.cvNote}</span>
 			<a
 				class="btn"
-				href={lang === 'en' ? '/CV_EN.pdf' : '/CV_ES.pdf'}
+				href={lang === 'en' ? staticUrl('/CV_EN.pdf') : staticUrl('/CV_ES.pdf')}
 				download="CV - Ismael García.pdf">{strings.about.cvButton}</a
 			>
 		</div>
@@ -394,7 +395,7 @@
 <footer class="foot">
 	<div class="page foot-in">
 		<p>{site.notes}</p>
-		<a class="btn" href={`/?lang=${lang}`}>{strings.web.osMode}</a>
+		<a class="btn" href={resolve(`/?lang=${lang}`)}>{strings.web.osMode}</a>
 	</div>
 </footer>
 
@@ -435,7 +436,7 @@
 
 	{#if photoOpen}
 		<ShotViewer
-			shots={[{ src: '/me.png', caption: strings.about.photoCaption }]}
+			shots={[{ src: staticUrl('/me.png'), caption: strings.about.photoCaption }]}
 			start={0}
 			page
 			onclose={closePhoto}

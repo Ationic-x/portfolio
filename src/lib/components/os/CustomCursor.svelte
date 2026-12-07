@@ -46,6 +46,7 @@
   let estelasEl = $state<HTMLElement | undefined>();
 
   import { desktop } from "#lib/os/desktop.svelte";
+  import { staticUrl } from "#lib/paths";
 
   // /web passes its own pack (neon in dark mode) so it never touches the OS
   // config; in the OS the prop stays undefined and the configured pack rules
@@ -62,7 +63,7 @@
       const img = new Image();
       img.onload = () => (available[k] = true);
       img.onerror = () => (available[k] = false);
-      img.src = `/cursors/${pack}/${k}.cur`;
+      img.src = staticUrl(`/cursors/${pack}/${k}.cur`);
     }
   });
 
@@ -168,10 +169,10 @@
 
   const cursorUrl = $derived.by(() => {
     // kind's .cur in the active pack; fallbacks: pack arrow, then default pack
-    if (available[cursor] !== false) return `/cursors/${pack}/${cursor}.cur`;
+    if (available[cursor] !== false) return staticUrl(`/cursors/${pack}/${cursor}.cur`);
     return available["arrow"] === false
-      ? "/cursors/default/arrow.cur"
-      : `/cursors/${pack}/arrow.cur`;
+      ? staticUrl("/cursors/default/arrow.cur")
+      : staticUrl(`/cursors/${pack}/arrow.cur`);
   });
 
   const isCenteredCursorRight = $derived(

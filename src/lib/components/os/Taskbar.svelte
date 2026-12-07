@@ -5,6 +5,7 @@
 	import { site } from '#lib/data/site';
 	import { i18n, toggleLang } from '#lib/i18n/lang.svelte';
 	import { ui } from '#lib/i18n/ui';
+	import { resolve } from '$app/paths';
 	import { setVolume, volume } from '#lib/os/volume.svelte';
 
 	let menuOpen = $state(false);
@@ -100,7 +101,7 @@
 					{strings.context.displaySettings}
 				</button>
 				<!-- real link so the classic web mode is shareable (ctrl+click) -->
-				<a class="menu-item" role="menuitem" href={`/web?lang=${lang}`}>
+				<a class="menu-item" role="menuitem" href={resolve(`/web?lang=${lang}`)}>
 					<span class="tile" aria-hidden="true">🌐︎</span>
 					{strings.taskbar.webMode}
 				</a>
