@@ -10,6 +10,7 @@
 	import { holdRepeat } from '#lib/os/scrollhold';
 	import { i18n, toggleLang } from '#lib/i18n/lang.svelte';
 	import { ui } from '#lib/i18n/ui';
+	import { resolve } from '$app/paths';
 	import CustomCursor from '#lib/components/os/CustomCursor.svelte';
 
 	const lang = $derived(i18n.lang);

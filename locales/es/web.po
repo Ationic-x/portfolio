@@ -16,8 +16,8 @@ msgid "Contact"
 msgstr "Contacto"
 
 msgctxt "web.classicNote"
-msgid "You are on the classic web version — <b>no desktop, no windows</b>. The interactive mode (<a href=\"/?lang=en\">AT://OS</a>) is still there."
-msgstr "Estás en la versión web clásica — <b>sin escritorio ni ventanas</b>. El modo interactivo (<a href=\"/?lang=es\">AT://OS</a>) sigue disponible."
+msgid "You are on the classic web version — <b>no desktop, no windows</b>. The interactive mode (<a href=\"./?lang=en\">AT://OS</a>) is still there."
+msgstr "Estás en la versión web clásica — <b>sin escritorio ni ventanas</b>. El modo interactivo (<a href=\"./?lang=es\">AT://OS</a>) sigue disponible."
 
 msgctxt "web.osMode"
 msgid "OS mode ▸"

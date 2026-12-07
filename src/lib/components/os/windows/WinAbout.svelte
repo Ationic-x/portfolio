@@ -5,6 +5,7 @@
 	import { rich } from '#lib/i18n/rich';
 	import { i18n } from '#lib/i18n/lang.svelte';
 	import { ui } from '#lib/i18n/ui';
+	import { staticUrl } from '#lib/paths';
 	import { linkTerms } from '#lib/os/wiki';
 
 	const strings = $derived(ui[i18n.lang]);
