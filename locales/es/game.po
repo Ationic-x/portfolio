@@ -1,0 +1,72 @@
+# AT://OS — arcade (visor3d: rail shooter vectorial)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "game.hud.score"
+msgid "SCORE"
+msgstr "PUNTOS"
+
+msgctxt "game.hud.hi"
+msgid "HI"
+msgstr "RÉCORD"
+
+msgctxt "game.hud.shield"
+msgid "SHIELD"
+msgstr "ESCUDO"
+
+msgctxt "game.hud.wave"
+msgid "WAVE {n}"
+msgstr "OLEADA {n}"
+
+msgctxt "game.start.title"
+msgid "AT://ARCADE"
+msgstr "AT://ARCADE"
+
+msgctxt "game.start.subtitle"
+msgid "infinite vector rail shooter"
+msgstr "rail shooter vectorial infinito"
+
+msgctxt "game.start.controls"
+msgid "←→↑↓ move · SPACE fire · P pause · ESC exit"
+msgstr "←→↑↓ mover · ESPACIO disparar · P pausa · ESC salir"
+
+msgctxt "game.warning"
+msgid "WARNING"
+msgstr "¡ALERTA!"
+
+msgctxt "game.start.press"
+msgid "CLICK or SPACE to start"
+msgstr "CLIC o ESPACIO para empezar"
+
+msgctxt "game.paused"
+msgid "PAUSED — press P to resume"
+msgstr "PAUSA — pulsa P para seguir"
+
+msgctxt "game.over.title"
+msgid "GAME OVER"
+msgstr "GAME OVER"
+
+msgctxt "game.over.final"
+msgid "score {n}"
+msgstr "puntos {n}"
+
+msgctxt "game.over.best"
+msgid "best {n}"
+msgstr "récord {n}"
+
+msgctxt "game.over.newHi"
+msgid "NEW RECORD!"
+msgstr "¡NUEVO RÉCORD!"
+
+msgctxt "game.over.restart"
+msgid "RETRY ▸"
+msgstr "REINTENTAR ▸"
+
+msgctxt "game.victory.title"
+msgid "VICTORY!"
+msgstr "¡VICTORIA!"
+
+msgctxt "game.victory.sub"
+msgid "wave 100 crossed at the speed of light"
+msgstr "oleada 100 cruzada a la velocidad de la luz"

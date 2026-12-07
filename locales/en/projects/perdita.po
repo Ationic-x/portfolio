@@ -1,0 +1,48 @@
+# AT://OS — proyecto: Perdita (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.perdita.title"
+msgid "Perdita"
+msgstr ""
+
+msgctxt "proj.data.perdita.blurb"
+msgid "Porting to Windows and bug fixing in Perdita, the open source emulator of the Durango retro computer."
+msgstr ""
+
+msgctxt "proj.data.perdita.desc1"
+msgid "Durango is an open-hardware retro computer born in Almería, built around a 65C02 and 74-series logic, and Perdita is its emulator. When I came across the project I wanted to try it on my Windows machine and found that it would not compile, so I decided to fix it myself."
+msgstr ""
+
+msgctxt "proj.data.perdita.desc2"
+msgid "I adapted the project so it would compile and run on my machine and, along the way, I came across several minor bugs that I fixed. All the work ended up in a pull request to the official repository, with the idea that more people could try Durango on their system without going through the same trouble I did."
+msgstr ""
+
+msgctxt "proj.data.perdita.feat1"
+msgid "Adapting the project to compile and run on Windows."
+msgstr ""
+
+msgctxt "proj.data.perdita.feat2"
+msgid "Finding and fixing bugs during the process."
+msgstr ""
+
+msgctxt "proj.data.perdita.feat3"
+msgid "Pull request to the official Perdita repository."
+msgstr ""
+
+msgctxt "proj.data.perdita.link1"
+msgid "GitHub"
+msgstr ""
+
+msgctxt "proj.data.perdita.shot1"
+msgid "The emulator on Windows: loading witch.dux."
+msgstr ""
+
+msgctxt "proj.data.perdita.shot2"
+msgid "The emulator on Windows: loading pacman.bin."
+msgstr ""
+
+msgctxt "proj.data.perdita.shot3"
+msgid "The emulator on Windows: loading columns.dux."
+msgstr ""

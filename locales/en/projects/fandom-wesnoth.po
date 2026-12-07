@@ -1,0 +1,52 @@
+# AT://OS — proyecto: Fandom Wesnoth (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.fandom-wesnoth.title"
+msgid "Fandom Wesnoth"
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.blurb"
+msgid "Wiki about <i>The Battle For Wesnoth</i> on Fandom, with a total of 468 pages written, being my first contact with HTML, CSS and JavaScript."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.desc1"
+msgid "Before developing this Fandom I already contributed to others such as the Terraria one, but my passion for Wesnoth never faded. Wesnoth.org already had its official wiki, so my project was not born to answer a need, but out of the search for a space of my own with some creative freedom. And so my Wesnoth Fandom was born, being my first approach to HTML, CSS and, to a lesser extent, JavaScript (being limited by Fandom)."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.desc2"
+msgid "Today the site gathers 468 pages written in my own hand, with the growth of the website alongside me being noticeable: improving my writing, sprite editing, and handling Photoshop for various images and gifs. Much of the content is still improvable, in text and form, but after the merger of Fandom with Gamepedia a theme change was made, breaking my CSS and designs in the process, and my desire to continue with the website."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.feat1"
+msgid "468 pages published."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.feat2"
+msgid "First serious contact with HTML, CSS and JavaScript."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.feat3"
+msgid "Creation of GIFs, sprite editing and design in Photoshop."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.link1"
+msgid "fandom"
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.shot1"
+msgid "The wiki’s front page: header with the game’s shield and download links (current version, broken)."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.shot2"
+msgid "A faction page with tabs to jump between sides and lore panels (current version, broken)."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.shot3"
+msgid "Faction units: hovering over an unit opens its tooltip, the Necrofago (current version, broken)."
+msgstr ""
+
+msgctxt "proj.data.fandom-wesnoth.shot4"
+msgid "My admin profile: over ten thousand edits and 468 pages."
+msgstr ""

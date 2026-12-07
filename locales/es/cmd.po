@@ -1,0 +1,416 @@
+# AT://OS — terminal cmd.exe (banner, ayuda, respuestas)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "cmd.banner1"
+msgid "atOS [Version 0.9.0.2026]"
+msgstr "atOS [Versión 0.9.0.2026]"
+
+msgctxt "cmd.helpIntro1"
+msgid "For more information on a specific command, type HELP"
+msgstr "Para obtener más información sobre un comando específico, escriba HELP"
+
+msgctxt "cmd.helpIntro2"
+msgid "followed by the command name."
+msgstr "seguido del nombre del comando."
+
+msgctxt "cmd.helpCD"
+msgid "CD         Displays the name of or changes the current directory."
+msgstr "CD         Muestra el nombre del directorio o cambia de directorio."
+
+msgctxt "cmd.helpCLS"
+msgid "CLS        Clears the screen."
+msgstr "CLS        Limpia la pantalla."
+
+msgctxt "cmd.helpDIR"
+msgid "DIR        Displays a list of files and subdirectories. (/b: names only)"
+msgstr "DIR        Muestra una lista de archivos y subdirectorios. (/b: nombres)"
+
+msgctxt "cmd.helpECHO"
+msgid "ECHO       Displays messages. ECHO ON|OFF turns the echo on or off."
+msgstr "ECHO       Muestra mensajes. ECHO ON|OFF activa o silencia el eco."
+
+msgctxt "cmd.helpTYPE"
+msgid "TYPE       Displays the contents of a text file."
+msgstr "TYPE       Muestra el contenido de un archivo de texto."
+
+msgctxt "cmd.helpDEL"
+msgid "DEL        Sends a file to the recycle bin. DEL /F /S /Q deletes… a lot."
+msgstr "DEL        Envía un archivo a la papelera. DEL /F /S /Q borra… mucho."
+
+msgctxt "cmd.helpMKDIR"
+msgid "MKDIR|MD   Creates a directory. RMDIR|RD removes an empty one."
+msgstr "MKDIR|MD   Crea un directorio. RMDIR|RD quita uno vacío."
+
+msgctxt "cmd.helpREN"
+msgid "REN        Renames a file."
+msgstr "REN        Renombra un archivo."
+
+msgctxt "cmd.helpTREE"
+msgid "TREE       Displays the directory structure as a tree."
+msgstr "TREE       Muestra la estructura de directorios en árbol."
+
+msgctxt "cmd.helpSTART"
+msgid "START      Launches an app (start paint, start internet…)."
+msgstr "START      Inicia una app (start pintar, start internet…)."
+
+msgctxt "cmd.helpPING"
+msgid "PING       Pings a host."
+msgstr "PING       Hace ping a un host."
+
+msgctxt "cmd.helpIPCONFIG"
+msgid "IPCONFIG   Displays the network configuration."
+msgstr "IPCONFIG   Muestra la configuración de red."
+
+msgctxt "cmd.helpSYSTEMINFO"
+msgid "SYSTEMINFO Displays system information."
+msgstr "SYSTEMINFO Muestra información del sistema."
+
+msgctxt "cmd.helpTASKLIST"
+msgid "TASKLIST   Displays open processes."
+msgstr "TASKLIST   Muestra los procesos abiertos."
+
+msgctxt "cmd.helpDATE"
+msgid "DATE|TIME  Displays the date / the time."
+msgstr "DATE|TIME  Muestra la fecha / la hora."
+
+msgctxt "cmd.helpVOL"
+msgid "VOL        Displays the volume label."
+msgstr "VOL        Muestra la etiqueta del volumen."
+
+msgctxt "cmd.helpWHOAMI"
+msgid "WHOAMI     Displays the current user."
+msgstr "WHOAMI     Muestra el usuario actual."
+
+msgctxt "cmd.helpVER"
+msgid "VER        Displays the system version."
+msgstr "VER        Muestra la versión del sistema."
+
+msgctxt "cmd.helpEXIT"
+msgid "EXIT       Closes this window."
+msgstr "EXIT       Cierra esta ventana."
+
+msgctxt "cmd.helpDetailCD"
+msgid "CD [path] Displays the name of or changes the current directory. CD .. goes up one level, CD \\ goes to the root and CD Desktop opens the real desktop."
+msgstr "CD [ruta] Muestra el nombre del directorio o cambia de directorio. CD .. sube un nivel, CD \\ va a la raíz y CD Escritorio abre el escritorio real."
+
+msgctxt "cmd.helpDetailCLS"
+msgid "CLS Clears the screen."
+msgstr "CLS Limpia la pantalla."
+
+msgctxt "cmd.helpDetailCLEAR"
+msgid "CLEAR Clears the screen (alias of CLS)."
+msgstr "CLEAR Limpia la pantalla (alias de CLS)."
+
+msgctxt "cmd.helpDetailDIR"
+msgid "DIR [/B] Lists files and subdirectories of the current directory. /B shows names only."
+msgstr "DIR [/B] Lista archivos y subdirectorios del directorio actual. /B muestra solo los nombres."
+
+msgctxt "cmd.helpDetailECHO"
+msgid "ECHO [message] Displays a message. ECHO ON|OFF turns the echo on or off."
+msgstr "ECHO [mensaje] Muestra un mensaje. ECHO ON|OFF activa o silencia el eco."
+
+msgctxt "cmd.helpDetailTYPE"
+msgid "TYPE [file] Displays the contents of a text file."
+msgstr "TYPE [archivo] Muestra el contenido de un archivo de texto."
+
+msgctxt "cmd.helpDetailDEL"
+msgid "DEL [/F /S /Q] [file] Sends a file to the recycle bin. Inside Desktop it also works with the icons."
+msgstr "DEL [/F /S /Q] [archivo] Envía un archivo a la papelera de reciclaje. Dentro de Escritorio funciona también con los iconos."
+
+msgctxt "cmd.helpDetailERASE"
+msgid "ERASE Alias of DEL."
+msgstr "ERASE Alias de DEL."
+
+msgctxt "cmd.helpDetailMKDIR"
+msgid "MKDIR [name ...] Creates one or more directories."
+msgstr "MKDIR [nombre ...] Crea uno o varios directorios."
+
+msgctxt "cmd.helpDetailMD"
+msgid "MD [name ...] Alias of MKDIR."
+msgstr "MD [nombre ...] Alias de MKDIR."
+
+msgctxt "cmd.helpDetailRMDIR"
+msgid "RMDIR [name] Removes an empty directory."
+msgstr "RMDIR [nombre] Quita un directorio vacío."
+
+msgctxt "cmd.helpDetailRD"
+msgid "RD [name] Alias of RMDIR."
+msgstr "RD [nombre] Alias de RMDIR."
+
+msgctxt "cmd.helpDetailREN"
+msgid "REN [name] [new] Renames a file of the current directory."
+msgstr "REN [nombre] [nuevo] Renombra un archivo del directorio actual."
+
+msgctxt "cmd.helpDetailRENAME"
+msgid "RENAME [name] [new] Alias of REN."
+msgstr "RENAME [nombre] [nuevo] Alias de REN."
+
+msgctxt "cmd.helpDetailTREE"
+msgid "TREE Displays the directory structure as a tree."
+msgstr "TREE Muestra la estructura de directorios en árbol."
+
+msgctxt "cmd.helpDetailSTART"
+msgid "START [app] Launches an app: start paint, start internet, start recycle…"
+msgstr "START [app] Inicia una app: start pintar, start internet, start papelera…"
+
+msgctxt "cmd.helpDetailPING"
+msgid "PING [host] Pings a host and shows the response time."
+msgstr "PING [host] Hace ping a un host y muestra el tiempo de respuesta."
+
+msgctxt "cmd.helpDetailIPCONFIG"
+msgid "IPCONFIG Displays the computer's network configuration."
+msgstr "IPCONFIG Muestra la configuración de red del equipo."
+
+msgctxt "cmd.helpDetailSYSTEMINFO"
+msgid "SYSTEMINFO Displays full system information."
+msgstr "SYSTEMINFO Muestra información completa del sistema."
+
+msgctxt "cmd.helpDetailTASKLIST"
+msgid "TASKLIST Displays open processes (windows)."
+msgstr "TASKLIST Muestra los procesos (ventanas) abiertos."
+
+msgctxt "cmd.helpDetailDATE"
+msgid "DATE Displays the current date."
+msgstr "DATE Muestra la fecha actual."
+
+msgctxt "cmd.helpDetailTIME"
+msgid "TIME Displays the current time."
+msgstr "TIME Muestra la hora actual."
+
+msgctxt "cmd.helpDetailVOL"
+msgid "VOL Displays the volume label and serial number."
+msgstr "VOL Muestra la etiqueta y el número de serie del volumen."
+
+msgctxt "cmd.helpDetailWHOAMI"
+msgid "WHOAMI Displays the current user."
+msgstr "WHOAMI Muestra el usuario actual."
+
+msgctxt "cmd.helpDetailHOSTNAME"
+msgid "HOSTNAME Displays the computer name."
+msgstr "HOSTNAME Muestra el nombre del equipo."
+
+msgctxt "cmd.helpDetailVER"
+msgid "VER Displays the system version."
+msgstr "VER Muestra la versión del sistema."
+
+msgctxt "cmd.helpDetailEXIT"
+msgid "EXIT Closes this window."
+msgstr "EXIT Cierra esta ventana."
+
+msgctxt "cmd.helpDetailNone"
+msgid "This command is not supported by the help utility."
+msgstr "Este comando no es compatible con la ayuda."
+
+msgctxt "cmd.pathNotFound"
+msgid "The system cannot find the path specified."
+msgstr "El sistema no puede encontrar la ruta especificada."
+
+msgctxt "cmd.echoState"
+msgid "ECHO is {state}."
+msgstr "ECHO está {state}."
+
+msgctxt "cmd.echoOn"
+msgid "on"
+msgstr "activado"
+
+msgctxt "cmd.echoOff"
+msgid "off"
+msgstr "desactivado"
+
+msgctxt "cmd.volNoLabel"
+msgid " Volume in drive C has no label."
+msgstr " El volumen de la unidad C no tiene etiqueta."
+
+msgctxt "cmd.volSerial"
+msgid " Volume Serial Number is 20A8-D86A"
+msgstr " El número de serie del volumen es: 20A8-D86A"
+
+msgctxt "cmd.directoryOf"
+msgid " Directory of {path}"
+msgstr " Directorio de {path}"
+
+msgctxt "cmd.files"
+msgid "{n} file(s)"
+msgstr "{n} archivo(s)"
+
+msgctxt "cmd.dirs"
+msgid "{n} dir(s)"
+msgstr "{n} dir(s)"
+
+msgctxt "cmd.accessDenied"
+msgid "Access denied."
+msgstr "Acceso denegado."
+
+msgctxt "cmd.typeImage"
+msgid "(image: use the recycle bin to delete it)"
+msgstr "(imagen: usa la papelera para eliminarla)"
+
+msgctxt "cmd.typeEmpty"
+msgid "(empty)"
+msgstr "(vacío)"
+
+msgctxt "cmd.shortcutTo"
+msgid "(Shortcut: {id})"
+msgstr "(Acceso directo: {id})"
+
+msgctxt "cmd.desktopFull"
+msgid "The desktop is full."
+msgstr "El escritorio está lleno."
+
+msgctxt "cmd.noSuchFile"
+msgid "The system cannot find the file specified."
+msgstr "El sistema no puede encontrar el archivo especificado."
+
+msgctxt "cmd.delConfirm"
+msgid "Are you sure (Y/N)? Y"
+msgstr "¿Está seguro (S/N)? S"
+
+msgctxt "cmd.delSystem32"
+msgid "Deleting C:\\atOS\\System32..."
+msgstr "Eliminando C:\\atOS\\System32..."
+
+msgctxt "cmd.delDll"
+msgid "Deleting at-os.dll..."
+msgstr "Eliminando at-os.dll..."
+
+msgctxt "cmd.delUser"
+msgid "Deleting the user's files..."
+msgstr "Eliminando los archivos del usuario..."
+
+msgctxt "cmd.delDesktop"
+msgid "Deleting the desktop..."
+msgstr "Eliminando el escritorio..."
+
+msgctxt "cmd.delSystem"
+msgid "Deleting the system..."
+msgstr "Eliminando el sistema..."
+
+msgctxt "cmd.notFound"
+msgid "Could not find {target}"
+msgstr "No se encontró {target}"
+
+msgctxt "cmd.sentToTrash"
+msgid "The item has been sent to the recycle bin."
+msgstr "El elemento se ha enviado a la papelera de reciclaje."
+
+msgctxt "cmd.fileTrashed"
+msgid "The file has been sent to the recycle bin."
+msgstr "El archivo se ha enviado a la papelera de reciclaje."
+
+msgctxt "cmd.missingDirectory"
+msgid "Missing directory name."
+msgstr "Falta el nombre del directorio."
+
+msgctxt "cmd.alreadyExists"
+msgid "A subdirectory or file {name} already exists."
+msgstr "Ya existe un subdirectorio o archivo con el nombre {name}."
+
+msgctxt "cmd.dirNotEmpty"
+msgid "The directory is not empty."
+msgstr "El directorio no está vacío."
+
+msgctxt "cmd.noExist"
+msgid "Could not find {target}."
+msgstr "No se encontró {target}."
+
+msgctxt "cmd.renSyntax"
+msgid "The syntax of this command is: REN [name] [new name]"
+msgstr "La sintaxis de este comando es: REN [nombre] [nuevo nombre]"
+
+msgctxt "cmd.renPathSyntax"
+msgid "The syntax of this command is: REN [drive:][path] name1 name2"
+msgstr "La sintaxis de este comando es: REN [unidad:][ruta] nombre1 nombre2"
+
+msgctxt "cmd.fileExists"
+msgid "A file with that name already exists."
+msgstr "Ya existe un archivo con ese nombre."
+
+msgctxt "cmd.treeTitle"
+msgid "Directory path listing of {path}"
+msgstr "Listado de la ruta de carpetas de {path}"
+
+msgctxt "cmd.startNotOpen"
+msgid "Could not find \"{target}\". Try: paint, internet, recycle…"
+msgstr "No se encuentra \"{target}\". Prueba: pintar, internet, papelera…"
+
+msgctxt "cmd.pinging"
+msgid "Pinging {host} [185.199.108.153] with 32 bytes of data:"
+msgstr "Haciendo ping a {host} [185.199.108.153] con 32 bytes de datos:"
+
+msgctxt "cmd.pingReply"
+msgid "Reply from 185.199.108.153: bytes=32 time={ms}ms TTL=115"
+msgstr "Respuesta desde 185.199.108.153: bytes=32 tiempo={ms}ms TTL=115"
+
+msgctxt "cmd.ipconfigTitle"
+msgid "atOS IP Configuration"
+msgstr "Configuración IP de atOS"
+
+msgctxt "cmd.ipconfigAdapter"
+msgid "Ethernet adapter AT://Net:"
+msgstr "Adaptador Ethernet AT://Net:"
+
+msgctxt "cmd.ipconfigSuffix"
+msgid "   DNS Suffix . . . . . . . . . . . : at-net.local"
+msgstr "   Sufijo DNS específico para la conexión. . : at-net.local"
+
+msgctxt "cmd.ipconfigIP"
+msgid "   IPv4 Address . . . . . . . . . . : 192.168.1.42"
+msgstr "   Dirección IPv4. . . . . . . . . . . . . . : 192.168.1.42"
+
+msgctxt "cmd.ipconfigMask"
+msgid "   Subnet Mask . . . . . . . . . . . : 255.255.255.0"
+msgstr "   Máscara de subred . . . . . . . . . . . . : 255.255.255.0"
+
+msgctxt "cmd.ipconfigGateway"
+msgid "   Default Gateway . . . . . . . . . : 192.168.1.1"
+msgstr "   Puerta de enlace predeterminada . . . . . : 192.168.1.1"
+
+msgctxt "cmd.sysinfoHost"
+msgid "Host Name:                 ATIONIC-PC"
+msgstr "Nombre de host:             ATIONIC-PC"
+
+msgctxt "cmd.sysinfoOs"
+msgid "OS Name:                   AT://OS v0.9"
+msgstr "Sistema operativo:          AT://OS v0.9"
+
+msgctxt "cmd.sysinfoType"
+msgid "System Type:               vaporwave PC"
+msgstr "Tipo de sistema:            vaporwave PC"
+
+msgctxt "cmd.sysinfoMemory"
+msgid "Total Physical Memory:     64 MB of pixels"
+msgstr "Memoria física total:       64 MB de píxeles"
+
+msgctxt "cmd.sysinfoTimezone"
+msgid "Time Zone:                 Eternal Summer Time"
+msgstr "Zona horaria:               Hora del verano eterno"
+
+msgctxt "cmd.tasklistTitle"
+msgid "Image Name                   PID    Session"
+msgstr "Nombre de imagen       PID    Sesión"
+
+msgctxt "cmd.tasklistSep"
+msgid "===================== ====== ======="
+msgstr "===================== ====== ======="
+
+msgctxt "cmd.tasklistConsole"
+msgid "Console"
+msgstr "Consola"
+
+msgctxt "cmd.dateOutput"
+msgid "The current date is: {date}"
+msgstr "La fecha actual es: {date}"
+
+msgctxt "cmd.timeOutput"
+msgid "The current time is: {time}"
+msgstr "La hora actual es: {time}"
+
+msgctxt "cmd.readme"
+msgid "Welcome to AT://OS, Ationic's portfolio template. Everything you see is made with SvelteKit and Threlte."
+msgstr "Bienvenido a AT://OS, la plantilla-portfolio de Ationic. Todo lo que ves está hecho con SvelteKit y Threlte."
+
+msgctxt "cmd.aboutMe"
+msgid "Game programmer with a weakness for low-level programming"
+msgstr "Programador de juegos con debilidad por la programación de bajo nivel"

@@ -1,0 +1,211 @@
+/* Shared window widgets: chips, titles, groupboxes, dialogs,
+   placeholders and the encyclopedia links. */
+
+.chip {
+	display: inline-block;
+	font-family: var(--font-ui);
+	font-size: calc(10px * var(--font-scale));
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	padding: 3px 9px;
+	background: var(--panel);
+	box-shadow: var(--bevel-in);
+	border-radius: 3px;
+	color: var(--ink-soft);
+	white-space: nowrap;
+}
+
+.chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.eyebrow {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-family: var(--font-ui);
+	font-size: calc(11px * var(--font-scale));
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--blue);
+	margin-bottom: 0.9rem;
+}
+
+.eyebrow::before {
+	content: '';
+	width: 9px;
+	height: 9px;
+	flex: none;
+	background: var(--amber);
+	box-shadow: var(--bevel-out);
+}
+
+.display {
+	font-family: var(--font-display);
+	font-weight: 900;
+	letter-spacing: -0.02em;
+}
+
+h2.display {
+	font-size: calc(clamp(1.25rem, 2.6vw, 1.6rem) * var(--font-esc, 1));
+	margin-bottom: 1.2rem;
+}
+
+/* classic engraved line */
+hr.etch {
+	border: 0;
+	height: 0;
+	border-top: 1px solid var(--edge-shadow);
+	border-bottom: 1px solid var(--edge-light);
+	margin: 16px 0;
+}
+
+/* groupbox with a 95-style legend */
+.groupbox {
+	position: relative;
+	border: 1px solid var(--edge-shadow);
+	border-radius: 6px;
+	box-shadow: inset 1px 1px 0 var(--edge-light);
+	background: var(--surface);
+	padding: 20px 16px 16px;
+}
+
+.groupbox .gb-legend {
+	position: absolute;
+	top: -8px;
+	left: 12px;
+	background: linear-gradient(rgba(0, 0, 0, 0) 40%, var(--surface) 40%);
+	padding: 0 8px;
+	font-family: var(--font-ui);
+	font-size: calc(10px * var(--font-scale));
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--blue);
+	text-shadow: 2px 2px 2px var(--edge-light);
+}
+
+/* classic dialog (info/notice) */
+.dialog {
+	display: flex;
+	gap: 14px;
+	align-items: flex-start;
+	background: var(--paper);
+	border: 1px solid var(--edge-dark);
+	border-radius: 6px;
+	box-shadow: var(--bevel-out), 0 10px 22px -10px rgba(3, 14, 26, 0.4);
+	padding: 16px 18px;
+	margin: 10px;
+}
+
+.dicon {
+	flex: none;
+	width: 36px;
+	height: 36px;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	background: radial-gradient(circle at 35% 30%, #ffd66b, var(--amber) 60%, #c98d00);
+	border: 1px solid #a87b00;
+	box-shadow: var(--bevel-out);
+	color: #4a3300;
+	font-family: var(--font-ui);
+	font-weight: 900;
+	font-size: calc(16px * var(--font-scale));
+}
+
+.dicon.info {
+	background: radial-gradient(circle at 35% 30%, #9cc4ff, var(--blue) 60%, #1c4aa8);
+	border-color: #12327f;
+	color: #fff;
+}
+
+.dicon.ok {
+	background: radial-gradient(circle at 35% 30%, #7ee2a0, #2fae5d 60%, #177a3c);
+	border-color: #0f5c2c;
+	color: #fff;
+}
+
+/* the yellow warning exclamation */
+.dicon.warn {
+	background: radial-gradient(circle at 35% 30%, #ffe08a, var(--amber) 60%, #c98d00);
+	border-color: #a87b00;
+	color: #4a3300;
+}
+
+/* encyclopedia links inside window content: the titlebar's synthwave magenta */
+a.wiki-link {
+	color: #a21caf;
+	text-decoration: underline dotted;
+}
+
+.hint {
+	font-family: var(--font-mono);
+	font-size: calc(11px * var(--font-scale));
+	color: var(--ink-soft);
+	opacity: 0.85;
+}
+
+/* placeholder (media dialog) */
+.placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	width: 100%;
+	background: var(--paper);
+	box-shadow: var(--bevel-in);
+	border-radius: 4px;
+	color: var(--ink-soft);
+	text-align: left;
+	padding: 12px;
+}
+
+.placeholder .ph-ico {
+	flex: none;
+	width: 34px;
+	height: 34px;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	background: radial-gradient(circle at 35% 30%, #ffd66b, var(--amber) 60%, #c98d00);
+	border: 1px solid #a87b00;
+	box-shadow: var(--bevel-out);
+	color: #4a3300;
+	font-weight: 900;
+	font-size: calc(14px * var(--font-scale));
+}
+
+.placeholder strong {
+	display: block;
+	font-family: var(--font-ui);
+	font-size: calc(10.5px * var(--font-scale));
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--ink);
+}
+
+.placeholder .ph-hint {
+	display: block;
+	font-family: var(--font-mono);
+	font-size: calc(10px * var(--font-scale));
+	opacity: 0.7;
+}
+
+/* content grids */
+.grid-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+	gap: 1.3rem;
+}
+
+.groups {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+	gap: 1.2rem;
+}

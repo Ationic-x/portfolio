@@ -1,0 +1,13 @@
+/* AT://OS styles, entry point. The rules live in src/styles/,
+   one file per group, imported in cascade order. */
+
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/background.css';
+@import './styles/buttons.css';
+@import './styles/windows.css';
+@import './styles/widgets.css';
+@import './styles/controls.css';
+@import './styles/taskbar.css';
+@import './styles/reader.css';
+@import './styles/paint.css';

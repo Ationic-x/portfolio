@@ -1,0 +1,48 @@
+# AT://OS — proyecto: Perdita
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.perdita.title"
+msgid "Perdita"
+msgstr "Perdita"
+
+msgctxt "proj.data.perdita.blurb"
+msgid "Porting to Windows and bug fixing in Perdita, the open source emulator of the Durango retro computer."
+msgstr "Portabilidad a Windows y corrección de errores en Perdita, el emulador open source del ordenador retro Durango."
+
+msgctxt "proj.data.perdita.desc1"
+msgid "Durango is an open-hardware retro computer born in Almería, built around a 65C02 and 74-series logic, and Perdita is its emulator. When I came across the project I wanted to try it on my Windows machine and found that it would not compile, so I decided to fix it myself."
+msgstr "Durango es un ordenador retro de hardware abierto nacido en Almería, construido en torno a un 65C02 y lógica de la serie 74, y Perdita es su emulador. Al conocer el proyecto quise probarlo en mi Windows y me encontré con que no compilaba, así que decidí arreglarlo yo mismo."
+
+msgctxt "proj.data.perdita.desc2"
+msgid "I adapted the project so it would compile and run on my machine and, along the way, I came across several minor bugs that I fixed. All the work ended up in a pull request to the official repository, with the idea that more people could try Durango on their system without going through the same trouble I did."
+msgstr "Adapté el proyecto para que compilara y se ejecutara en mi máquina y, sobre la marcha, di con varios errores menores que corregí. Todo el trabajo acabó en un pull request en el repositorio oficial con la idea de que más gente pueda probar Durango en su sistema sin sufrir mis inconvenientes."
+
+msgctxt "proj.data.perdita.feat1"
+msgid "Adapting the project to compile and run on Windows."
+msgstr "Adaptación del proyecto para compilar y ejecutarse en Windows."
+
+msgctxt "proj.data.perdita.feat2"
+msgid "Finding and fixing bugs during the process."
+msgstr "Detección y corrección de errores durante el proceso."
+
+msgctxt "proj.data.perdita.feat3"
+msgid "Pull request to the official Perdita repository."
+msgstr "Pull request al repositorio oficial de Perdita."
+
+msgctxt "proj.data.perdita.link1"
+msgid "GitHub"
+msgstr "GitHub"
+
+msgctxt "proj.data.perdita.shot1"
+msgid "The emulator on Windows: loading witch.dux."
+msgstr "El emulador en Windows: cargando witch.dux."
+
+msgctxt "proj.data.perdita.shot2"
+msgid "The emulator on Windows: loading pacman.bin."
+msgstr "El emulador en Windows: cargando pacman.dux."
+
+msgctxt "proj.data.perdita.shot3"
+msgid "The emulator on Windows: loading columns.dux."
+msgstr "El emulador en Windows: cargando column.dux."

@@ -1,0 +1,148 @@
+# AT://OS — escritorio (comportamientos, avisos, papelera, archivos)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "desktop.full"
+msgid "Desktop full: delete some elements to make room"
+msgstr ""
+
+msgctxt "desktop.nameInUse"
+msgid "An item with that name already exists on the desktop: it was not restored"
+msgstr ""
+
+msgctxt "desktop.folderOpen"
+msgid "Close the folder window before doing that"
+msgstr ""
+
+msgctxt "desktop.pinned"
+msgid "This item cannot be moved or deleted from the desktop"
+msgstr ""
+
+msgctxt "desktop.promptText"
+msgid "Name of the text document"
+msgstr ""
+
+msgctxt "desktop.promptFolder"
+msgid "Name of the folder"
+msgstr ""
+
+msgctxt "desktop.promptDrawing"
+msgid "Name of the drawing"
+msgstr ""
+
+msgctxt "desktop.promptCreate"
+msgid "Create"
+msgstr ""
+
+msgctxt "desktop.promptCancel"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "desktop.promptDuplicate"
+msgid "That name is already in use. Choose another one."
+msgstr ""
+
+msgctxt "errors.accessDenied"
+msgid "Access denied"
+msgstr ""
+
+msgctxt "errors.permission"
+msgid "You need administrator permission to move items to this folder."
+msgstr ""
+
+msgctxt "trash.empty"
+msgid "The recycle bin is empty"
+msgstr ""
+
+msgctxt "trash.restore"
+msgid "restore"
+msgstr ""
+
+msgctxt "trash.elements"
+msgid "{n} item(s)"
+msgstr ""
+
+msgctxt "files.download"
+msgid "download"
+msgstr ""
+
+msgctxt "files.delete"
+msgid "delete"
+msgstr ""
+
+msgctxt "files.chars"
+msgid "characters"
+msgstr ""
+
+msgctxt "common.placeholder"
+msgid "placeholder · pending"
+msgstr ""
+
+msgctxt "pc.title"
+msgid "This PC"
+msgstr ""
+
+msgctxt "pc.drives"
+msgid "Drives"
+msgstr ""
+
+msgctxt "pc.driveSystem"
+msgid "System (AT://OS)"
+msgstr ""
+
+msgctxt "pc.driveData"
+msgid "Data (AT://Net)"
+msgstr ""
+
+msgctxt "pc.freeOf"
+msgid "{libre} free of {total}"
+msgstr ""
+
+msgctxt "pc.details"
+msgid "System details"
+msgstr ""
+
+msgctxt "pc.os"
+msgid "Operating system"
+msgstr ""
+
+msgctxt "pc.cpu"
+msgid "Processor"
+msgstr ""
+
+msgctxt "pc.memory"
+msgid "Installed memory"
+msgstr ""
+
+msgctxt "pc.kind"
+msgid "System type"
+msgstr ""
+
+msgctxt "pc.systemType"
+msgid "32-bit vaporwave"
+msgstr ""
+
+msgctxt "pc.graphics"
+msgid "Graphics"
+msgstr ""
+
+msgctxt "pc.screen"
+msgid "Display"
+msgstr ""
+
+msgctxt "pc.footer"
+msgid "System tip: do not drag This PC into the recycle bin. Seriously."
+msgstr ""
+
+msgctxt "folder.missing"
+msgid "This folder no longer exists."
+msgstr ""
+
+msgctxt "folder.empty"
+msgid "This folder is empty."
+msgstr ""
+
+msgctxt "folder.hint"
+msgid "Right-click to create, or drag desktop icons here."
+msgstr ""

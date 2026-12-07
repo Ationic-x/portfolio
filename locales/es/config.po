@@ -1,0 +1,104 @@
+
+msgctxt "config.title"
+msgid "Display settings"
+msgstr "Configuración de pantalla"
+
+msgctxt "config.sectionTheme"
+msgid "Theme"
+msgstr "Tema"
+
+msgctxt "config.themeSynth"
+msgid "Synthwave"
+msgstr "Synthwave"
+
+msgctxt "config.themeClassic"
+msgid "Classic 95"
+msgstr "Clásico 95"
+
+msgctxt "config.sectionPointer"
+msgid "Pointer"
+msgstr "Puntero"
+
+msgctxt "config.pointerPack"
+msgid "Cursor pack"
+msgstr "Pack de cursores"
+
+msgctxt "config.packClassic"
+msgid "Classic"
+msgstr "Clásico"
+
+msgctxt "config.pointerSize"
+msgid "Pointer size"
+msgstr "Tamaño de puntero"
+
+msgctxt "config.trailShow"
+msgid "Display pointer trail"
+msgstr "Mostrar rastro de puntero"
+
+msgctxt "config.trailLength"
+msgid "Trail length"
+msgstr "Longitud de la estela"
+
+msgctxt "config.trailOpacity"
+msgid "Trail opacity"
+msgstr "Opacidad de la estela"
+
+msgctxt "config.iconSize"
+msgid "Icon size"
+msgstr "Tamaño de iconos"
+
+msgctxt "config.fontNote"
+msgid "Font size"
+msgstr "Tamaño de fuente"
+
+msgctxt "config.sectionWallpaper"
+msgid "Wallpaper"
+msgstr "Fondo de pantalla"
+
+msgctxt "config.wallpaperDefault"
+msgid "Synthwave"
+msgstr "Synthwave"
+
+msgctxt "config.wallpaperImage"
+msgid "Use an image…"
+msgstr "Usar una imagen…"
+
+msgctxt "config.wallpaperFit"
+msgid "Image fit"
+msgstr "Ajuste de la imagen"
+
+msgctxt "config.wallpaperCustom"
+msgid "Custom wallpaper"
+msgstr "Fondo personalizado"
+
+msgctxt "config.wallpaperRemove"
+msgid "Remove image"
+msgstr "Quitar imagen"
+
+msgctxt "config.fitCover"
+msgid "Cover"
+msgstr "Cubrir pantalla"
+
+msgctxt "config.fitContain"
+msgid "Contain"
+msgstr "Contener (completa)"
+
+msgctxt "config.fitCenter"
+msgid "Centered"
+msgstr "Centrada"
+
+msgctxt "config.fitStretch"
+msgid "Stretch"
+msgstr "Estirar"
+
+msgctxt "config.fitTile"
+msgid "Tile"
+msgstr "Mosaico"
+
+msgctxt "config.apply"
+msgid "Apply"
+msgstr "Aplicar"
+
+msgctxt "config.revert"
+msgid "Revert"
+msgstr "Revertir"

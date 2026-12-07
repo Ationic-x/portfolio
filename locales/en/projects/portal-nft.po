@@ -1,0 +1,52 @@
+# AT://OS — proyecto: NFT Minting Portal (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.portal-nft.title"
+msgid "NFT Minting Portal"
+msgstr ""
+
+msgctxt "proj.data.portal-nft.blurb"
+msgid "A set of full-stack exercises and development, and NFT minting, developed during my internship at Apio S.R.L., using Node.js and Solidity."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.desc1"
+msgid "During my internship at Apio S.R.L., in Italy, I worked on a portal to mint tokens (NFT). It was one of my first approaches to Node and to modern JavaScript frameworks, and the project where I truly understood how NFTs and their minting work."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.desc2"
+msgid "Along the way I learned many tools: mongoose mail systems, MongoDB, Solidity and Hardhat in the contract layer, Docker, Tally and Pipedream, among others. I lived through the deployment of my portal and its functioning in production. The code is currently not public, since it was deployed and updated from the company’s private GitLab."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.feat1"
+msgid "NFT minting portal, from the contract interface."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.feat2"
+msgid "Node.js, MongoDB and mail system."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.feat3"
+msgid "Solidity and Hardhat for the contract layer."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.feat4"
+msgid "Docker, Pipedream and Tally as support tools."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.link1"
+msgid "github"
+msgstr ""
+
+msgctxt "proj.data.portal-nft.shot1"
+msgid "The minted NFT, “Apio Logo”, in the wallet’s collection on OpenSea."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.shot2"
+msgid "The transaction on Polygonscan (testnet): the NFT moves from the contract to the wallet."
+msgstr ""
+
+msgctxt "proj.data.portal-nft.shot3"
+msgid "The minting call in Postman: POST to /nfts/v0/mint with the API key in the header."
+msgstr ""

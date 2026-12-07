@@ -1,0 +1,44 @@
+# AT://OS — proyecto: Arkanoid
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.arkanoid.title"
+msgid "Arkanoid"
+msgstr "Arkanoid"
+
+msgctxt "proj.data.arkanoid.blurb"
+msgid "Personal version of Arkanoid developed in libGDX for Android, used as a testing ground instead of the usual exercise."
+msgstr "Versión personal de Arkanoid desarrollada en libGDX para Android, usada como campo de pruebas en vez del típico ejercicio."
+
+msgctxt "proj.data.arkanoid.desc1"
+msgid "Arkanoid is part of a series of apps that helped me learn to develop on Android, made up of an endless runner, a master-detail to generate Wesnoth units, a client that consumes a Firebase API to query Ragnarok Online mobs similar to RateMyServer… Out of all of them, I highlight Arkanoid, because it did not stop at modifying the XML to have a pretty app."
+msgstr "Arkanoid forma parte de una serie de apps que me sirvieron para aprender a desarrollar en Android, conformada por un endless runner, un master-detail para generar unidades de Wesnoth, un cliente que consume una API en Firebase para hacer consultas de mobs del Ragnarok Online similar a RateMyServer… De todas ellas, destaco Arkanoid, porque no se quedó en modificar los XML para tener una app bonita."
+
+msgctxt "proj.data.arkanoid.desc2"
+msgid "I highlight it because I used it as a testing ground, where tinkering with the draw buffer and other experiments gave chaotic results. Where I sought to understand beyond the basic concepts of the exercise."
+msgstr "La destaco porque la usé como un campo de pruebas, donde trastear con el buffer de dibujado y otras experiencias dieron resultados caóticos. Donde buscaba entender más allá de los conceptos básicos del ejercicio."
+
+msgctxt "proj.data.arkanoid.feat1"
+msgid "Arkanoid clone in libGDX for Android."
+msgstr "Clon de Arkanoid en libGDX para Android."
+
+msgctxt "proj.data.arkanoid.feat2"
+msgid "Experimentation beyond the basic controls."
+msgstr "Experimentación fuera de los controles básicos."
+
+msgctxt "proj.data.arkanoid.link1"
+msgid "github"
+msgstr "github"
+
+msgctxt "proj.data.arkanoid.shot1"
+msgid "“Dirty screen”: with the buffer left uncleared, the ball paints its whole trail."
+msgstr "«Dirty screen»: con el buffer sin limpiar, la bola pinta toda su estela."
+
+msgctxt "proj.data.arkanoid.shot2"
+msgid "“Bigger ball”: a test with a giant ball against the colored brick rows."
+msgstr "«Bigger ball»: una prueba con una bola gigante frente a los ladrillos de colores."
+
+msgctxt "proj.data.arkanoid.shot3"
+msgid "“Background colorful”: the level on a colored background instead of the usual black."
+msgstr "«Background colorful»: el escenario sobre un fondo de color en vez del negro habitual."

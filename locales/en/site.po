@@ -1,0 +1,16 @@
+# AT://OS — datos del sitio (contenido traducible del portfolio)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "site.role"
+msgid "Game Programmer & more"
+msgstr ""
+
+msgctxt "site.availability"
+msgid "Contact me if you are interested"
+msgstr ""
+
+msgctxt "site.notes"
+msgid "Made with ♡ by Ationic."
+msgstr ""

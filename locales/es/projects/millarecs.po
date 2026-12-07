@@ -1,0 +1,64 @@
+# AT://OS — proyecto: Millarecs
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.millarecs.title"
+msgid "Millarecs"
+msgstr "Millarecs"
+
+msgctxt "proj.data.millarecs.blurb"
+msgid "An ECS game engine written in Rust from scratch, with a stable core that depends only on the standard library."
+msgstr "Motor de videojuegos ECS escrito en Rust desde cero, con un núcleo estable que depende únicamente de la librería estándar."
+
+msgctxt "proj.data.millarecs.desc1"
+msgid "Millarecs started as an idea for a game built on the ECS paradigm and ended up evolving into the engine it is today. When I sat down to design the game I ran into a more basic question —what is an ECS and how does it work on the inside?— and answering it took a year of work on the project. I took modern engines like Bevy, EnTT and Flecs as references, with a dual goal: learn from the industry and experiment with the engine without it ceasing to be functional. Today the ECS has a stable core that uses only the Rust standard library, with macros as the sole exception."
+msgstr "Millarecs empezó con la idea de desarrollar un juego usando el paradigma ECS y acabó evolucionando al motor actual. Al plantear el juego me encontré con una pregunta más básica ¿qué es un ECS y cómo funciona por dentro?, y responderla me llevó un año de proyecto. Tomé como referente motores modernos como Bevy, EnTT y Flecs, con un objetivo dual, aprender de la industria y experimentar con el motor sin que dejara de ser funcional. Hoy el ECS cuenta con un núcleo estable que usa solo la librería estándar de Rust, con las macros como única excepción."
+
+msgctxt "proj.data.millarecs.desc2"
+msgid "Building it made me learn and dig deeper into low-level knowledge: sequential storage (LIFO, FIFO, swap-remove) and custom structures like sparse sets; paging, pointers and memory management; synchronization and parallelism, tied to the study of cases like data races and the ABA problem; RAII-style safety; and learning how to use and make the most of macros in Rust."
+msgstr "Construirlo me hizo aprender y profundizar en conocimiento de bajo nivel: almacenamiento secuencial (LIFO, FIFO, swap-remove) y estructuras a medida como los sparse sets; paginación, punteros y tratamiento de memoria; sincronización y paralelismo, ligados al estudio de casos como la carrera de datos y el problema ABA; seguridad tipo RAII; y el aprendizaje de cómo usar y aprovechar las macros en Rust."
+
+msgctxt "proj.data.millarecs.desc3"
+msgid "The project is still growing, aiming at a graphics engine built on WGPU, a physics engine and a range of improvements such as hysteresis, hierarchies, serialization or deeper research into fragmented archetypes."
+msgstr "Actualmente el proyecto sigue en crecimiento, apuntando a la implementación de un motor gráfico apoyado en WGPU, un motor de físicas y aplicar diversas mejoras como la histéresis, jerarquías, serialización o investigación más profunda de los arquetipos fragmentados."
+
+msgctxt "proj.data.millarecs.feat1"
+msgid "Stable core after a year, using only the Rust standard library."
+msgstr "Núcleo estable tras un año, usando solo la librería estándar de Rust."
+
+msgctxt "proj.data.millarecs.feat2"
+msgid "Sequential storage (LIFO, FIFO, swap-remove) and sparse sets."
+msgstr "Almacenamiento secuencial (LIFO, FIFO, swap-remove) y sparse sets."
+
+msgctxt "proj.data.millarecs.feat3"
+msgid "Archetype logic, queries and paging."
+msgstr "Lógica de arquetipos, query y paginación."
+
+msgctxt "proj.data.millarecs.feat4"
+msgid "Synchronization and parallelism, data races, the ABA problem and RAII."
+msgstr "Sincronización y paralelismo, carreras de datos, problema ABA y RAII."
+
+msgctxt "proj.data.millarecs.feat5"
+msgid "Design and implementation of macros in Rust."
+msgstr "Diseño e implementación de macros en Rust."
+
+msgctxt "proj.data.millarecs.link1"
+msgid "github"
+msgstr "github"
+
+msgctxt "proj.data.millarecs.shot1"
+msgid "The engine’s logo: the icon is a simplification of an oculated bowl from Los Millares."
+msgstr "Logotipo del motor: el icono es una simplificación de un cuenco oculado en Los Millares."
+
+msgctxt "proj.data.millarecs.shot2"
+msgid "Bullet hell bench: basic example of a bullet hell style videogame."
+msgstr "Bench «bullet hell»: ejemplo básico de un videojuego tipo bullet hell."
+
+msgctxt "proj.data.millarecs.shot3"
+msgid "Boids bench with parallel queries: 2160 entities on the multi-threaded executor."
+msgstr "Bench de boids con queries paralelas: 2160 entidades sobre el ejecutor multihilo."
+
+msgctxt "proj.data.millarecs.shot4"
+msgid "Particles bench: 4.5 million live particles with a stable 80 FPS."
+msgstr "Bench de particulas: 4,5 millones de partículas vivas con 80 FPS estables."

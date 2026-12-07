@@ -1,0 +1,31 @@
+/* 56k modem paint: paper covers driven by #lib/os/paint.ts (WikiArticle
+   articles, per-image scans and the blog posts). JS sets the geometry;
+   no visible edge line: the sweep shows as content appearing. */
+
+.paint-cover {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	height: 100%;
+	background: #f4ecd8;
+	z-index: 4;
+	pointer-events: none;
+}
+
+/* per-image scan wrapper: exists only while that image paints itself */
+.img-scan {
+	display: inline-block;
+	position: relative;
+	max-width: 100%;
+	line-height: 0;
+}
+
+.img-scan-cover {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	background: #f4ecd8;
+	pointer-events: none;
+}

@@ -1,0 +1,81 @@
+/* Buttons: bevel-edged 95 buttons with a Vista/Aero glossy primary. */
+
+.btn {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 8px 16px;
+	border-radius: 4px;
+	border: 1px solid var(--edge-dark);
+	background: var(--surface);
+	box-shadow: var(--bevel-out);
+	font-family: var(--font-ui);
+	font-size: calc(11.5px * var(--font-scale));
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--ink);
+	text-decoration: none;
+	overflow: hidden;
+	transition: background 0.12s ease, filter 0.12s ease;
+}
+
+.btn:hover {
+	text-decoration: none;
+	background: var(--panel);
+}
+
+.btn:active {
+	box-shadow: var(--bevel-in);
+	transform: translateY(1px);
+}
+
+.btn[aria-pressed='true'] {
+	box-shadow: var(--bevel-in);
+	color: var(--blue);
+	background: var(--panel);
+	transform: translateY(1px);
+}
+
+.btn-primary {
+	background: linear-gradient(180deg, #5595f2, var(--blue) 45%, #1e4fb4);
+	border-color: #12327f;
+	color: #fff;
+	text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Vista/Aero-style top glossy shine */
+.btn-primary::before {
+	content: '';
+	position: absolute;
+	inset: 1px 1px auto 1px;
+	height: 45%;
+	border-radius: 3px 3px 0 0;
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.06));
+	pointer-events: none;
+}
+
+.btn-primary:hover {
+	filter: brightness(1.08);
+	background: linear-gradient(180deg, #5595f2, var(--blue) 45%, #1e4fb4);
+}
+
+/* disabled: dimmed and puffed, no hover nor gloss */
+.btn:disabled {
+	pointer-events: none;
+	color: var(--ink-soft);
+	background: var(--surface);
+	border-color: var(--edge-shadow);
+	box-shadow: var(--bevel-out);
+	filter: grayscale(1) opacity(0.72);
+	text-shadow: none;
+}
+
+.btn-primary:disabled {
+	border-color: var(--edge-shadow);
+}
+
+.btn-primary:disabled::before {
+	display: none;
+}

@@ -1,0 +1,157 @@
+# AT://OS — proyectos: etiquetas comunes y README
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.see"
+msgid "view:"
+msgstr ""
+
+msgctxt "proj.byState"
+msgid "status:"
+msgstr ""
+
+msgctxt "proj.all"
+msgid "All"
+msgstr ""
+
+msgctxt "proj.games"
+msgid "Games"
+msgstr ""
+
+msgctxt "proj.tools"
+msgid "Tools"
+msgstr ""
+
+msgctxt "proj.web"
+msgid "Web"
+msgstr ""
+
+msgctxt "proj.other"
+msgid "Other"
+msgstr ""
+
+msgctxt "proj.empty"
+msgid "Nothing here (yet)."
+msgstr ""
+
+msgctxt "proj.shot"
+msgid "screenshot — {name}"
+msgstr ""
+
+msgctxt "proj.shotPrev"
+msgid "Previous image"
+msgstr ""
+
+msgctxt "proj.shotNext"
+msgid "Next image"
+msgstr ""
+
+msgctxt "proj.features"
+msgid "Features"
+msgstr ""
+
+msgctxt "proj.tech"
+msgid "Technologies"
+msgstr ""
+
+msgctxt "proj.shots"
+msgid "Images"
+msgstr ""
+
+msgctxt "proj.pathDir"
+msgid "projects"
+msgstr ""
+
+msgctxt "proj.type.game"
+msgid "game"
+msgstr ""
+
+msgctxt "proj.type.tool"
+msgid "tool"
+msgstr ""
+
+msgctxt "proj.type.web"
+msgid "web"
+msgstr ""
+
+msgctxt "proj.type.other"
+msgid "other"
+msgstr ""
+
+msgctxt "proj.status.released"
+msgid "Completed"
+msgstr ""
+
+msgctxt "proj.status.inProgress"
+msgid "In progress"
+msgstr ""
+
+msgctxt "proj.status.onHold"
+msgid "On hold"
+msgstr ""
+
+msgctxt "readme.projects"
+msgid "View projects ▸"
+msgstr ""
+
+msgctxt "readme.contact"
+msgid "Contact"
+msgstr ""
+
+msgctxt "readme.viewer"
+msgid "AT://Arcade"
+msgstr ""
+
+msgctxt "readme.title"
+msgid "Welcome to AT://OS"
+msgstr ""
+
+msgctxt "readme.intro"
+msgid "This desktop is the portfolio: every window is real. Open, move, minimize and close them just like in a classic operating system. Quick guide:"
+msgstr ""
+
+msgctxt "readme.g1t"
+msgid "The desktop"
+msgstr ""
+
+msgctxt "readme.g1b"
+msgid "Double-click an icon to open its window; drag it to rearrange them. Right-click the desktop to create documents and folders, tidy the icons or shut the machine down."
+msgstr ""
+
+msgctxt "readme.g2t"
+msgid "The projects"
+msgstr ""
+
+msgctxt "readme.g2b"
+msgid "The Projects folder gathers my projects: filter them by type or status and click a card to read it in full inside its own window."
+msgstr ""
+
+msgctxt "readme.g3t"
+msgid "AT://arcade"
+msgstr ""
+
+msgctxt "readme.g3b"
+msgid "The arcade.exe icon opens a playable vector rail shooter (arrows and space) plus the bestiary with every ship and boss in 3D."
+msgstr ""
+
+msgctxt "readme.g4t"
+msgid "The encyclopedia"
+msgstr ""
+
+msgctxt "readme.g4b"
+msgid "Inside the texts, the technical terms link to the internet window's encyclopedia: search, an A to Z index and real articles served at 56.6 kbps."
+msgstr ""
+
+msgctxt "readme.g5t"
+msgid "Settings and more"
+msgstr ""
+
+msgctxt "readme.g5b"
+msgid "In Display settings change the theme (Synthwave or Classic 95), the cursor and its trail, the icon and font sizes or the wallpaper. Small screen? The Start menu leads to the classic web version."
+msgstr ""
+
+msgctxt "readme.buttonsHint"
+msgid "Shortcuts to get you started:"
+msgstr ""
+

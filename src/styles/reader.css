@@ -1,0 +1,22 @@
+/* Reading column: the scroller fills the whole window so the wheel
+   works on the dead zones beside the column, and .reader-col only
+   caps and centers the content. ReadingColumn.svelte is the usual
+   entry point; scrollers that need their own root (e.g. browser
+   pages with use: actions) take these classes directly.
+   The window frame padding (--reader-frame) lives INSIDE the
+   scroller: the wheel works over those strips too, bottom included. */
+
+.reader {
+	height: 100%;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	padding: var(--reader-frame, 20px);
+	padding-right: Calc(var(--reader-frame, 20px) * 1.5);
+}
+
+.reader-col {
+	max-width: var(--reader-max, 980px);
+	margin-inline: auto;
+	width: 100%;
+	padding: var(--reader-pad, 0);
+}

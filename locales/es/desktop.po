@@ -1,0 +1,148 @@
+# AT://OS — escritorio (comportamientos, avisos, papelera, archivos)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "desktop.full"
+msgid "Desktop full: delete some elements to make room"
+msgstr "Escritorio lleno: elimina elementos para hacer sitio"
+
+msgctxt "desktop.nameInUse"
+msgid "An item with that name already exists on the desktop: it was not restored"
+msgstr "Ya existe un elemento con ese nombre en el escritorio: no se restauró"
+
+msgctxt "desktop.folderOpen"
+msgid "Close the folder window before doing that"
+msgstr "Cierra la ventana de la carpeta antes de hacer esa acción"
+
+msgctxt "desktop.pinned"
+msgid "This item cannot be moved or deleted from the desktop"
+msgstr "Este elemento no puede ser movido o eliminado del escritorio"
+
+msgctxt "desktop.promptText"
+msgid "Name of the text document"
+msgstr "Nombre del documento de texto"
+
+msgctxt "desktop.promptFolder"
+msgid "Name of the folder"
+msgstr "Nombre de la carpeta"
+
+msgctxt "desktop.promptDrawing"
+msgid "Name of the drawing"
+msgstr "Nombre del dibujo"
+
+msgctxt "desktop.promptCreate"
+msgid "Create"
+msgstr "Crear"
+
+msgctxt "desktop.promptCancel"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "desktop.promptDuplicate"
+msgid "That name is already in use. Choose another one."
+msgstr "Ese nombre ya está en uso. Elige otro."
+
+msgctxt "errors.accessDenied"
+msgid "Access denied"
+msgstr "Acceso denegado"
+
+msgctxt "errors.permission"
+msgid "You need administrator permission to move items to this folder."
+msgstr "No tienes permiso de administrador para mover elementos a esta carpeta."
+
+msgctxt "trash.empty"
+msgid "The recycle bin is empty"
+msgstr "La papelera está vacía"
+
+msgctxt "trash.restore"
+msgid "restore"
+msgstr "restaurar"
+
+msgctxt "trash.elements"
+msgid "{n} item(s)"
+msgstr "{n} elemento(s)"
+
+msgctxt "files.download"
+msgid "download"
+msgstr "descargar"
+
+msgctxt "files.delete"
+msgid "delete"
+msgstr "eliminar"
+
+msgctxt "files.chars"
+msgid "characters"
+msgstr "caracteres"
+
+msgctxt "common.placeholder"
+msgid "placeholder · pending"
+msgstr "placeholder · pendiente"
+
+msgctxt "pc.title"
+msgid "This PC"
+msgstr "Este equipo"
+
+msgctxt "pc.drives"
+msgid "Drives"
+msgstr "Unidades"
+
+msgctxt "pc.driveSystem"
+msgid "System (AT://OS)"
+msgstr "Sistema (AT://OS)"
+
+msgctxt "pc.driveData"
+msgid "Data (AT://Net)"
+msgstr "Datos (AT://Net)"
+
+msgctxt "pc.freeOf"
+msgid "{libre} free of {total}"
+msgstr "{libre} libres de {total}"
+
+msgctxt "pc.details"
+msgid "System details"
+msgstr "Detalles del sistema"
+
+msgctxt "pc.os"
+msgid "Operating system"
+msgstr "Sistema operativo"
+
+msgctxt "pc.cpu"
+msgid "Processor"
+msgstr "Procesador"
+
+msgctxt "pc.memory"
+msgid "Installed memory"
+msgstr "Memoria instalada"
+
+msgctxt "pc.kind"
+msgid "System type"
+msgstr "Tipo de sistema"
+
+msgctxt "pc.systemType"
+msgid "32-bit vaporwave"
+msgstr "Vaporwave de 32 bits"
+
+msgctxt "pc.graphics"
+msgid "Graphics"
+msgstr "Gráficos"
+
+msgctxt "pc.screen"
+msgid "Display"
+msgstr "Pantalla"
+
+msgctxt "pc.footer"
+msgid "System tip: do not drag This PC into the recycle bin. Seriously."
+msgstr "Consejo del sistema: no arrastres este equipo a la papelera. En serio."
+
+msgctxt "folder.missing"
+msgid "This folder no longer exists."
+msgstr "Esta carpeta ya no existe."
+
+msgctxt "folder.empty"
+msgid "This folder is empty."
+msgstr "Esta carpeta está vacía."
+
+msgctxt "folder.hint"
+msgid "Right-click to create, or drag desktop icons here."
+msgstr "Clic derecho para crear, o arrastra iconos del escritorio hasta aquí."

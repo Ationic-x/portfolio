@@ -1,0 +1,43 @@
+/* Backgrounds: synthwave body gradient, CRT scanlines, and the
+   classic /web mode that turns all of it off. */
+
+body {
+	background:
+		radial-gradient(1100px 560px at 78% -8%, rgba(127, 216, 255, 0.2), transparent 62%),
+		linear-gradient(180deg, #12082e 0%, #3b0f6e 45%, #8b1e8f 72%, #ff9e64 100%);
+}
+
+body[data-theme='classic'] {
+	background: #008080;
+}
+
+/* very subtle CRT scanlines over the whole system */
+body::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+	z-index: 2000;
+	pointer-events: none;
+	background: repeating-linear-gradient(0deg, rgba(6, 20, 28, 0.055) 0 1px, transparent 1px 3px);
+}
+
+/* classic /web mode: covers the whole viewport, so the OS background
+   never shows and the native cursor/scrollbars/selection come back.
+   :has works over the prerendered HTML without waiting for hydration */
+body:has(.web-root)::before {
+	content: none;
+}
+
+.web-root {
+	position: fixed;
+	inset: 0;
+	overflow-x: hidden;
+	overflow-y: auto;
+	background: linear-gradient(180deg, #ece9e1, #e0dcd2);
+}
+
+.web-root,
+.web-root * {
+	user-select: text !important;
+	-webkit-user-select: text !important;
+}

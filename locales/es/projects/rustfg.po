@@ -1,0 +1,52 @@
+# AT://OS — proyecto: RustFG
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.rustfg.title"
+msgid "RustFG"
+msgstr "RustFG"
+
+msgctxt "proj.data.rustfg.blurb"
+msgid "Fighting game in Rust compatible with M.U.G.E.N content, developed as my final degree project in a span of three months (two months of actual programming)."
+msgstr "Juego de lucha en Rust compatible con contenido de M.U.G.E.N, desarrollado como trabajo de fin de grado en un lapso de tres meses (dos meses efectivos de programación)."
+
+msgctxt "proj.data.rustfg.desc1"
+msgid "RustFG is a fighting game that uses Ikemen GO as a reference, seeking with it to be modular and expandable with M.U.G.E.N content. Its development covers the game itself, design and flow diagrams, a presentation and its subsequent defense, while doing my internship in parallel."
+msgstr "RustFG es un juego de lucha que usa como referencia Ikemen GO buscando con ello ser modular y ampliable con el contenido de M.U.G.E.N. Su desarrollo está compuesto del juego en sí mismo, diagramas de diseño y flujo, una presentación y su posterior defensa, mientras realizaba en paralelo las prácticas."
+
+msgctxt "proj.data.rustfg.desc2"
+msgid "RustFG was my first serious contact with Rust, and above all with a somewhat unfamiliar framework: Piston. Every obstacle and advance was a lesson: lifetimes, synchronization with Mutex, sRGB palette issues, unit tests and, above all, a reader for M.U.G.E.N’s proprietary formats (sprites, animations and palettes)."
+msgstr "RustFG fue mi primer contacto serio con Rust, y sobre todo con un framework algo desconocido: Piston. Cada obstáculo y avance supuso un aprendizaje: los lifetimes, la sincronización con Mutex, los problemas de paletas sRGB, las pruebas unitarias y, sobre todo, un lector para los formatos propietarios de M.U.G.E.N (sprites, animaciones y paletas)."
+
+msgctxt "proj.data.rustfg.feat1"
+msgid "Reader for M.U.G.E.N formats: sprites, animations and palettes."
+msgstr "Lector de los formatos de M.U.G.E.N: sprites, animaciones y paletas."
+
+msgctxt "proj.data.rustfg.feat2"
+msgid "In search of a modular system, inspired by Ikemen GO."
+msgstr "Búsqueda de un sistema modular, inspirado en Ikemen GO."
+
+msgctxt "proj.data.rustfg.feat3"
+msgid "Lifetimes, Mutex, command buffer, interfaces and error handling in a first serious project with Rust."
+msgstr "Lifetimes, Mutex, buffer de comandos, interfaces y control de errores en un primer proyecto serio con Rust."
+
+msgctxt "proj.data.rustfg.feat4"
+msgid "Final degree project with presentation, defense and design and flow diagrams."
+msgstr "Trabajo de fin de grado con presentación, defensa y diagramas de diseño y flujo."
+
+msgctxt "proj.data.rustfg.link1"
+msgid "github"
+msgstr "github"
+
+msgctxt "proj.data.rustfg.shot1"
+msgid "The game’s main menu"
+msgstr "El menú de principal del juego"
+
+msgctxt "proj.data.rustfg.shot2"
+msgid "Character and palette select with M.U.G.E.N content: Kung Fu Man (kfm)."
+msgstr "Selección de personaje y paleta con contenido de M.U.G.E.N: Kung Fu Man (kfm)."
+
+msgctxt "proj.data.rustfg.shot3"
+msgid "A fight: in the scene, we can see the player one executing a special skill"
+msgstr "Una pelea: en la escena, podemos ver al jugador uno ejecutando una habilidad especial"

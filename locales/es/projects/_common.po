@@ -1,0 +1,157 @@
+# AT://OS — proyectos: etiquetas comunes y README
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.see"
+msgid "view:"
+msgstr "ver:"
+
+msgctxt "proj.byState"
+msgid "status:"
+msgstr "estado:"
+
+msgctxt "proj.all"
+msgid "All"
+msgstr "Todos"
+
+msgctxt "proj.games"
+msgid "Games"
+msgstr "Juegos"
+
+msgctxt "proj.tools"
+msgid "Tools"
+msgstr "Herramientas"
+
+msgctxt "proj.web"
+msgid "Web"
+msgstr "Web"
+
+msgctxt "proj.other"
+msgid "Other"
+msgstr "Otro"
+
+msgctxt "proj.empty"
+msgid "Nothing here (yet)."
+msgstr "Nada por aquí (todavía)."
+
+msgctxt "proj.shot"
+msgid "screenshot — {name}"
+msgstr "captura — {name}"
+
+msgctxt "proj.shotPrev"
+msgid "Previous image"
+msgstr "Imagen anterior"
+
+msgctxt "proj.shotNext"
+msgid "Next image"
+msgstr "Imagen siguiente"
+
+msgctxt "proj.features"
+msgid "Features"
+msgstr "Características"
+
+msgctxt "proj.tech"
+msgid "Technologies"
+msgstr "Tecnologías"
+
+msgctxt "proj.shots"
+msgid "Images"
+msgstr "Imágenes"
+
+msgctxt "proj.pathDir"
+msgid "projects"
+msgstr "proyectos"
+
+msgctxt "proj.type.game"
+msgid "game"
+msgstr "juego"
+
+msgctxt "proj.type.tool"
+msgid "tool"
+msgstr "herramienta"
+
+msgctxt "proj.type.web"
+msgid "web"
+msgstr "web"
+
+msgctxt "proj.type.other"
+msgid "other"
+msgstr "otro"
+
+msgctxt "proj.status.released"
+msgid "Completed"
+msgstr "Finalizado"
+
+msgctxt "proj.status.inProgress"
+msgid "In progress"
+msgstr "En proceso"
+
+msgctxt "proj.status.onHold"
+msgid "On hold"
+msgstr "En pausa"
+
+msgctxt "readme.projects"
+msgid "View projects ▸"
+msgstr "Ver proyectos ▸"
+
+msgctxt "readme.contact"
+msgid "Contact"
+msgstr "Contactar"
+
+msgctxt "readme.viewer"
+msgid "AT://Arcade"
+msgstr "AT://Arcade"
+
+msgctxt "readme.title"
+msgid "Welcome to AT://OS"
+msgstr "Bienvenido a AT://OS"
+
+msgctxt "readme.intro"
+msgid "This desktop is the portfolio: every window is real. Open, move, minimize and close them just like in a classic operating system. Quick guide:"
+msgstr "Este escritorio es el portfolio: cada ventana es real. Ábrelas, muévelas, minimízalas y ciérralas como en un sistema operativo clásico. Guía rápida:"
+
+msgctxt "readme.g1t"
+msgid "The desktop"
+msgstr "El escritorio"
+
+msgctxt "readme.g1b"
+msgid "Double-click an icon to open its window; drag it to rearrange them. Right-click the desktop to create documents and folders, tidy the icons or shut the machine down."
+msgstr "Doble clic sobre un icono para abrir su ventana; arrástralo para reordenarlos. Clic derecho en el escritorio para crear documentos y carpetas, ordenar los iconos o apagar el equipo."
+
+msgctxt "readme.g2t"
+msgid "The projects"
+msgstr "Los proyectos"
+
+msgctxt "readme.g2b"
+msgid "The Projects folder gathers my projects: filter them by type or status and click a card to read it in full inside its own window."
+msgstr "La carpeta Proyectos reúne mis proyectos: filtra por tipo o por estado y haz clic en una tarjeta para verlo al detalle en su propia ventana."
+
+msgctxt "readme.g3t"
+msgid "AT://arcade"
+msgstr "AT://arcade"
+
+msgctxt "readme.g3b"
+msgid "The arcade.exe icon opens a playable vector rail shooter (arrows and space) plus the bestiary with every ship and boss in 3D."
+msgstr "El icono arcade.exe abre un rail shooter vectorial jugable (flechas y espacio) y el bestiario con todas las naves y jefes en 3D."
+
+msgctxt "readme.g4t"
+msgid "The encyclopedia"
+msgstr "La enciclopedia"
+
+msgctxt "readme.g4b"
+msgid "Inside the texts, the technical terms link to the internet window's encyclopedia: search, an A to Z index and real articles served at 56.6 kbps."
+msgstr "Dentro de los textos, los términos técnicos enlazan con la enciclopedia del navegador internet: buscador, índice de la A a la Z y artículos reales servidos a 56.6 kbps."
+
+msgctxt "readme.g5t"
+msgid "Settings and more"
+msgstr "Ajustes y más"
+
+msgctxt "readme.g5b"
+msgid "In Display settings change the theme (Synthwave or Classic 95), the cursor and its trail, the icon and font sizes or the wallpaper. Small screen? The Start menu leads to the classic web version."
+msgstr "En Configuración cambia el tema (Synthwave o Clásico 95), el cursor con su estela, el tamaño de iconos y de fuente o el fondo de pantalla. ¿Pantalla pequeña? El menú Inicio lleva a la versión web clásica."
+
+msgctxt "readme.buttonsHint"
+msgid "Shortcuts to get you started:"
+msgstr "Accesos directos para empezar:"
+

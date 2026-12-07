@@ -1,0 +1,56 @@
+# AT::OS — contacto
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "contact.intro"
+msgid "{a}. Write me via the form or direct email."
+msgstr ""
+
+msgctxt "contact.name"
+msgid "name"
+msgstr ""
+
+msgctxt "contact.email"
+msgid "email"
+msgstr ""
+
+msgctxt "contact.message"
+msgid "message"
+msgstr ""
+
+msgctxt "contact.phName"
+msgid "Your name"
+msgstr ""
+
+msgctxt "contact.phEmail"
+msgid "you@mail.com"
+msgstr ""
+
+msgctxt "contact.phMsg"
+msgid "Tell me your idea…"
+msgstr ""
+
+msgctxt "contact.send"
+msgid "Send message ▸"
+msgstr ""
+
+msgctxt "contact.sentTitle"
+msgid "Sending is not implemented yet."
+msgstr ""
+
+msgctxt "contact.sentBody"
+msgid "This form is a sample template — it does not actually send anything."
+msgstr ""
+
+msgctxt "contact.addrBook"
+msgid "address book"
+msgstr ""
+
+msgctxt "contact.sendHint"
+msgid "Sending is not available yet."
+msgstr ""
+
+msgctxt "contact.mailKey"
+msgid "email"
+msgstr ""

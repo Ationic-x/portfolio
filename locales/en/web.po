@@ -1,0 +1,36 @@
+# AT://OS — classic web mode (/web)
+# msgctxt  = domain.key
+# msgid    = source text (English)
+# msgstr   = Spanish translation (leave empty here)
+
+msgctxt "web.nav.about"
+msgid "About"
+msgstr ""
+
+msgctxt "web.nav.projects"
+msgid "Projects"
+msgstr ""
+
+msgctxt "web.nav.contact"
+msgid "Contact"
+msgstr ""
+
+msgctxt "web.classicNote"
+msgid "You are on the classic web version — <b>no desktop, no windows</b>. The interactive mode (<a href=\"/?lang=en\">AT://OS</a>) is still there."
+msgstr ""
+
+msgctxt "web.osMode"
+msgid "OS mode ▸"
+msgstr ""
+
+msgctxt "web.more"
+msgid "More details"
+msgstr ""
+
+msgctxt "web.projIntro"
+msgid "A sample of what I usually build. Click a project to view the full details."
+msgstr ""
+
+msgctxt "web.contactIntro"
+msgid "{a}. Write me directly by email or on any of my socials — I reply faster than I fix shaders."
+msgstr ""

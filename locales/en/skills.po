@@ -1,0 +1,73 @@
+# AT://OS — sobre-mí (grupos de skills e historial)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "skills.groupLanguages"
+msgid "Languages"
+msgstr ""
+
+msgctxt "skills.groupGames"
+msgid "Games"
+msgstr ""
+
+msgctxt "skills.groupWeb"
+msgid "Web"
+msgstr ""
+
+msgctxt "skills.groupArt"
+msgid "Art & audio"
+msgstr ""
+
+msgctxt "skills.groupReverse"
+msgid "Reverse engineering"
+msgstr ""
+
+msgctxt "skills.groupTools"
+msgid "Tools"
+msgstr ""
+
+msgctxt "skills.months"
+msgid "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
+msgstr ""
+
+msgctxt "skills.dateFull"
+msgid "{m} {d}, {y}"
+msgstr ""
+
+# Historial: cada entrada es skills.history.<id>; su fecha vive en src/lib/data/skills.ts
+msgctxt "skills.history.wesnoth"
+msgid "Translator for Wesnoth"
+msgstr ""
+
+msgctxt "skills.history.alpujarax"
+msgid "Web editing and design at Alpujarax"
+msgstr ""
+
+msgctxt "skills.history.touch-solution"
+msgid "Web solutions collaboration at Touch Solutions"
+msgstr ""
+
+msgctxt "skills.history.apio"
+msgid "Internship at Apio S.R.L. (Italy)"
+msgstr ""
+
+msgctxt "skills.history.pgo-ucam"
+msgid "Lead programmer at PGO UCAM"
+msgstr ""
+
+msgctxt "skills.history.talontales"
+msgid "Developer collaboration on TalonTales"
+msgstr ""
+
+msgctxt "skills.history.seyte"
+msgid "Internship at Seyte"
+msgstr ""
+
+msgctxt "skills.history.alandalus"
+msgid "C.E. in video game development at I.E.S. Al-Ándalus"
+msgstr ""
+
+msgctxt "skills.history.millarecs"
+msgid "Start of the Millarecs project"
+msgstr ""

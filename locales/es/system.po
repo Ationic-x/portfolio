@@ -1,0 +1,168 @@
+# AT://OS — sistema (arranque, barra, menús, ventanas, estado, cmd)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "boot.status"
+msgid "Booting AT://OS"
+msgstr "Arrancando AT://OS"
+
+msgctxt "boot.loading"
+msgid "loading portfolio… (click to skip)"
+msgstr "cargando portfolio… (clic para omitir)"
+
+msgctxt "boot.selectUser"
+msgid "select a user"
+msgstr "selecciona un usuario"
+
+msgctxt "boot.loginHint"
+msgid "click to sign in"
+msgstr "haz clic para iniciar sesión"
+
+msgctxt "boot.offTitle"
+msgid "It is now safe to turn off your computer."
+msgstr "Ahora puedes apagar el equipo."
+
+msgctxt "boot.offSub"
+msgid "(Kidding — this is a website. Still cool, right?)"
+msgstr "(Es broma — esto es una web. Pero mola, ¿verdad?)"
+
+msgctxt "boot.powerOn"
+msgid "Power on again ▸"
+msgstr "Encender de nuevo ▸"
+
+msgctxt "taskbar.start"
+msgid "Start"
+msgstr "Inicio"
+
+msgctxt "taskbar.shutdown"
+msgid "Shut down…"
+msgstr "Apagar…"
+
+msgctxt "taskbar.lang"
+msgid "Change language (ES/EN)"
+msgstr "Cambiar idioma (ES/EN)"
+
+msgctxt "taskbar.volume"
+msgid "Volume"
+msgstr "Volumen"
+
+msgctxt "taskbar.ariaTaskbar"
+msgid "Taskbar"
+msgstr "Barra de tareas"
+
+msgctxt "taskbar.ariaTasks"
+msgid "Open windows"
+msgstr "Ventanas abiertas"
+
+msgctxt "taskbar.ariaStartMenu"
+msgid "Start menu"
+msgstr "Menú Inicio"
+
+msgctxt "taskbar.webMode"
+msgid "Classic web version"
+msgstr "Versión web clásica"
+
+msgctxt "context.newText"
+msgid "New text document"
+msgstr "Nuevo documento de texto"
+
+msgctxt "context.refresh"
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgctxt "context.organize"
+msgid "Organize icons"
+msgstr "Organizar iconos"
+
+msgctxt "context.lang"
+msgid "Switch language"
+msgstr "Cambiar idioma"
+
+msgctxt "context.shutdown"
+msgid "Shut down"
+msgstr "Apagar el equipo"
+
+msgctxt "win.minimize"
+msgid "Minimize"
+msgstr "Minimizar"
+
+msgctxt "win.maximize"
+msgid "Maximize"
+msgstr "Maximizar"
+
+msgctxt "win.close"
+msgid "Close"
+msgstr "Cerrar"
+
+msgctxt "status.objects"
+msgid "{n} item(s)"
+msgstr "{n} objeto(s)"
+
+msgctxt "status.viewIcons"
+msgid "view: icons"
+msgstr "vista: iconos"
+
+msgctxt "status.demo"
+msgid "demo"
+msgstr "demo"
+
+msgctxt "status.trash"
+msgid "Don't delete the recycle bin, please"
+msgstr "No elimines la papelera de reciclaje, por favor"
+
+msgctxt "status.noSmtp"
+msgid "no smtp connection"
+msgstr "sin conexión smtp"
+
+msgctxt "status.lnCol"
+msgid "Ln 1, Col 1"
+msgstr "Ln 1, Col 1"
+
+msgctxt "status.readCount"
+msgid "read 42 times"
+msgstr "leído 42 veces"
+
+msgctxt "status.arcadeHint"
+msgid "arrows move · space fire · P pause · ESC exit"
+msgstr "flechas mover · espacio disparar · P pausa · ESC salir"
+
+msgctxt "status.utf"
+msgid "UTF-8"
+msgstr "UTF-8"
+
+msgctxt "boot.pressKey"
+msgid "Press any key to continue"
+msgstr "Presione una tecla para continuar"
+
+msgctxt "context.rename"
+msgid "Rename"
+msgstr "Renombrar"
+
+msgctxt "context.delete"
+msgid "Delete"
+msgstr "Eliminar"
+
+msgctxt "context.newFolder"
+msgid "New folder"
+msgstr "Crear carpeta"
+
+msgctxt "context.displaySettings"
+msgid "Display settings"
+msgstr "Configuración de pantalla"
+
+msgctxt "mobile.title"
+msgid "Small screen detected"
+msgstr "Pantalla pequeña detectada"
+
+msgctxt "mobile.body"
+msgid "The interactive experience can look degraded on phones or small windows. We strongly recommend browsing the classic web version instead."
+msgstr "La experiencia interactiva puede verse mermada en móviles o pantallas pequeñas. Se recomienda encarecidamente el visionado de la versión web clásica."
+
+msgctxt "mobile.goWeb"
+msgid "Go to web mode"
+msgstr "Ir al modo web"
+
+msgctxt "mobile.dismiss"
+msgid "Close"
+msgstr "Cerrar"

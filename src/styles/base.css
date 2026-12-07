@@ -1,0 +1,103 @@
+/* Base: reset, root typography and the system-wide lockdowns
+   (native cursor, scrollbars and text selection are all off). */
+
+* {
+	box-sizing: border-box;
+	cursor: none !important;
+}
+
+html {
+	color-scheme: light;
+	overflow: hidden;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-ui);
+	/* the live scale variable: the Display slider writes --font-esc (--font-scale is a dead default) */
+	font-size: calc(15px * var(--font-esc, 1));
+	color: var(--ink);
+	line-height: 1.65;
+	-webkit-font-smoothing: antialiased;
+	overflow: hidden;
+	cursor: none;
+}
+
+::selection {
+	background: var(--blue);
+	color: #fff;
+}
+
+:focus-visible {
+	outline: 1px dotted var(--navy);
+	outline-offset: 2px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	line-height: 1.15;
+	margin: 0 0 0.7rem;
+	text-wrap: balance;
+	letter-spacing: -0.01em;
+}
+
+p {
+	margin: 0 0 1rem;
+}
+
+a {
+	color: var(--blue);
+}
+
+main {
+	display: block;
+	min-height: 60vh;
+}
+
+/* desktop selection marquee */
+.sel-rect {
+	position: fixed;
+	z-index: 90;
+	border: 1px dashed var(--accent-2);
+	background: rgba(34, 211, 238, 0.12);
+	pointer-events: none;
+}
+
+/* modem effect: page blocks appear line by line */
+@keyframes stream-in {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+/* everything non-selectable: drags and selections don't fight;
+   form fields are the only exception */
+* {
+	user-select: none !important;
+	-webkit-user-select: none !important;
+}
+
+input,
+textarea {
+	user-select: text !important;
+	-webkit-user-select: text !important;
+}
+
+/* native scrollbars out of service system-wide: every scroll container
+   gets the custom .vscroll from OSWindow (the native one ignores
+   cursor:none); /web re-enables them in background.css */
+* {
+	scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+	width: 0;
+	height: 0;
+	display: none;
+}

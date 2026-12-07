@@ -1,0 +1,40 @@
+# AT://OS — proyecto: AT://OS
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.at-os.title"
+msgid "AT://OS"
+msgstr "AT://OS"
+
+msgctxt "proj.data.at-os.blurb"
+msgid "My portfolio turned into a retro operating system made up of windows, a terminal, folders and recycle bins that actually work, with Three.js for the 3D."
+msgstr "Mi portfolio convertido en un sistema operativo retro compuesto de ventanas, terminal, carpetas y papeleras que funcionan de verdad, con Three.js para el 3D."
+
+msgctxt "proj.data.at-os.desc1"
+msgid "AT://OS is a portfolio with two faces: an interactive desktop that emulates a retro operating system with its draggable windows, start menu, taskbar and recycle bin, and a classic web version hosted at /web. It is built with SvelteKit and Three.js, and all the text is managed from .po files associated with the language."
+msgstr "AT://OS es un portfolio con dos caras: un escritorio interactivo que emula un sistema operativo retro con sus ventanas arrastrables, menú de inicio, barra de tareas y papelera de reciclaje y una versión web clásica alojada en /web. Está construido con SvelteKit y Three.js, y todo el texto es gestionado a partir de archivos .po asociados al idioma."
+
+msgctxt "proj.data.at-os.desc2"
+msgid "The charm is not only in the aesthetics, but in that everything behaves as expected: the CMD mixes fake responses with commands that truly manipulate the system, folders nest and store files, and you can create images, texts and folders from scratch. An encyclopedia of terms that connects to Wikipedia inside a retro viewer, a simplified Paint and easter eggs waiting to be discovered. Just like settings to change the cursor, background and typography; with the Outrun background and the Windows 95 style cursors drawn by hand and by code (in part to avoid copyright)."
+msgstr "La gracia no está solo en la estética, sino en que todo se comporta como se espera: el CMD mezcla respuestas falsas con comandos que manipulan de verdad el sistema, las carpetas se anidan y guardan archivos, y se puede crear imágenes, textos y carpetas desde cero. Una enciclopedia de términos que se conecta a Wikipedia dentro de un visor retro, un Paint simplificado y easter eggs esperando a ser descubiertos. Al igual que ajustes para cambiar cursor, fondo y tipografía; siendo el Outrun y los cursores estilo Windows 95 dibujados a mano y por código (en parte para evitar el copyright)."
+
+msgctxt "proj.data.at-os.feat1"
+msgid "System of manipulable windows, recycle bin and nested folders."
+msgstr "Sistema de ventanas manipulables, papelera de reciclaje y carpetas anidadas."
+
+msgctxt "proj.data.at-os.feat2"
+msgid "CMD with real commands that live alongside the system."
+msgstr "CMD con comandos reales que conviven con el sistema."
+
+msgctxt "proj.data.at-os.feat3"
+msgid "Cursor, background and typography settings; own Outrun background and Windows 95 style cursors."
+msgstr "Ajustes de cursor, fondo y tipografía; fondo Outrun y cursores estilo Windows 95 propios."
+
+msgctxt "proj.data.at-os.feat4"
+msgid "AT://arcade with its bestiary, Paint, retro Wikipedia viewer and easter eggs."
+msgstr "AT://arcade con su bestiario, Paint, visor retro de Wikipedia y easter eggs."
+
+msgctxt "proj.data.at-os.shot1"
+msgid "The AT://OS desktop: with the default desktop empty."
+msgstr "El escritorio de AT://OS: con el escritorio predeterminado vacío."

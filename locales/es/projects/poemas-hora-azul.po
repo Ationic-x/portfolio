@@ -1,0 +1,40 @@
+# AT://OS — proyecto: Poemas de la hora azul · Portada
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.poemas-hora-azul.title"
+msgid "Poemas de la hora azul · Cover"
+msgstr "Poemas de la hora azul · Portada"
+
+msgctxt "proj.data.poemas-hora-azul.blurb"
+msgid "Cover illustration for the poetry book <i>Poemas de la hora azul</i>, by Rocío Martínez Álvarez."
+msgstr "Ilustración de portada para el poemario <i>Poemas de la hora azul</i>, de Rocío Martínez Álvarez."
+
+msgctxt "proj.data.poemas-hora-azul.desc1"
+msgid "I have never closed myself off to any new discipline and art was not going to be the exception, especially being a piece so present in video games, this has led me to practice various drawing styles, with works that stay archived and others more accessible from my DeviantArt (among other networks). The cover of Poemas de la hora azul is the work that went from intimate to professional."
+msgstr "Nunca me he cerrado a ninguna disciplina nueva y el arte no iba a ser la excepción, sobre todo siendo una pieza tan presente en los videojuegos, esto me ha llevado a practicar diversos estilos de dibujo, con trabajos que se quedan archivados y otros más accesibles desde mi DeviantArt (entre otras redes). La portada de <i>Poemas de la hora azul</i> es el trabajo que pasó de lo íntimo a lo profesional."
+
+msgctxt "proj.data.poemas-hora-azul.desc2"
+msgid "It was a commission where, starting from dialogue, we shaped the idea its author had in mind."
+msgstr "Fue un encargo donde a partir del diálogo dimos forma a la idea que tenía su autora en mente."
+
+msgctxt "proj.data.poemas-hora-azul.feat1"
+msgid "Cover illustration for a published poetry book."
+msgstr "Ilustración de portada de un poemario publicado."
+
+msgctxt "proj.data.poemas-hora-azul.feat2"
+msgid "Collaborative process with the author, with a satisfying outcome."
+msgstr "Proceso colaborativo con la autora, con resolución satisfactoria."
+
+msgctxt "proj.data.poemas-hora-azul.shot1"
+msgid "The poetry book’s cover."
+msgstr "La portada del poemario."
+
+msgctxt "proj.data.poemas-hora-azul.shot2"
+msgid "The full illustration:."
+msgstr "La ilustración completa."
+
+msgctxt "proj.data.poemas-hora-azul.shot3"
+msgid "An alternative version (discarded)."
+msgstr "Una versión alternativa (descartada)."

@@ -1,0 +1,72 @@
+# AT://OS — arcade (visor3d → vector rail shooter)
+# msgctxt  = domain.key
+# msgid    = source text (English)
+# msgstr   = Spanish translation (leave empty here)
+
+msgctxt "game.hud.score"
+msgid "SCORE"
+msgstr ""
+
+msgctxt "game.hud.hi"
+msgid "HI"
+msgstr ""
+
+msgctxt "game.hud.shield"
+msgid "SHIELD"
+msgstr ""
+
+msgctxt "game.hud.wave"
+msgid "WAVE {n}"
+msgstr ""
+
+msgctxt "game.start.title"
+msgid "AT://ARCADE"
+msgstr ""
+
+msgctxt "game.start.subtitle"
+msgid "infinite vector rail shooter"
+msgstr ""
+
+msgctxt "game.start.controls"
+msgid "←→↑↓ move · SPACE fire · P pause · ESC exit"
+msgstr ""
+
+msgctxt "game.warning"
+msgid "WARNING"
+msgstr ""
+
+msgctxt "game.start.press"
+msgid "CLICK or SPACE to start"
+msgstr ""
+
+msgctxt "game.paused"
+msgid "PAUSED — press P to resume"
+msgstr ""
+
+msgctxt "game.over.title"
+msgid "GAME OVER"
+msgstr ""
+
+msgctxt "game.over.final"
+msgid "score {n}"
+msgstr ""
+
+msgctxt "game.over.best"
+msgid "best {n}"
+msgstr ""
+
+msgctxt "game.over.newHi"
+msgid "NEW RECORD!"
+msgstr ""
+
+msgctxt "game.over.restart"
+msgid "RETRY ▸"
+msgstr ""
+
+msgctxt "game.victory.title"
+msgid "VICTORY!"
+msgstr ""
+
+msgctxt "game.victory.sub"
+msgid "wave 100 crossed at the speed of light"
+msgstr ""

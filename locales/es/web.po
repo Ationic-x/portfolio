@@ -1,0 +1,36 @@
+# AT://OS — modo web clásico (/web)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "web.nav.about"
+msgid "About"
+msgstr "Sobre mí"
+
+msgctxt "web.nav.projects"
+msgid "Projects"
+msgstr "Proyectos"
+
+msgctxt "web.nav.contact"
+msgid "Contact"
+msgstr "Contacto"
+
+msgctxt "web.classicNote"
+msgid "You are on the classic web version — <b>no desktop, no windows</b>. The interactive mode (<a href=\"/?lang=en\">AT://OS</a>) is still there."
+msgstr "Estás en la versión web clásica — <b>sin escritorio ni ventanas</b>. El modo interactivo (<a href=\"/?lang=es\">AT://OS</a>) sigue disponible."
+
+msgctxt "web.osMode"
+msgid "OS mode ▸"
+msgstr "Modo sistema operativo ▸"
+
+msgctxt "web.more"
+msgid "More details"
+msgstr "Más detalles"
+
+msgctxt "web.projIntro"
+msgid "A sample of what I usually build. Click a project to view the full details."
+msgstr "Una muestra de lo que suelo construir. Haz clic en un proyecto para verlo al detalle."
+
+msgctxt "web.contactIntro"
+msgid "{a}. Write me directly by email or on any of my socials — I reply faster than I fix shaders."
+msgstr "{a}. Escríbeme directamente al correo o por cualquiera de mis redes — respondo más rápido de lo que arreglo shaders."

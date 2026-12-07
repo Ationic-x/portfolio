@@ -1,0 +1,52 @@
+# AT://OS — proyecto: RetroVibe Mod (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.retrovibe-mod.title"
+msgid "RetroVibe Mod"
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.blurb"
+msgid "Mod for <i>The Bard’s Tale Trilogy</i> that brings the game’s original Apple II graphics back, among other things."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.desc1"
+msgid "The Bard’s Tale Trilogy gathers the three classic games remastered; its Legacy mode brings the gameplay closer to that of the era, but the remastered graphics, straying so far from the original experience, feel out of place. After seeing several requests for a mode with retro graphics go unanswered, I decided to do it myself as a mod. RetroVibe uses BepInEx to inject the code and avoid additional executables."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.desc2"
+msgid "The mod and modifying the UI were the easy part; the hard part came when looking for the original assets: nobody had ripped the game’s Apple II graphics. I had to learn the hard way the encoding Electronic Arts used to protect its images, rebuild the images using the AppleWin emulator as a reference, and understand NTSC screens and the artifacts they generated. Today I have extracted and rebuilt, with and without filters, one of the three disks that make up the first game, specifically boot.dsk; the project is on hold while I focus on Millarecs."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.feat1"
+msgid "Modding of a game made with Unity through BepInEx."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.feat2"
+msgid "Reverse engineering of the format Electronic Arts used to protect its images."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.feat3"
+msgid "Rebuilding graphics with the help of AppleWin and NTSC technology."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.feat4"
+msgid "Boot.dsk recovered; project on hold."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.shot1"
+msgid "The custom dropdown, injected in the official game, allows for switching between different graphical styles."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.shot2"
+msgid "Apple II graphics rebuilt from the first game’s intro: the filtered version."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.shot3"
+msgid "Apple II graphics rebuilt from the first game’s intro: the unfiltered version."
+msgstr ""
+
+msgctxt "proj.data.retrovibe-mod.shot4"
+msgid "A rebuild sheet: showing the first 64 frames of the intro."
+msgstr ""

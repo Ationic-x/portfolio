@@ -1,0 +1,40 @@
+# AT://OS — proyecto: AT://arcade
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.at-arcade.title"
+msgid "AT://arcade"
+msgstr "AT://arcade"
+
+msgctxt "proj.data.at-arcade.blurb"
+msgid "Vector rail shooter that lives inside my portfolio, made with Three.js and its own chiptune sounds."
+msgstr "Rail shooter vectorial que vive dentro de mi portfolio, hecho con Three.js y sonidos chiptune propios."
+
+msgctxt "proj.data.at-arcade.desc1"
+msgid "AT://arcade is a rail shooter that emulates the vector arcade aesthetic, built from basic geometries taken from Three.js instead of models, ships drawn with lines, chiptune sounds and simple gameplay with levels that scale in difficulty. I added it to the portfolio as an extra curiosity and, having been made in a relatively short time, I will probably have to review some design and balance concepts."
+msgstr "AT://arcade es un rail shooter que emula la estética arcade vectorial, a partir de geometrías básicas extraídas de Three.js en vez de modelos, naves dibujadas con líneas, sonidos chiptune y una jugabilidad sencilla con niveles que escalan en dificultad. Lo agregué al portfolio como una curiosidad extra y, al estar hecho en un tiempo relativamente corto, es probable que deba revisar algunos conceptos de diseño y balance."
+
+msgctxt "proj.data.at-arcade.desc2"
+msgid "The most experimentation is in the ships, with a total of 12 enemy types that vary between shields, mirrors, ghosts, kamikaze, and with the addition of a boss every five waves, making a total of 20 bosses with their attack patterns, calculating the ship’s position and then the speed to reach that position. All of this accompanied by a bestiary where you can view all the ships and bosses interactively, using multiple viewers that live alongside their descriptions."
+msgstr "La mayor experimentación está en las naves, con un total de 12 tipos de enemigos que varían entre escudos, espejos, fantasmas, kamikaze, y con el agregado de un jefe cada cinco oleadas haciendo un total de 20 jefes con sus patrones de ataques calculando la posición de la nave y posteriormente la velocidad para llegar a tal posición. Todo esto acompañado de un bestiario en el que poder ver todas las naves y jefes de forma interactiva, usando múltiples visores que conviven con sus descripciones."
+
+msgctxt "proj.data.at-arcade.feat1"
+msgid "12 enemy types with their own behavior."
+msgstr "12 tipos de enemigos con conductas propias."
+
+msgctxt "proj.data.at-arcade.feat2"
+msgid "20 boss scripts, with attack patterns calculated from destination to origin, modifying speed."
+msgstr "20 guiones de jefes, con patrones de ataques calculados de destino a origen, modificando velocidad."
+
+msgctxt "proj.data.at-arcade.feat3"
+msgid "Bestiary with interactive 3D models embedded in the web text."
+msgstr "Bestiario con modelos 3D interactivos integrados en el texto web."
+
+msgctxt "proj.data.at-arcade.feat4"
+msgid "Sound and chiptune music composed in REAPER with addons."
+msgstr "Sonido y música chiptune compuestos en REAPER con addons."
+
+msgctxt "proj.data.at-arcade.shot1"
+msgid "The game’s start screen."
+msgstr "La pantalla de inicio del juego."

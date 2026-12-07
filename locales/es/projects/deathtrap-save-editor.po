@@ -1,0 +1,40 @@
+# AT://OS — proyecto: Deathtrap Save Editor
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.deathtrap-save-editor.title"
+msgid "Deathtrap Save Editor"
+msgstr "Deathtrap Save Editor"
+
+msgctxt "proj.data.deathtrap-save-editor.blurb"
+msgid "Save editor for <i>Deathtrap</i> that converts a .sav into editable YAML and then rebuilds it back into .sav."
+msgstr "Editor de partidas para <i>Deathtrap</i> que convierte un .sav en YAML editable y lo reconstruye posteriormente a .sav."
+
+msgctxt "proj.data.deathtrap-save-editor.desc1"
+msgid "This editor was born from a specific problem: after playing with a friend, she kept dropping from the cooperative game over and over; this led her to ask me to modify her save so she would not have to repeat the level again. What was going to be a one-off change to the level and map turned into a more extensive reverse engineering job; after discovering that the .sav files used an SDBM-type hashing, I was able to read almost all of its contents and set out to make the leap to a more complete save editor."
+msgstr "Este editor nació de un problema concreto; tras jugar con una amiga, esta se caía una y otra vez de la partida cooperativa; esto llevó a que me pidiera modificar su guardado para no tener que repetir otra vez el nivel. Lo que iba a ser un cambio puntual de nivel y mapa se convirtió en un trabajo más extenso en ingeniería inversa, tras descubrir que los archivos .sav usaban un hashing de tipo SDBM, pude leer casi todo el contenido del mismo y me propuse dar el salto a hacer un editor de guardados más completo."
+
+msgctxt "proj.data.deathtrap-save-editor.desc2"
+msgid "Today the editor exports the .sav to an editable YAML and then rebuilds it to .sav, without reviewing that the save can be corrupted; the next goal is to create a visual editor that is friendly to use and avoids this kind of problem."
+msgstr "Hoy el editor exporta el .sav a un YAML editable y luego lo reconstruye a .sav, sin revisar que la partida se puede corromper; el próximo objetivo es crear un editor visual que sea amigable en el uso y que evite este tipo de problemas."
+
+msgctxt "proj.data.deathtrap-save-editor.feat1"
+msgid "Reverse engineering of the .sav format: SDBM hashing."
+msgstr "Ingeniería inversa del formato .sav: hashing SDBM."
+
+msgctxt "proj.data.deathtrap-save-editor.feat2"
+msgid "Conversion from .sav to editable YAML and back to .sav."
+msgstr "Conversión de .sav a YAML editable y de vuelta a .sav."
+
+msgctxt "proj.data.deathtrap-save-editor.shot1"
+msgid "The SDBM hash located in x64dbg, inside deathtrap_x64.exe."
+msgstr "El hash SDBM localizada en x64dbg, dentro de deathtrap_x64.exe."
+
+msgctxt "proj.data.deathtrap-save-editor.shot2"
+msgid "A .sav file exported to editable YAML: campaign progress with map, loop, stars and hash."
+msgstr "Un archivo .sav exportado a YAML editable: progreso de campaña con mapa, bucle, estrellas y hash."
+
+msgctxt "proj.data.deathtrap-save-editor.shot3"
+msgid "The viewer option: campaign progress, traps and the data still uninterpreted."
+msgstr "La opción de visualización: el progreso de campaña, las trampas y los datos aún sin interpretar."

@@ -1,0 +1,52 @@
+# AT://OS — proyecto: RetroVibe Mod
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.retrovibe-mod.title"
+msgid "RetroVibe Mod"
+msgstr "RetroVibe Mod"
+
+msgctxt "proj.data.retrovibe-mod.blurb"
+msgid "Mod for <i>The Bard’s Tale Trilogy</i> that brings the game’s original Apple II graphics back, among other things."
+msgstr "Mod para <i>The Bard’s Tale Trilogy</i> que devuelve al juego los gráficos originales de Apple II entre otros."
+
+msgctxt "proj.data.retrovibe-mod.desc1"
+msgid "The Bard’s Tale Trilogy gathers the three classic games remastered; its Legacy mode brings the gameplay closer to that of the era, but the remastered graphics, straying so far from the original experience, feel out of place. After seeing several requests for a mode with retro graphics go unanswered, I decided to do it myself as a mod. RetroVibe uses BepInEx to inject the code and avoid additional executables."
+msgstr "The Bard’s Tale Trilogy reúne los tres juegos clásicos remasterizados; su modo Legacy acerca la jugabilidad a la de la época, pero el gráfico remasterizado al distar tanto de la experiencia original desentona. Tras ver varias peticiones de un modo con gráficos retro sin respuesta, decidí hacerlo yo mismo en forma de mod. RetroVibe usa BepInEx para así inyectar el código y evitar ejecutables adicionales."
+
+msgctxt "proj.data.retrovibe-mod.desc2"
+msgid "The mod and modifying the UI were the easy part; the hard part came when looking for the original assets: nobody had ripped the game’s Apple II graphics. I had to learn the hard way the encoding Electronic Arts used to protect its images, rebuild the images using the AppleWin emulator as a reference, and understand NTSC screens and the artifacts they generated. Today I have extracted and rebuilt, with and without filters, one of the three disks that make up the first game, specifically boot.dsk; the project is on hold while I focus on Millarecs."
+msgstr "El mod y modificar la UI fue la parte fácil; lo difícil apareció al buscar el original: nadie había ripeado los gráficos del juego en Apple II. Tuve que aprender por las malas la codificación que usaba Electronic Arts para proteger sus imágenes, reconstruir las imágenes usando como referencia el emulador AppleWin y entender las pantallas NTSC y los artefactos que generaban. Hoy he extraído y reconstruido, con y sin filtros, uno de los tres discos que conforma el primer juego, específicamente <code>boot.dsk</code>; el proyecto está pausado mientras me centro en Millarecs."
+
+msgctxt "proj.data.retrovibe-mod.feat1"
+msgid "Modding of a game made with Unity through BepInEx."
+msgstr "Modificación de juego hecho con Unity a partir de BepInEx."
+
+msgctxt "proj.data.retrovibe-mod.feat2"
+msgid "Reverse engineering of the format Electronic Arts used to protect its images."
+msgstr "Ingeniería inversa del formato con el que Electronic Arts protegía sus imágenes."
+
+msgctxt "proj.data.retrovibe-mod.feat3"
+msgid "Rebuilding graphics with the help of AppleWin and NTSC technology."
+msgstr "Reconstrucción de gráficos apoyada en AppleWin y tecnología NTSC."
+
+msgctxt "proj.data.retrovibe-mod.feat4"
+msgid "Boot.dsk recovered; project on hold."
+msgstr "Boot.dsk recuperado; proyecto en pausa."
+
+msgctxt "proj.data.retrovibe-mod.shot1"
+msgid "The custom dropdown, injected in the official game, allows for switching between different graphical styles."
+msgstr "El desplegable personalizado, inyectados en el juego oficial, permitiendo cambiar entre distintos estilos gráficos"
+
+msgctxt "proj.data.retrovibe-mod.shot2"
+msgid "Apple II graphics rebuilt from the first game’s intro: the filtered version."
+msgstr "Gráficos de Apple II reconstruidos de la intro del primer juego: la versión con filtro."
+
+msgctxt "proj.data.retrovibe-mod.shot3"
+msgid "Apple II graphics rebuilt from the first game’s intro: the unfiltered version."
+msgstr "Gráficos de Apple II reconstruidos de la intro del primer juego: la versión sin filtro."
+
+msgctxt "proj.data.retrovibe-mod.shot4"
+msgid "A rebuild sheet: showing the first 64 frames of the intro."
+msgstr "Un hoja reconstruida: mostrando los primeros 64 frames de la intro."

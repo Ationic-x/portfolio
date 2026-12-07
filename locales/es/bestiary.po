@@ -1,0 +1,292 @@
+# AT://OS — bestiario del arcade (proyecto at-arcade)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "bestiary.rotate"
+msgid "drag the model to rotate it"
+msgstr "arrastra el modelo para rotarlo"
+
+msgctxt "bestiary.enemiesHeading"
+msgid "Enemies"
+msgstr "Enemigos"
+
+msgctxt "bestiary.bossesHeading"
+msgid "Bosses"
+msgstr "Jefes"
+
+msgctxt "bestiary.patternHint"
+msgid "The frame is your ship's flight zone and each mark is where a bullet crosses it."
+msgstr "El marco es la zona de vuelo de tu nave y cada marca es el punto donde cruza una bala."
+
+msgctxt "bestiary.playerHeading"
+msgid "The ship"
+msgstr "La nave"
+
+msgctxt "bestiary.player.name"
+msgid "Player ship"
+msgstr "Nave del jugador"
+
+msgctxt "bestiary.player.desc"
+msgid "Your ship. The bright fuselage is the hittable core and its color reads the shield: green, yellow, red. Its lasers inherit that same color."
+msgstr "Tu nave. El fuselaje brillante es el núcleo que recibe los golpes y su color marca el escudo: verde, amarillo y rojo. Sus láseres heredan ese mismo color."
+
+msgctxt "bestiary.bossName"
+msgid "Boss {n}"
+msgstr "Jefe {n}"
+
+msgctxt "bestiary.w0"
+msgid "Fan"
+msgstr "Abanico"
+
+msgctxt "bestiary.w1"
+msgid "Ring"
+msgstr "Anillo"
+
+msgctxt "bestiary.w2"
+msgid "Spiral"
+msgstr "Espiral"
+
+msgctxt "bestiary.w3"
+msgid "Volley"
+msgstr "Ráfaga"
+
+msgctxt "bestiary.w4"
+msgid "Double spiral"
+msgstr "Doble espiral"
+
+msgctxt "bestiary.w5"
+msgid "Gap wall"
+msgstr "Muro con hueco"
+
+msgctxt "bestiary.w6"
+msgid "Flower"
+msgstr "Flor"
+
+msgctxt "bestiary.w7"
+msgid "Rain"
+msgstr "Lluvia"
+
+msgctxt "bestiary.w8"
+msgid "Spinning cross"
+msgstr "Cruz giratoria"
+
+msgctxt "bestiary.play"
+msgid "Play ▸"
+msgstr "Jugar ▸"
+
+msgctxt "bestiary.prev"
+msgid "Previous ship"
+msgstr "Nave anterior"
+
+msgctxt "bestiary.next"
+msgid "Next ship"
+msgstr "Nave siguiente"
+
+msgctxt "bestiary.dart.name"
+msgid "Dart"
+msgstr "Dardo"
+
+msgctxt "bestiary.dart.desc"
+msgid "Advances straight with a short sway and never shoots: the threat is the ram. Fast, but too small to be dangerous on its own."
+msgstr "Avanza recto con un vaivén corto y nunca dispara: el peligro es la embestida. Rápido, pero demasiado pequeño para ser peligroso por sí solo."
+
+msgctxt "bestiary.weaver.name"
+msgid "Weaver"
+msgstr "Zigzag"
+
+msgctxt "bestiary.weaver.desc"
+msgid "Crosses the corridor in a wide sway covering a lot of ground. No weapons — its danger is the unpredictable path."
+msgstr "Cruza el corredor con un vaivén amplio que cubre mucho terreno. Sin armas — su peligro es la trayectoria impredecible."
+
+msgctxt "bestiary.block.name"
+msgid "Block"
+msgstr "Tanque"
+
+msgctxt "bestiary.block.desc"
+msgid "Slow tank with a shield ring that soaks one hit. Fires single bullets aimed at your current position."
+msgstr "Tanque lento con un aro de escudo que aguanta un impacto. Dispara balas dirigidas a tu posición actual."
+
+msgctxt "bestiary.ring.name"
+msgid "Ring"
+msgstr "Anillo"
+
+msgctxt "bestiary.ring.desc"
+msgid "Armored gate of 4 hits that advances without swerving. Blocks your shots and your path alike."
+msgstr "Puerta acorazada de 4 impactos que avanza sin desviarse. Bloquea tus disparos y tu camino por igual."
+
+msgctxt "bestiary.hunter.name"
+msgid "Hunter"
+msgstr "Caza"
+
+msgctxt "bestiary.hunter.desc"
+msgid "Homes in on you, correcting its course with a limited turn rate — strafe and it will always arrive late."
+msgstr "Teledirigido: corrige su rumbo hacia ti con un giro limitado — haz zigzag y llegará siempre tarde."
+
+msgctxt "bestiary.diver.name"
+msgid "Diver"
+msgstr "Picador"
+
+msgctxt "bestiary.diver.desc"
+msgid "Dashes at you at full speed; on hitting an edge it re-aims at your new position and dashes again."
+msgstr "Se lanza hacia ti a toda velocidad; al chocar con un borde corrige el rumbo hacia tu nueva posición y vuelve a lanzarse."
+
+msgctxt "bestiary.spinner.name"
+msgid "Spinner"
+msgstr "Orbitador"
+
+msgctxt "bestiary.spinner.desc"
+msgid "Fast ship with three nuclei: it loses one (and speed) per hit — the orbiters first, then the core. With none left it is the slowest ship on the field."
+msgstr "Nave rápida con tres núcleos: pierde uno (y velocidad) con cada impacto — los orbitadores primero, el núcleo al final. Sin núcleos es la nave más lenta del campo."
+
+msgctxt "bestiary.mine.name"
+msgid "Mine"
+msgstr "Mina"
+
+msgctxt "bestiary.mine.desc"
+msgid "Slow pulsing drift. Reaching your height — or shooting it down — detonates a ring of shrapnel around your ship."
+msgstr "Deriva lenta y pulsante. Al llegar a tu altura — o si lo revientas — detona un anillo de esquirlas alrededor de tu nave."
+
+msgctxt "bestiary.gunship.name"
+msgid "Gunship"
+msgstr "Cañonera"
+
+msgctxt "bestiary.gunship.desc"
+msgid "Plants itself at mid distance, strafes sideways dropping three-bullet fans aimed at you and then retreats. Shielded."
+msgstr "Se planta a media distancia, cruza en lateral soltando abanicos de tres balas dirigidos a ti y se retira. Con escudo."
+
+msgctxt "bestiary.ghost.name"
+msgid "Ghost"
+msgstr "Fantasma"
+
+msgctxt "bestiary.ghost.desc"
+msgid "Phases out periodically: while dimmed it is intangible and your lasers pass through. Only hit it while it shines."
+msgstr "Se desmaterializa por fases: mientras está tenue es intangible y tus láseres lo atraviesan. Golpéalo solo cuando brille."
+
+msgctxt "bestiary.reflector.name"
+msgid "Reflector"
+msgstr "Espejo"
+
+msgctxt "bestiary.reflector.desc"
+msgid "Mirror prism: returns your first two lasers as red shots that can hit YOU. Break the shield, then hurt it."
+msgstr "Prisma espejo: devuelve tus dos primeros láseres convertidos en rojos que pueden golpearte a TI. Rompe el escudo y luego dañalo."
+
+msgctxt "bestiary.kamikaze.name"
+msgid "Kamikaze"
+msgstr "Inmolado"
+
+msgctxt "bestiary.kamikaze.desc"
+msgid "Chases your current position non-stop while blinking, but its charge is slower than the ship — outrun it and it is harmless."
+msgstr "Persigue tu posición actual sin descanso mientras parpadea, pero su embestida es más lenta que la nave — córrele y es inofensivo."
+
+msgctxt "bestiary.mShip"
+msgid "Ship"
+msgstr "Nave"
+
+msgctxt "bestiary.mDestroy"
+msgid "Destruction"
+msgstr "Destrucción"
+
+msgctxt "bestiary.mShield"
+msgid "Shield loss"
+msgstr "Pérdida de escudo"
+
+msgctxt "bestiary.mNuclei"
+msgid "Nucleus loss"
+msgstr "Pérdida de núcleos"
+
+msgctxt "bestiary.mPhase"
+msgid "Phase out"
+msgstr "Fases"
+
+msgctxt "bestiary.mDetonate"
+msgid "Detonation"
+msgstr "Detonación"
+
+msgctxt "bestiary.mReflect"
+msgid "Reflection"
+msgstr "Rebote"
+
+msgctxt "bestiary.mPattern"
+msgid "Attack pattern"
+msgstr "Patrón de disparo"
+
+msgctxt "bestiary.b1"
+msgid "Fan sweeps over your position followed by aimed volleys: move the moment the volley fires and punish the pause that comes after."
+msgstr "Abanicos que barren tu posición seguidos de ráfagas dirigidas: muévete en el momento de la salva y castiga la pausa que viene después."
+
+msgctxt "bestiary.b2"
+msgid "Rings crossing around your ship combined with fans: find the gap between two bullets and use the turn to land damage."
+msgstr "Anillos que cruzan alrededor de tu nave combinados con abanicos: busca el hueco entre dos balas y aprovecha el giro para encajar daño."
+
+msgctxt "bestiary.b3"
+msgid "A continuous spiral sweeping the area while dropping rings: step in and out of the arms; never chase them."
+msgstr "Una espiral continua que barre la zona mientras suelta anillos: entra y sal de los brazos de la espiral; nunca los persigas."
+
+msgctxt "bestiary.b4"
+msgid "Fast volleys and slow spirals: the volley crosses where you were, so move the ship as soon as you see the first shot and dance between the spiral arms."
+msgstr "Ráfagas rápidas y espirales lentas: la ráfaga cruza donde estabas, así que mueve la nave en cuanto veas el primer disparo y baila entre los brazos de la espiral."
+
+msgctxt "bestiary.b5"
+msgid "Walls with a single gap sweeping the screen: pre-position in the gap and brace for the fan that comes after."
+msgstr "Muros con un único hueco que barre la pantalla: colócate antes en el hueco y prepara el abanico que llega después."
+
+msgctxt "bestiary.b6"
+msgid "Symmetric double spiral with rings: the midpoint between the two arms is the safest spot, but the rings arrive right there."
+msgstr "Doble espiral simétrica con anillos: el centro entre los dos brazos es el sitio más seguro, pero los anillos llegan justo ahí."
+
+msgctxt "bestiary.b7"
+msgid "Symmetric petals and aimed volleys: the petals set the rhythm — fire between cycles."
+msgstr "Pétalos simétricos y ráfagas dirigidas: los pétalos marcan el ritmo — dispara entre ciclo y ciclo."
+
+msgctxt "bestiary.b8"
+msgid "Random rain over the whole zone with punishing rings: no fixed spot is safe, keep moving."
+msgstr "Lluvia aleatoria sobre toda la zona con anillos de castigo: no hay punto fijo seguro, muévete siempre."
+
+msgctxt "bestiary.b9"
+msgid "A spinning cross sweeping the zone and a spiral filling it: the cross tells you which way to rotate."
+msgstr "Una cruz giratoria que barre la zona y una espiral que la llena: la cruz te indica hacia dónde girar."
+
+msgctxt "bestiary.b10"
+msgid "Double walls with a double spiral: the wall gap is your only way in, and the spiral waits on the other side."
+msgstr "Muros dobles con doble espiral: el hueco del muro es tu única entrada, y la espiral te espera al otro lado."
+
+msgctxt "bestiary.b11"
+msgid "Fans and petals opening and closing: the petals are fast but narrow — stay at the center between them."
+msgstr "Abanicos y pétalos que se abren y cierran: los pétalos son rápidos pero estrechos — quédate en el centro entre ellos."
+
+msgctxt "bestiary.b12"
+msgid "Rings and a spinning cross: two rotating layers — take the ring gap when the cross points away."
+msgstr "Anillos y una cruz giratoria: dos capas de rotación — busca el hueco del anillo cuando la cruz apunte lejos."
+
+msgctxt "bestiary.b13"
+msgid "Spiral and walls: the wall pushes you into the spiral arms — use the gap and exit upward."
+msgstr "Espiral y muros: el muro te empuja hacia los brazos de la espiral — usa el hueco y sal por arriba."
+
+msgctxt "bestiary.b14"
+msgid "Double spiral with fast volleys: the volley punishes anyone standing still between the arms."
+msgstr "Doble espiral con ráfagas rápidas: la ráfaga castiga a quien se queda quieto entre los brazos."
+
+msgctxt "bestiary.b15"
+msgid "Flower and rings: the petals open the gap to cross the ring."
+msgstr "Flor y anillos: los pétalos abren el hueco por el que cruzar el anillo."
+
+msgctxt "bestiary.b16"
+msgid "Rain and spiral: the rain covers the screen while the spiral sets the rhythm — move in small circles."
+msgstr "Lluvia y espiral: la lluvia tapa la pantalla mientras la espiral marca el ritmo — muévete en círculos pequeños."
+
+msgctxt "bestiary.b17"
+msgid "Cross and double spiral: two opposite rotations — the center between the arms shifts every few seconds."
+msgstr "Cruz y doble espiral: dos rotaciones opuestas — el centro entre los brazos cambia cada pocos segundos."
+
+msgctxt "bestiary.b18"
+msgid "Walls and rain: the wall forces the gap, the rain punishes the gap — the game is reading which arrives first."
+msgstr "Muros y lluvia: el muro fuerza el hueco, la lluvia castiga el hueco — el juego es leer cuál llega primero."
+
+msgctxt "bestiary.b19"
+msgid "Volleys, petals and fans: three fast layers — fire between salvos and never stand still."
+msgstr "Ráfagas, pétalos y abanicos: tres capas rápidas — dispara entre salvas y no te quedes quieto nunca."
+
+msgctxt "bestiary.b20"
+msgid "Ring, spiral and cross at once: the final exam — gap, arm and rotation, in that order."
+msgstr "Anillo, espiral y cruz a la vez: el examen final — hueco, brazo y rotación, en ese orden."

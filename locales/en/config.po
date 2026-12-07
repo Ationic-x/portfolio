@@ -1,0 +1,104 @@
+
+msgctxt "config.title"
+msgid "Display settings"
+msgstr ""
+
+msgctxt "config.sectionTheme"
+msgid "Theme"
+msgstr ""
+
+msgctxt "config.themeSynth"
+msgid "Synthwave"
+msgstr ""
+
+msgctxt "config.themeClassic"
+msgid "Classic 95"
+msgstr ""
+
+msgctxt "config.sectionPointer"
+msgid "Pointer"
+msgstr ""
+
+msgctxt "config.pointerPack"
+msgid "Cursor pack"
+msgstr ""
+
+msgctxt "config.packClassic"
+msgid "Classic"
+msgstr ""
+
+msgctxt "config.pointerSize"
+msgid "Pointer size"
+msgstr ""
+
+msgctxt "config.trailShow"
+msgid "Display pointer trail"
+msgstr ""
+
+msgctxt "config.trailLength"
+msgid "Trail length"
+msgstr ""
+
+msgctxt "config.trailOpacity"
+msgid "Trail opacity"
+msgstr ""
+
+msgctxt "config.iconSize"
+msgid "Icon size"
+msgstr ""
+
+msgctxt "config.fontNote"
+msgid "Font size"
+msgstr ""
+
+msgctxt "config.sectionWallpaper"
+msgid "Wallpaper"
+msgstr ""
+
+msgctxt "config.wallpaperDefault"
+msgid "Synthwave"
+msgstr ""
+
+msgctxt "config.wallpaperImage"
+msgid "Use an image…"
+msgstr ""
+
+msgctxt "config.wallpaperFit"
+msgid "Image fit"
+msgstr ""
+
+msgctxt "config.wallpaperCustom"
+msgid "Custom wallpaper"
+msgstr ""
+
+msgctxt "config.wallpaperRemove"
+msgid "Remove image"
+msgstr ""
+
+msgctxt "config.fitCover"
+msgid "Cover"
+msgstr ""
+
+msgctxt "config.fitContain"
+msgid "Contain"
+msgstr ""
+
+msgctxt "config.fitCenter"
+msgid "Centered"
+msgstr ""
+
+msgctxt "config.fitStretch"
+msgid "Stretch"
+msgstr ""
+
+msgctxt "config.fitTile"
+msgid "Tile"
+msgstr ""
+
+msgctxt "config.apply"
+msgid "Apply"
+msgstr ""
+
+msgctxt "config.revert"
+msgid "Revert"
+msgstr ""

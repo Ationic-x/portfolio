@@ -1,0 +1,58 @@
+/* Design tokens: Win95 bevels + Vista glass palette, vaporwave-fused. */
+
+:root {
+	/* Font size multiplier (Display settings) */
+	--font-scale: 1;
+
+	--surface: #d8d4cc; /* window chrome */
+	--panel: #e9e6df; /* raised panels and hovers */
+	--paper: #fdfcf7; /* content sheets */
+	--edge-light: #ffffff;
+	--edge-shadow: #8f8b82;
+	--edge-dark: #514e47;
+	--ink: #131a2e;
+	--ink-soft: #454d63;
+
+	--navy: #1b2a6b;
+	--blue: #2f6fd8;
+	--teal-dark: #0b5f5c;
+	--teal: #16a8a0;
+	--amber: #f2b705;
+
+	--accent: var(--teal);
+	--accent-2: var(--led-proto);
+
+	--led-dev: #f2b705;
+	--led-done: #34c759;
+	--led-proto: #ff7ab8;
+
+	/* titlebar button hovers (close · minimize · maximize): one fill each */
+	--wbtn-close: linear-gradient(180deg, #ef6a5f, #c21f12);
+	--wbtn-min: linear-gradient(180deg, #ffd54a, #e39a00);
+	--wbtn-max: linear-gradient(180deg, #4fe08a, #16a35a);
+
+	--bevel-out: inset 1px 1px 0 var(--edge-light), inset -1px -1px 0 var(--edge-shadow);
+	--bevel-in: inset 1px 1px 0 var(--edge-shadow), inset -1px -1px 0 var(--edge-light);
+
+	/* Inter stands in for Segoe UI/Tahoma, IBM Plex Mono for the console,
+	   Archivo Black for the Vista-style heavy titles */
+	--font-ui: 'Inter Variable', Inter, system-ui, sans-serif;
+	--font-display: 'Archivo Black', 'Inter Variable', system-ui, sans-serif;
+	--font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', monospace;
+}
+
+/* Classic 95 theme: silver chrome, teal desktop, navy titlebars */
+body[data-theme='classic'] {
+	--surface: #c0c0c0;
+	--panel: #d4d0c8;
+	--paper: #ffffff;
+	--edge-shadow: #808080;
+	--edge-light: #ffffff;
+	--edge-dark: #000000;
+	--ink: #000000;
+	--ink-soft: #404040;
+	--blue: #000080;
+	--accent: #000080;
+	--accent-2: #1084d0;
+	--teal: #1084d0;
+}

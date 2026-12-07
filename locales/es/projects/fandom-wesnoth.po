@@ -1,0 +1,52 @@
+# AT://OS — proyecto: Fandom Wesnoth
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.fandom-wesnoth.title"
+msgid "Fandom Wesnoth"
+msgstr "Fandom Wesnoth"
+
+msgctxt "proj.data.fandom-wesnoth.blurb"
+msgid "Wiki about <i>The Battle For Wesnoth</i> on Fandom, with a total of 468 pages written, being my first contact with HTML, CSS and JavaScript."
+msgstr "Wiki sobre <i>The Battle For Wesnoth</i> en Fandom, con un total de 468 páginas escritas, siendo mi primer contacto con HTML, CSS y JavaScript."
+
+msgctxt "proj.data.fandom-wesnoth.desc1"
+msgid "Before developing this Fandom I already contributed to others such as the Terraria one, but my passion for Wesnoth never faded. Wesnoth.org already had its official wiki, so my project was not born to answer a need, but out of the search for a space of my own with some creative freedom. And so my Wesnoth Fandom was born, being my first approach to HTML, CSS and, to a lesser extent, JavaScript (being limited by Fandom)."
+msgstr "Antes de desarrollar este Fandom ya daba mi aporte en otros tales como el de Terraria, pero mi pasión por Wesnoth nunca bajó. Wesnoth.org ya tenía su wiki oficial, por lo que mi proyecto no nació para responder una necesidad, sino por la búsqueda de un espacio propio y con cierta libertad creativa. Y así nació mi Fandom de Wesnoth, siendo mi primer acercamiento a HTML, CSS y, algo menos, a JavaScript (al estar limitado por Fandom)."
+
+msgctxt "proj.data.fandom-wesnoth.desc2"
+msgid "Today the site gathers 468 pages written in my own hand, with the growth of the website alongside me being noticeable: improving my writing, sprite editing, and handling Photoshop for various images and gifs. Much of the content is still improvable, in text and form, but after the merger of Fandom with Gamepedia a theme change was made, breaking my CSS and designs in the process, and my desire to continue with the website."
+msgstr "Hoy el sitio reúne 468 páginas escritas de mi puño y letra, siendo notorio un crecimiento de la web conmigo: mejorando mi escritura, la edición de sprites, y manejo de Photoshop para diversas imágenes y gifs. Gran parte del contenido sigue siendo mejorable, en texto y forma, pero tras la fusión de Fandom con Gamepedia se realizó un cambio de tema, rompiendo en el proceso mis CSS y diseños, y mis ganas de continuar con la web."
+
+msgctxt "proj.data.fandom-wesnoth.feat1"
+msgid "468 pages published."
+msgstr "468 páginas publicadas."
+
+msgctxt "proj.data.fandom-wesnoth.feat2"
+msgid "First serious contact with HTML, CSS and JavaScript."
+msgstr "Primer contacto serio con HTML, CSS y JavaScript."
+
+msgctxt "proj.data.fandom-wesnoth.feat3"
+msgid "Creation of GIFs, sprite editing and design in Photoshop."
+msgstr "Creación de GIFs, edición de sprites y diseño en Photoshop."
+
+msgctxt "proj.data.fandom-wesnoth.link1"
+msgid "fandom"
+msgstr "fandom"
+
+msgctxt "proj.data.fandom-wesnoth.shot1"
+msgid "The wiki’s front page: header with the game’s shield and download links (current version, broken)."
+msgstr "La portada de la wiki: cabecera con el escudo del juego y enlaces de descarga (versión actual, rota)."
+
+msgctxt "proj.data.fandom-wesnoth.shot2"
+msgid "A faction page with tabs to jump between sides and lore panels (current version, broken)."
+msgstr "Una página de facción con pestañas para saltar entre bandos y paneles de lore (versión actual, rota)."
+
+msgctxt "proj.data.fandom-wesnoth.shot3"
+msgid "Faction units: hovering over an unit opens its tooltip, the Necrofago (current version, broken)."
+msgstr "Unidades facción: pasar sobre una unidad abre su tooltip, el Necrofago (versión actual, rota)"
+
+msgctxt "proj.data.fandom-wesnoth.shot4"
+msgid "My admin profile: over ten thousand edits and 468 pages."
+msgstr "Mi perfil de administrador: más de diez mil ediciones y 468 páginas."

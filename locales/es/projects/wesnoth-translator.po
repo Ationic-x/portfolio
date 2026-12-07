@@ -1,0 +1,52 @@
+# AT://OS — proyecto: Traductor de Wesnoth
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.wesnoth-translator.title"
+msgid "Wesnoth Translator"
+msgstr "Traductor de Wesnoth"
+
+msgctxt "proj.data.wesnoth-translator.blurb"
+msgid "Spanish translation of <i>The Battle for Wesnoth</i>, going from campaign translator to owner of the official translation server on Discord."
+msgstr "Traducción al español de <i>The Battle for Wesnoth</i>, pasando de traductor de campañas a propietario del servidor oficial de traducciones en Discord."
+
+msgctxt "proj.data.wesnoth-translator.desc1"
+msgid "As you will notice, I have been a fan of <i>The Battle for Wesnoth</i> for years, and translating its campaigns was one of the ways to give back what it had given me. I took part in several translations, the most recent among them the translation of Vientos del destino, together with other members of the team, and support localizing certain terms. Along the way I learned to distinguish between mere translation and the more complex task of localizing."
+msgstr "Como se notará, llevo años siendo fan de <i>The Battle for Wesnoth</i>, y traducir sus campañas fue una de las formas de devolverle lo que me había dado. Siendo que participé en varias traducciones, encontrándose entre lo más reciente la traducción de <i>Vientos del destino</i>, junto a otros miembros del equipo, y el apoyo localizando ciertos términos. En el camino aprendí a distinguir entre la mera traducción y la labor más compleja de localizar."
+
+msgctxt "proj.data.wesnoth-translator.desc2"
+msgid "Over time I went from being a member of the translation team to taking the reins of it, starting out in an old Google group run by Pepe, supported by the Wesnoth forum, until its later modernization carried out by my hand on Discord. The year 2023 is worth highlighting, when it experienced a revitalization, above all thanks to the joint work with Toranks. Today I am inactive, but not retired; belonging to this open source project taught me to organize myself, to understand its collaboration flows and to handle Poedit, in addition to improving my English and my narrative writing."
+msgstr "Con el tiempo pasé de ser miembro del equipo de traducciones a tomar las riendas del mismo, iniciándome en un viejo grupo de Google llevado por Pepe, apoyado en el foro de Wesnoth, hasta su posterior modernización llevada por mi mano en Discord. Siendo resaltable el año 2023 donde vivió una revitalización, sobre todo por el trabajo conjunto con Toranks. Hoy estoy inactivo, pero no retirado; pertenecer a este proyecto open source me enseñó a organizarme, a entender sus flujos de colaboración y a manejar Poedit, además de mejorar mi inglés y mi narrativa."
+
+msgctxt "proj.data.wesnoth-translator.feat1"
+msgid "Translation of campaigns into Spanish, the most recent Vientos del Destino."
+msgstr "Traducción de campañas al español, la más reciente Vientos del Destino."
+
+msgctxt "proj.data.wesnoth-translator.feat2"
+msgid "Organization and management of the Discord server for the Spanish translation of Wesnoth."
+msgstr "Organización y gestión del servidor de Discord para la traducción de Wesnoth al español."
+
+msgctxt "proj.data.wesnoth-translator.feat3"
+msgid "Migration of the Google group and the forum to Discord."
+msgstr "Migración del grupo de Google y el foro a Discord."
+
+msgctxt "proj.data.wesnoth-translator.feat4"
+msgid "Poedit, open source workflows and localization."
+msgstr "Poedit, flujos de trabajo en open source y localización."
+
+msgctxt "proj.data.wesnoth-translator.link1"
+msgid "Wesnoth Discord"
+msgstr "Wesnoth Discord"
+
+msgctxt "proj.data.wesnoth-translator.shot1"
+msgid "The game’s official Discord: showing me as part of the group of translators."
+msgstr "El Discord oficial del juego: mostrándome como parte del grupo de traductores."
+
+msgctxt "proj.data.wesnoth-translator.shot2"
+msgid "The Discord for the current translation group: showing me as owner, and there's a brief discussion about how to adapt the names."
+msgstr "El Discord del grupo de tradución actual: mostrándome como propietario y hay una breve charla sobre como adaptar los nombres."
+
+msgctxt "proj.data.wesnoth-translator.shot3"
+msgid "The old Google groups, one per game version (1.13/1.14 and 1.15/1.16)."
+msgstr "Los antiguos grupos de Google, uno por versión del juego (1.13/1.14 y 1.15/1.16)."

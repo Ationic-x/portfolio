@@ -1,0 +1,73 @@
+# AT://OS — sobre-mí (grupos de skills e historial)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "skills.groupLanguages"
+msgid "Languages"
+msgstr "Lenguajes"
+
+msgctxt "skills.groupGames"
+msgid "Games"
+msgstr "Juegos"
+
+msgctxt "skills.groupWeb"
+msgid "Web"
+msgstr "Web"
+
+msgctxt "skills.groupArt"
+msgid "Art & audio"
+msgstr "Arte & audio"
+
+msgctxt "skills.groupReverse"
+msgid "Reverse engineering"
+msgstr "Ingeniería inversa"
+
+msgctxt "skills.groupTools"
+msgid "Tools"
+msgstr "Herramientas"
+
+msgctxt "skills.months"
+msgid "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
+msgstr "ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic"
+
+msgctxt "skills.dateFull"
+msgid "{m} {d}, {y}"
+msgstr "{d} {m} {y}"
+
+# Historial: cada entrada es skills.history.<id>; su fecha vive en src/lib/data/skills.ts
+msgctxt "skills.history.wesnoth"
+msgid "Translator for Wesnoth"
+msgstr "Traductor de Wesnoth"
+
+msgctxt "skills.history.alpujarax"
+msgid "Web editing and design at Alpujarax"
+msgstr "Edición y diseños web en Alpujarax"
+
+msgctxt "skills.history.touch-solution"
+msgid "Web solutions collaboration at Touch Solutions"
+msgstr "Colaboración en resoluciones web en Touch Solutions"
+
+msgctxt "skills.history.apio"
+msgid "Internship at Apio S.R.L. (Italy)"
+msgstr "Trabajo en prácticas en Apio S.R.L. (Italia)"
+
+msgctxt "skills.history.pgo-ucam"
+msgid "Lead programmer at PGO UCAM"
+msgstr "Trabajo como programador principal en PGO UCAM"
+
+msgctxt "skills.history.talontales"
+msgid "Developer collaboration on TalonTales"
+msgstr "Colaboración como desarrollador en TalonTales"
+
+msgctxt "skills.history.seyte"
+msgid "Internship at Seyte"
+msgstr "Trabajo en prácticas en Seyte"
+
+msgctxt "skills.history.alandalus"
+msgid "C.E. in video game development at I.E.S. Al-Ándalus"
+msgstr "C.E. de videojuegos en el I.E.S. Al-Ándalus"
+
+msgctxt "skills.history.millarecs"
+msgid "Start of the Millarecs project"
+msgstr "Inicio del proyecto Millarecs"

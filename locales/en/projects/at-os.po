@@ -1,0 +1,40 @@
+# AT://OS — proyecto: AT://OS (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.at-os.title"
+msgid "AT://OS"
+msgstr ""
+
+msgctxt "proj.data.at-os.blurb"
+msgid "My portfolio turned into a retro operating system made up of windows, a terminal, folders and recycle bins that actually work, with Three.js for the 3D."
+msgstr ""
+
+msgctxt "proj.data.at-os.desc1"
+msgid "AT://OS is a portfolio with two faces: an interactive desktop that emulates a retro operating system with its draggable windows, start menu, taskbar and recycle bin, and a classic web version hosted at /web. It is built with SvelteKit and Three.js, and all the text is managed from .po files associated with the language."
+msgstr ""
+
+msgctxt "proj.data.at-os.desc2"
+msgid "The charm is not only in the aesthetics, but in that everything behaves as expected: the CMD mixes fake responses with commands that truly manipulate the system, folders nest and store files, and you can create images, texts and folders from scratch. An encyclopedia of terms that connects to Wikipedia inside a retro viewer, a simplified Paint and easter eggs waiting to be discovered. Just like settings to change the cursor, background and typography; with the Outrun background and the Windows 95 style cursors drawn by hand and by code (in part to avoid copyright)."
+msgstr ""
+
+msgctxt "proj.data.at-os.feat1"
+msgid "System of manipulable windows, recycle bin and nested folders."
+msgstr ""
+
+msgctxt "proj.data.at-os.feat2"
+msgid "CMD with real commands that live alongside the system."
+msgstr ""
+
+msgctxt "proj.data.at-os.feat3"
+msgid "Cursor, background and typography settings; own Outrun background and Windows 95 style cursors."
+msgstr ""
+
+msgctxt "proj.data.at-os.feat4"
+msgid "AT://arcade with its bestiary, Paint, retro Wikipedia viewer and easter eggs."
+msgstr ""
+
+msgctxt "proj.data.at-os.shot1"
+msgid "The AT://OS desktop: with the default desktop empty."
+msgstr ""

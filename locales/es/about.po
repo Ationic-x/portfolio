@@ -1,0 +1,52 @@
+# AT://OS — Sobre mí
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "about.heading"
+msgid "Game programmer with a weakness for low-level programming"
+msgstr "Programador de juegos con debilidad por la programación de bajo nivel"
+
+msgctxt "about.p1"
+msgid "My name is Ismael García, nicknamed <b>Ationic</b>, and I'm a video game developer."
+msgstr "Me llamo Ismael García, apodado <b>Ationic</b>, y desarrollo videojuegos."
+
+msgctxt "about.p2"
+msgid "I got started back in 2005 with my father's Commodore 128, and ever since, I've never stopped exploring new technologies and disciplines, until I found in video games the common ground where several of my interests come together."
+msgstr "Empecé allá por el 2005 con la Commodore 128 de mi padre, y desde entonces no he dejado de adentrarme en tecnologías y disciplinas nuevas, hasta encontrar en los videojuegos el punto de unión de varios de mis intereses."
+
+msgctxt "about.p3"
+msgid "Without limiting myself to any one field, I've contributed to the Durango emulator Perdita, illustrated the cover of the book <i>Poemas de la hora azul</i>, and collaborated on the translation of <i>Battle for Wesnoth</i>."
+msgstr "Sin cerrarme a nada, he contribuido en el emulador de Durango (Perdita), dibujado la portada del libro <i>Poemas de la hora azul</i> y colaborado en la traducción de <i>Battle for Wesnoth</i>."
+
+msgctxt "about.p4"
+msgid "Along the way, I've often been a source of support for my teammates, organising, explaining, and taking the lead through flat, collaborative working structures, helping us achieve our goals with a realistic approach."
+msgstr "En todo este recorrido, muchas veces he sido un punto de apoyo para mis compañeros, organizando, explicando y liderando bajo modelos de trabajo horizontal, para así alcanzar nuestras metas con realismo."
+
+msgctxt "about.p5"
+msgid "I'm currently developing my own ECS engine in Rust (<b>Millarecs</b>), while also exploring low-level programming and system optimisation. My aim is for my projects to establish an intimate connection with the people who use them, with the quality and respect they deserve."
+msgstr "Actualmente estoy desarrollando mi propio motor ECS en Rust (<b>Millarecs</b>) y coqueteo con la programación de bajo nivel y la optimización de sistemas. Mi objetivo es que mis proyectos entablen una conversación íntima con quien lo usa, con la calidad y respeto que se merece."
+
+msgctxt "about.stack"
+msgid "Stack"
+msgstr "Stack"
+
+msgctxt "about.history"
+msgid "History"
+msgstr "Historial"
+
+msgctxt "about.photo"
+msgid "photo / avatar"
+msgstr "foto / avatar"
+
+msgctxt "about.photoCaption"
+msgid "Pixel art picture of me, using a 21 colour palette on a 120x160px canvas"
+msgstr "Imagen pixel art de mí, usando una paleta de 21 colores en un lienzo de 120x160px"
+
+msgctxt "about.cvNote"
+msgid "Download my CV for more details:"
+msgstr "Descarga mi CV para más detalles:"
+
+msgctxt "about.cvButton"
+msgid "Download CV"
+msgstr "Descargar CV"

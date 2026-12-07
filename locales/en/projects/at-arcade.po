@@ -1,0 +1,40 @@
+# AT://OS — proyecto: AT://arcade (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.at-arcade.title"
+msgid "AT://arcade"
+msgstr ""
+
+msgctxt "proj.data.at-arcade.blurb"
+msgid "Vector rail shooter that lives inside my portfolio, made with Three.js and its own chiptune sounds."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.desc1"
+msgid "AT://arcade is a rail shooter that emulates the vector arcade aesthetic, built from basic geometries taken from Three.js instead of models, ships drawn with lines, chiptune sounds and simple gameplay with levels that scale in difficulty. I added it to the portfolio as an extra curiosity and, having been made in a relatively short time, I will probably have to review some design and balance concepts."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.desc2"
+msgid "The most experimentation is in the ships, with a total of 12 enemy types that vary between shields, mirrors, ghosts, kamikaze, and with the addition of a boss every five waves, making a total of 20 bosses with their attack patterns, calculating the ship’s position and then the speed to reach that position. All of this accompanied by a bestiary where you can view all the ships and bosses interactively, using multiple viewers that live alongside their descriptions."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.feat1"
+msgid "12 enemy types with their own behavior."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.feat2"
+msgid "20 boss scripts, with attack patterns calculated from destination to origin, modifying speed."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.feat3"
+msgid "Bestiary with interactive 3D models embedded in the web text."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.feat4"
+msgid "Sound and chiptune music composed in REAPER with addons."
+msgstr ""
+
+msgctxt "proj.data.at-arcade.shot1"
+msgid "The game’s start screen."
+msgstr ""

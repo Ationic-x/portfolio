@@ -1,0 +1,40 @@
+# AT://OS — proyecto: Poemas de la hora azul · Cover (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.poemas-hora-azul.title"
+msgid "Poemas de la hora azul · Cover"
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.blurb"
+msgid "Cover illustration for the poetry book <i>Poemas de la hora azul</i>, by Rocío Martínez Álvarez."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.desc1"
+msgid "I have never closed myself off to any new discipline and art was not going to be the exception, especially being a piece so present in video games, this has led me to practice various drawing styles, with works that stay archived and others more accessible from my DeviantArt (among other networks). The cover of Poemas de la hora azul is the work that went from intimate to professional."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.desc2"
+msgid "It was a commission where, starting from dialogue, we shaped the idea its author had in mind."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.feat1"
+msgid "Cover illustration for a published poetry book."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.feat2"
+msgid "Collaborative process with the author, with a satisfying outcome."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.shot1"
+msgid "The poetry book’s cover."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.shot2"
+msgid "The full illustration:."
+msgstr ""
+
+msgctxt "proj.data.poemas-hora-azul.shot3"
+msgid "An alternative version (discarded)."
+msgstr ""

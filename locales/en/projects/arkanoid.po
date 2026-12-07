@@ -1,0 +1,44 @@
+# AT://OS — proyecto: Arkanoid (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.arkanoid.title"
+msgid "Arkanoid"
+msgstr ""
+
+msgctxt "proj.data.arkanoid.blurb"
+msgid "Personal version of Arkanoid developed in libGDX for Android, used as a testing ground instead of the usual exercise."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.desc1"
+msgid "Arkanoid is part of a series of apps that helped me learn to develop on Android, made up of an endless runner, a master-detail to generate Wesnoth units, a client that consumes a Firebase API to query Ragnarok Online mobs similar to RateMyServer… Out of all of them, I highlight Arkanoid, because it did not stop at modifying the XML to have a pretty app."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.desc2"
+msgid "I highlight it because I used it as a testing ground, where tinkering with the draw buffer and other experiments gave chaotic results. Where I sought to understand beyond the basic concepts of the exercise."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.feat1"
+msgid "Arkanoid clone in libGDX for Android."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.feat2"
+msgid "Experimentation beyond the basic controls."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.link1"
+msgid "github"
+msgstr ""
+
+msgctxt "proj.data.arkanoid.shot1"
+msgid "“Dirty screen”: with the buffer left uncleared, the ball paints its whole trail."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.shot2"
+msgid "“Bigger ball”: a test with a giant ball against the colored brick rows."
+msgstr ""
+
+msgctxt "proj.data.arkanoid.shot3"
+msgid "“Background colorful”: the level on a colored background instead of the usual black."
+msgstr ""

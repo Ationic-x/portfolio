@@ -1,0 +1,52 @@
+# AT://OS — proyecto: Portal de acuñación NFT
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.portal-nft.title"
+msgid "NFT Minting Portal"
+msgstr "Portal de acuñación NFT"
+
+msgctxt "proj.data.portal-nft.blurb"
+msgid "A set of full-stack exercises and development, and NFT minting, developed during my internship at Apio S.R.L., using Node.js and Solidity."
+msgstr "Conjunto de ejercicios y desarrollo full-stack y acuñación de NFT durante mi periodo en prácticas para Apio S.R.L., usando Node.js y Solidity."
+
+msgctxt "proj.data.portal-nft.desc1"
+msgid "During my internship at Apio S.R.L., in Italy, I worked on a portal to mint tokens (NFT). It was one of my first approaches to Node and to modern JavaScript frameworks, and the project where I truly understood how NFTs and their minting work."
+msgstr "En prácticas para Apio S.R.L., en Italia, trabajé en un portal para acuñar tokens (NFT). Fue uno de mis primeros acercamientos a Node y a los frameworks modernos de JavaScript, y el proyecto en el que entendí de verdad cómo funcionan los NFT y su acuñación."
+
+msgctxt "proj.data.portal-nft.desc2"
+msgid "Along the way I learned many tools: mongoose mail systems, MongoDB, Solidity and Hardhat in the contract layer, Docker, Tally and Pipedream, among others. I lived through the deployment of my portal and its functioning in production. The code is currently not public, since it was deployed and updated from the company’s private GitLab."
+msgstr "En el proceso aprendí muchas herramientas: sistemas de correo mongoose, MongoDB, Solidity y Hardhat en la capa de contratos, Docker, Tally y Pipedream, entre otros. Viví el despliegue de mi portal y su funcionamiento en producción. El código actualmente no es público, ya que se desplegó y actualizó desde el GitLab privado de la empresa."
+
+msgctxt "proj.data.portal-nft.feat1"
+msgid "NFT minting portal, from the contract interface."
+msgstr "Portal de acuñación de NFT, de la interfaz de contrato."
+
+msgctxt "proj.data.portal-nft.feat2"
+msgid "Node.js, MongoDB and mail system."
+msgstr "Node.js, MongoDB y sistema de correo."
+
+msgctxt "proj.data.portal-nft.feat3"
+msgid "Solidity and Hardhat for the contract layer."
+msgstr "Solidity y Hardhat para la capa de contratos."
+
+msgctxt "proj.data.portal-nft.feat4"
+msgid "Docker, Pipedream and Tally as support tools."
+msgstr "Docker, Pipedream y Tally como herramientas de soporte."
+
+msgctxt "proj.data.portal-nft.link1"
+msgid "github"
+msgstr "github"
+
+msgctxt "proj.data.portal-nft.shot1"
+msgid "The minted NFT, “Apio Logo”, in the wallet’s collection on OpenSea."
+msgstr "El NFT ya acuñado, «Apio Logo», en la colección de la cartera dentro de OpenSea."
+
+msgctxt "proj.data.portal-nft.shot2"
+msgid "The transaction on Polygonscan (testnet): the NFT moves from the contract to the wallet."
+msgstr "La transacción en Polygonscan (testnet): el NFT pasa del contrato a la cartera."
+
+msgctxt "proj.data.portal-nft.shot3"
+msgid "The minting call in Postman: POST to /nfts/v0/mint with the API key in the header."
+msgstr "La llamada de acuñación en Postman: POST a /nfts/v0/mint con la API key en la cabecera."

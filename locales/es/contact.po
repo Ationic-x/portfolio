@@ -1,0 +1,56 @@
+# AT://OS — contacto
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción al español
+
+msgctxt "contact.intro"
+msgid "{a}. Write me via the form or direct email."
+msgstr "{a}. Escríbeme por el formulario o al correo directo."
+
+msgctxt "contact.name"
+msgid "name"
+msgstr "nombre"
+
+msgctxt "contact.email"
+msgid "email"
+msgstr "email"
+
+msgctxt "contact.message"
+msgid "message"
+msgstr "mensaje"
+
+msgctxt "contact.phName"
+msgid "Your name"
+msgstr "Tu nombre"
+
+msgctxt "contact.phEmail"
+msgid "you@mail.com"
+msgstr "tu@correo.com"
+
+msgctxt "contact.phMsg"
+msgid "Tell me your idea…"
+msgstr "Cuéntame tu idea…"
+
+msgctxt "contact.send"
+msgid "Send message ▸"
+msgstr "Enviar mensaje ▸"
+
+msgctxt "contact.sentTitle"
+msgid "Sending is not implemented yet."
+msgstr "El envío no está implementado todavía."
+
+msgctxt "contact.sentBody"
+msgid "This form is a sample template — it does not actually send anything."
+msgstr "Este formulario es una plantilla de muestra — no envía nada de verdad."
+
+msgctxt "contact.addrBook"
+msgid "address book"
+msgstr "libreta de direcciones"
+
+msgctxt "contact.sendHint"
+msgid "Sending is not available yet."
+msgstr "El envío no está disponible todavía."
+
+msgctxt "contact.mailKey"
+msgid "email"
+msgstr "correo"

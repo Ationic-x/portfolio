@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<title>AT://OS</title>
+	<rect width="64" height="64" rx="10" fill="#12082e" />
+	<rect x="2.5" y="2.5" width="59" height="59" rx="8" fill="none" stroke="#e9e6df" stroke-width="3" />
+	<rect x="6" y="6" width="52" height="52" rx="6" fill="none" stroke="#3b0f6e" stroke-width="1.5" opacity="0.8" />
+	<text x="32" y="42" font-family="Tahoma, 'Segoe UI', Verdana, sans-serif" font-size="22" font-weight="900" text-anchor="middle" fill="#ff6ad5">AT</text>
+</svg>

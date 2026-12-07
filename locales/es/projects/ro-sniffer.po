@@ -1,0 +1,32 @@
+# AT://OS — proyecto: RO Sniffer
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = texto en español
+
+msgctxt "proj.data.ro-sniffer.title"
+msgid "RO Sniffer"
+msgstr "RO Sniffer"
+
+msgctxt "proj.data.ro-sniffer.blurb"
+msgid "A set of optimization tools for Ragnarok Online: heat maps, alerts, logs, statistics…"
+msgstr "Conjunto de herramientas de optimización para Ragnarok Online: mapas de calor, alertas, registros, estadísticas…"
+
+msgctxt "proj.data.ro-sniffer.desc1"
+msgid "When I play in general, I tend to spend more time planning than playing: my actual game boils down to optimizing, calculating and analyzing, and the video game just becomes a graphical interface where I can put my theories to the test. That habit has led me to develop all kinds of tools in private, from spreadsheets to optimize and design builds, to a tool to find the best market route in Albion Online taking advantage of AlbiPy. RO Sniffer is one more tool on that list."
+msgstr "Cuando juego en general, tiendo a estar más tiempo planificando que jugando: mi partida real se resume en optimizar, calcular y analizar, y el videojuego solo se convierte en una interfaz gráfica en donde poner a prueba mis teorías. Esa costumbre ha hecho que desarrolle todo tipo de herramientas en mi intimidad, desde hojas de cálculo para optimizar y diseñar builds, a una herramienta para buscar la mejor ruta de mercado en Albion Online aprovechándome de AlbiPy. RO Sniffer es una herramienta más de esta lista."
+
+msgctxt "proj.data.ro-sniffer.desc2"
+msgid "RO Sniffer was born reading the network packets the Ragnarok Online client receives (hence the name), but they fell short for certain information. Taking the leap to reading RAM memory in real time made it more precise, but also more difficult because of barriers like GepardShield. Even so, my previous experience doing reverse engineering of RO clients, my years collaborating in the rAthena community and on some servers like TalonTales, made my work easier. The project is currently stopped until I return to RO."
+msgstr "RO Sniffer nació leyendo los paquetes de red que recibe el cliente de Ragnarok Online (de ahí el nombre), pero se quedaban cortos para cierta información. Dando el salto a leer la memoria RAM en tiempo real, esto lo volvió más preciso, pero a su vez más difícil por barreras como GepardShield. Aún con ello mi experiencia previa haciendo ingeniería inversa de clientes de RO, mis años colaborando en la comunidad de rAthena y en algunos servidores como TalonTales, facilitaron mi trabajo. Actualmente el proyecto está detenido hasta que vuelva al RO."
+
+msgctxt "proj.data.ro-sniffer.feat1"
+msgid "Real-time memory reading of a RO client."
+msgstr "Lectura en tiempo real en memoria de un cliente RO."
+
+msgctxt "proj.data.ro-sniffer.feat2"
+msgid "Conversion, logging and analysis of the data in memory."
+msgstr "Conversión, registro y análisis de los datos en memoria."
+
+msgctxt "proj.data.ro-sniffer.shot1"
+msgid "The debugger attached to the client: mob data read from memory and dumped to the terminal."
+msgstr "El depurador adjunto al cliente: datos del mob leídos desde la memoria y volcados en la terminal."

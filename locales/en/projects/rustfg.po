@@ -1,0 +1,52 @@
+# AT://OS — proyecto: RustFG (inglés)
+# msgctxt  = dominio.clave
+# msgid    = texto en inglés
+# msgstr   = traducción (vacío = usa el msgid)
+
+msgctxt "proj.data.rustfg.title"
+msgid "RustFG"
+msgstr ""
+
+msgctxt "proj.data.rustfg.blurb"
+msgid "Fighting game in Rust compatible with M.U.G.E.N content, developed as my final degree project in a span of three months (two months of actual programming)."
+msgstr ""
+
+msgctxt "proj.data.rustfg.desc1"
+msgid "RustFG is a fighting game that uses Ikemen GO as a reference, seeking with it to be modular and expandable with M.U.G.E.N content. Its development covers the game itself, design and flow diagrams, a presentation and its subsequent defense, while doing my internship in parallel."
+msgstr ""
+
+msgctxt "proj.data.rustfg.desc2"
+msgid "RustFG was my first serious contact with Rust, and above all with a somewhat unfamiliar framework: Piston. Every obstacle and advance was a lesson: lifetimes, synchronization with Mutex, sRGB palette issues, unit tests and, above all, a reader for M.U.G.E.N’s proprietary formats (sprites, animations and palettes)."
+msgstr ""
+
+msgctxt "proj.data.rustfg.feat1"
+msgid "Reader for M.U.G.E.N formats: sprites, animations and palettes."
+msgstr ""
+
+msgctxt "proj.data.rustfg.feat2"
+msgid "In search of a modular system, inspired by Ikemen GO."
+msgstr ""
+
+msgctxt "proj.data.rustfg.feat3"
+msgid "Lifetimes, Mutex, command buffer, interfaces and error handling in a first serious project with Rust."
+msgstr ""
+
+msgctxt "proj.data.rustfg.feat4"
+msgid "Final degree project with presentation, defense and design and flow diagrams."
+msgstr ""
+
+msgctxt "proj.data.rustfg.link1"
+msgid "github"
+msgstr ""
+
+msgctxt "proj.data.rustfg.shot1"
+msgid "The game’s main menu"
+msgstr ""
+
+msgctxt "proj.data.rustfg.shot2"
+msgid "Character and palette select with M.U.G.E.N content: Kung Fu Man (kfm)."
+msgstr ""
+
+msgctxt "proj.data.rustfg.shot3"
+msgid "A fight: in the scene, we can see the player one executing a special skill"
+msgstr ""
