@@ -17,7 +17,7 @@ msgstr "Millarecs empezó con la idea de desarrollar un juego usando el paradigm
 
 msgctxt "proj.data.millarecs.desc2"
 msgid "Building it made me learn and dig deeper into low-level knowledge: sequential storage (LIFO, FIFO, swap-remove) and custom structures like sparse sets; paging, pointers and memory management; synchronization and parallelism, tied to the study of cases like data races and the ABA problem; RAII-style safety; and learning how to use and make the most of macros in Rust."
-msgstr "Construirlo me hizo aprender y profundizar en conocimiento de bajo nivel: almacenamiento secuencial (LIFO, FIFO, swap-remove) y estructuras a medida como los sparse sets; paginación, punteros y tratamiento de memoria; sincronización y paralelismo, ligados al estudio de casos como la carrera de datos y el problema ABA; seguridad tipo RAII; y el aprendizaje de cómo usar y aprovechar las macros en Rust."
+msgstr "Construirlo me hizo aprender y profundizar en conocimientos de bajo nivel: almacenamiento secuencial (LIFO, FIFO, swap-remove) y estructuras a medida como los sparse sets; paginación, punteros y tratamiento de memoria; sincronización y paralelismo, ligados al estudio de casos como la carrera de datos y el problema ABA; seguridad tipo RAII; y el aprendizaje de cómo usar y aprovechar las macros en Rust."
 
 msgctxt "proj.data.millarecs.desc3"
 msgid "The project is still growing, aiming at a graphics engine built on WGPU, a physics engine and a range of improvements such as hysteresis, hierarchies, serialization or deeper research into fragmented archetypes."
@@ -53,7 +53,7 @@ msgstr "Logotipo del motor: el icono es una simplificación de un cuenco oculado
 
 msgctxt "proj.data.millarecs.shot2"
 msgid "Bullet hell bench: basic example of a bullet hell style videogame."
-msgstr "Bench «bullet hell»: ejemplo básico de un videojuego tipo bullet hell."
+msgstr "Bench bullet hell: ejemplo básico de un videojuego tipo bullet hell."
 
 msgctxt "proj.data.millarecs.shot3"
 msgid "Boids bench with parallel queries: 2160 entities on the multi-threaded executor."

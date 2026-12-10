@@ -12,8 +12,8 @@ msgid "Roguelike with a basic combat system, made as a team for the game jam <i>
 msgstr "Roguelike con sistema básico de combate, hecho en equipo para la game jam <i>Jam Attack</i>, usando un sistema de mejoras, un mapa procedimental y culminando con un jefe que da nombre al juego."
 
 msgctxt "proj.data.anaklettor.desc1"
-msgid "In Anaklettor you advance through screens packed with enemies until you defeat Anaklettor. I developed it with my classmates from the C.E. de Videojuegos in a very limited amount of time; the project was designed with a laid-back feel that invited replayability through short runs. The map is generated procedurally, starting from a central starting zone, all the way to the end point where the boss awaits, with difficulty rising as you go deeper. Leveling up offers random bonuses to choose from, adding variety between runs."
-msgstr "En Anaklettor avanzas por pantallas plagadas de enemigos hasta derrotar a Anaklettor. Lo desarrollé con mis compañeros del C.E. de Videojuegos en un tiempo bastante limitado, el proyecto se planteó con un diseño desenfadado que invitase a la rejugabilidad a través de partidas cortas. El mapa se genera de forma procedimental, partiendo de una zona inicial central, hasta el punto final donde espera el jefe, con una dificultad creciente según te adentras. Subir de nivel ofrece bonus aleatorios elegibles, ofreciendo variedad entre partidas."
+msgid "In Anaklettor you advance through screens packed with enemies until you defeat Anaklettor. I developed it with my classmates from the <i>C.E. de Videojuegos</i> in a very limited amount of time; the project was designed with a laid-back feel that invited replayability through short runs. The map is generated procedurally, starting from a central starting zone, all the way to the end point where the boss awaits, with difficulty rising as you go deeper. Leveling up offers random bonuses to choose from, adding variety between runs."
+msgstr "En Anaklettor avanzas por pantallas plagadas de enemigos hasta derrotar a Anaklettor. Lo desarrollé con mis compañeros del <i>C.E. de Videojuegos</i> en un tiempo bastante limitado, el proyecto se planteó con un diseño desenfadado que invitase a la rejugabilidad a través de partidas cortas. El mapa se genera de forma procedimental, partiendo de una zona inicial central, hasta el punto final donde espera el jefe, con una dificultad creciente según te adentras. Subir de nivel ofrece bonus aleatorios elegibles, ofreciendo variedad entre partidas."
 
 msgctxt "proj.data.anaklettor.desc2"
 msgid "During development I programmed: the procedural map generator built on a binary system that calculated the route to the boss and assigned the adjacent maps, the HLSL shaders for the minimap and the animated materials, the player’s state machine and leveling system, all organized through abstractions and interfaces, the camera and the general character design (animation and control). I also collaborated on the enemy AI, the HUD and the start menus. Along the way I acted as support, coordination and supervision: we initially started from a Scrum model that we adapted to what the group really needed to reach the goal. As an extra I designed the logo of our fictional company, <b>Alindalus</b>, and the game icons, later published on itch.io."
@@ -54,3 +54,7 @@ msgstr "El punto inicial de la aventura, con una HUD básica explicando los cont
 msgctxt "proj.data.anaklettor.shot3"
 msgid "The final boss intro: Anakletor facing the knight, among skeletons."
 msgstr "Presentación del jefe final: Anakletor frente al caballero, entre esqueletos."
+
+msgctxt "proj.data.anaklettor.shot4"
+msgid "Alindalus logo set."
+msgstr "Grupo de logotipos de Alindalus."

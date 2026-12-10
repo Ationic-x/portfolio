@@ -24,7 +24,7 @@ msgid "It is now safe to turn off your computer."
 msgstr ""
 
 msgctxt "boot.offSub"
-msgid "(Kidding — this is a website. Still cool, right?)"
+msgid "(Kidding — this is a website.)"
 msgstr ""
 
 msgctxt "boot.powerOn"

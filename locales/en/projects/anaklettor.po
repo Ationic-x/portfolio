@@ -12,7 +12,7 @@ msgid "Roguelike with a basic combat system, made as a team for the game jam <i>
 msgstr ""
 
 msgctxt "proj.data.anaklettor.desc1"
-msgid "In Anaklettor you advance through screens packed with enemies until you defeat Anaklettor. I developed it with my classmates from the C.E. de Videojuegos in a very limited amount of time; the project was designed with a laid-back feel that invited replayability through short runs. The map is generated procedurally, starting from a central starting zone, all the way to the end point where the boss awaits, with difficulty rising as you go deeper. Leveling up offers random bonuses to choose from, adding variety between runs."
+msgid "In Anaklettor you advance through screens packed with enemies until you defeat Anaklettor. I developed it with my classmates from the <i>C.E. de Videojuegos</i> in a very limited amount of time; the project was designed with a laid-back feel that invited replayability through short runs. The map is generated procedurally, starting from a central starting zone, all the way to the end point where the boss awaits, with difficulty rising as you go deeper. Leveling up offers random bonuses to choose from, adding variety between runs."
 msgstr ""
 
 msgctxt "proj.data.anaklettor.desc2"
@@ -53,4 +53,8 @@ msgstr ""
 
 msgctxt "proj.data.anaklettor.shot3"
 msgid "The final boss intro: Anakletor facing the knight, among skeletons."
+msgstr ""
+
+msgctxt "proj.data.anaklettor.shot4"
+msgid "Alindalus logo set."
 msgstr ""

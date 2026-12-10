@@ -16,7 +16,7 @@ msgid "During my internship at Apio S.R.L., in Italy, I worked on a portal to mi
 msgstr ""
 
 msgctxt "proj.data.portal-nft.desc2"
-msgid "Along the way I learned many tools: mongoose mail systems, MongoDB, Solidity and Hardhat in the contract layer, Docker, Tally and Pipedream, among others. I lived through the deployment of my portal and its functioning in production. The code is currently not public, since it was deployed and updated from the company’s private GitLab."
+msgid "Along the way I learned many tools: mail systems, MongoDB, Solidity and Hardhat in the contract layer, Docker, Tally and Pipedream, among others. I lived through the deployment of my portal and its functioning in production. The code is currently not public, since it was deployed and updated from the company’s private GitLab."
 msgstr ""
 
 msgctxt "proj.data.portal-nft.feat1"
@@ -40,7 +40,7 @@ msgid "github"
 msgstr ""
 
 msgctxt "proj.data.portal-nft.shot1"
-msgid "The minted NFT, “Apio Logo”, in the wallet’s collection on OpenSea."
+msgid "The minted NFT, Apio Logo, in the wallet’s collection on OpenSea."
 msgstr ""
 
 msgctxt "proj.data.portal-nft.shot2"

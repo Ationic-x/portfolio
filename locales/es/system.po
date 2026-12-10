@@ -24,8 +24,8 @@ msgid "It is now safe to turn off your computer."
 msgstr "Ahora puedes apagar el equipo."
 
 msgctxt "boot.offSub"
-msgid "(Kidding — this is a website. Still cool, right?)"
-msgstr "(Es broma — esto es una web. Pero mola, ¿verdad?)"
+msgid "(Kidding — this is a website.)"
+msgstr "(Es broma — esto es una web.)"
 
 msgctxt "boot.powerOn"
 msgid "Power on again ▸"

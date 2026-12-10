@@ -32,13 +32,13 @@ msgid "github"
 msgstr ""
 
 msgctxt "proj.data.arkanoid.shot1"
-msgid "“Dirty screen”: with the buffer left uncleared, the ball paints its whole trail."
+msgid "Dirty screen: with the buffer left uncleared, the ball paints its whole trail."
 msgstr ""
 
 msgctxt "proj.data.arkanoid.shot2"
-msgid "“Bigger ball”: a test with a giant ball against the colored brick rows."
+msgid "Bigger ball: a test with a giant ball against the colored brick rows."
 msgstr ""
 
 msgctxt "proj.data.arkanoid.shot3"
-msgid "“Background colorful”: the level on a colored background instead of the usual black."
+msgid "Background colorful: the level on a colored background instead of the usual black."
 msgstr ""

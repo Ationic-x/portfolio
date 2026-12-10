@@ -65,8 +65,8 @@ msgid "Internship at Seyte"
 msgstr "Trabajo en prácticas en Seyte"
 
 msgctxt "skills.history.alandalus"
-msgid "C.E. in video game development at I.E.S. Al-Ándalus"
-msgstr "C.E. de videojuegos en el I.E.S. Al-Ándalus"
+msgid "<i>C.E. de Videojuegos</i> at I.E.S. Al-Ándalus"
+msgstr "<i>C.E. de Videojuegos</i> en el I.E.S. Al-Ándalus"
 
 msgctxt "skills.history.millarecs"
 msgid "Start of the Millarecs project"
