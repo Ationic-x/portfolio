@@ -1,0 +1,733 @@
+# AT://OS — wiki (enciclopedia y términos)
+# msgctxt  = dominio.clave
+# msgid    = texto fuente (inglés)
+# msgstr   = traducción (vacío = usa el msgid)
+
+# — Encyclopedia UI —
+
+msgctxt "wiki.fail"
+msgid "The article could not be loaded."
+msgstr ""
+
+msgctxt "wiki.onlyIn"
+msgid "This article is only available in {lang}."
+msgstr ""
+
+msgctxt "wiki.viewIn"
+msgid "View it in {lang} ▸"
+msgstr ""
+
+msgctxt "wiki.langEs"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "wiki.langEn"
+msgid "English"
+msgstr ""
+
+msgctxt "wiki.home"
+msgid "AT://Net encyclopedia"
+msgstr ""
+
+msgctxt "wiki.transferring"
+msgid "transferring {title}…  56.6 kbps"
+msgstr ""
+
+# — Términos de la enciclopedia —
+
+msgctxt "wiki.terms.global-game-jam.match"
+msgid "Global Game Jam"
+msgstr ""
+
+msgctxt "wiki.terms.global-game-jam.title"
+msgid "Global Game Jam"
+msgstr ""
+
+msgctxt "wiki.terms.game-jam.match"
+msgid "game jam"
+msgstr ""
+
+msgctxt "wiki.terms.game-jam.title"
+msgid "Game jam"
+msgstr ""
+
+msgctxt "wiki.terms.jams.match"
+msgid "jams"
+msgstr ""
+
+msgctxt "wiki.terms.jams.title"
+msgid "Game jam"
+msgstr ""
+
+msgctxt "wiki.terms.roguelike.match"
+msgid "roguelike"
+msgstr ""
+
+msgctxt "wiki.terms.roguelike.title"
+msgid "Roguelike"
+msgstr ""
+
+msgctxt "wiki.terms.metroidvania.match"
+msgid "metroidvania"
+msgstr ""
+
+msgctxt "wiki.terms.metroidvania.title"
+msgid "Metroidvania"
+msgstr ""
+
+msgctxt "wiki.terms.speedrunning.match"
+msgid "speedrunning"
+msgstr ""
+
+msgctxt "wiki.terms.speedrunning.title"
+msgid "Speedrunning"
+msgstr ""
+
+msgctxt "wiki.terms.speedrun.match"
+msgid "speedrun"
+msgstr ""
+
+msgctxt "wiki.terms.speedrun.title"
+msgid "Speedrun"
+msgstr ""
+
+msgctxt "wiki.terms.shader.match"
+msgid "shader"
+msgstr ""
+
+msgctxt "wiki.terms.shader.title"
+msgid "Shader"
+msgstr ""
+
+msgctxt "wiki.terms.ecs.match"
+msgid "ECS"
+msgstr ""
+
+msgctxt "wiki.terms.ecs.title"
+msgid "Entity component system"
+msgstr ""
+
+msgctxt "wiki.terms.webgl.match"
+msgid "WebGL"
+msgstr ""
+
+msgctxt "wiki.terms.webgl.title"
+msgid "WebGL"
+msgstr ""
+
+msgctxt "wiki.terms.glsl.match"
+msgid "GLSL"
+msgstr ""
+
+msgctxt "wiki.terms.glsl.title"
+msgid "OpenGL Shading Language"
+msgstr ""
+
+msgctxt "wiki.terms.synthwave.match"
+msgid "synthwave"
+msgstr ""
+
+msgctxt "wiki.terms.synthwave.title"
+msgid "Synthwave"
+msgstr ""
+
+msgctxt "wiki.terms.devlog.match"
+msgid "devlog"
+msgstr ""
+
+msgctxt "wiki.terms.devlog.title"
+msgid "Devlog"
+msgstr ""
+
+msgctxt "wiki.terms.itch-io.match"
+msgid "itch.io"
+msgstr ""
+
+msgctxt "wiki.terms.itch-io.title"
+msgid "Itch.io"
+msgstr ""
+
+msgctxt "wiki.terms.modem.match"
+msgid "56.6 kbps"
+msgstr ""
+
+msgctxt "wiki.terms.modem.title"
+msgid "Modem"
+msgstr ""
+
+msgctxt "wiki.terms.rust.match"
+msgid "Rust"
+msgstr ""
+
+msgctxt "wiki.terms.rust.title"
+msgid "Rust (programming language)"
+msgstr ""
+
+msgctxt "wiki.terms.svelte.match"
+msgid "Svelte"
+msgstr ""
+
+msgctxt "wiki.terms.svelte.title"
+msgid "Svelte"
+msgstr ""
+
+msgctxt "wiki.terms.typescript.match"
+msgid "TypeScript"
+msgstr ""
+
+msgctxt "wiki.terms.typescript.title"
+msgid "TypeScript"
+msgstr ""
+
+msgctxt "wiki.terms.three-js.match"
+msgid "Three.js"
+msgstr ""
+
+msgctxt "wiki.terms.three-js.title"
+msgid "Three.js"
+msgstr ""
+
+msgctxt "wiki.terms.libgdx.match"
+msgid "libGDX"
+msgstr ""
+
+msgctxt "wiki.terms.libgdx.title"
+msgid "LibGDX"
+msgstr ""
+
+msgctxt "wiki.terms.mugen.match"
+msgid "M.U.G.E.N"
+msgstr ""
+
+msgctxt "wiki.terms.mugen.title"
+msgid "M.U.G.E.N"
+msgstr ""
+
+msgctxt "wiki.terms.ghidra.match"
+msgid "Ghidra"
+msgstr ""
+
+msgctxt "wiki.terms.ghidra.title"
+msgid "Ghidra"
+msgstr ""
+
+msgctxt "wiki.terms.docker.match"
+msgid "Docker"
+msgstr ""
+
+msgctxt "wiki.terms.docker.title"
+msgid "Docker (software)"
+msgstr ""
+
+msgctxt "wiki.terms.mongodb.match"
+msgid "MongoDB"
+msgstr ""
+
+msgctxt "wiki.terms.mongodb.title"
+msgid "MongoDB"
+msgstr ""
+
+msgctxt "wiki.terms.mysql.match"
+msgid "MySQL"
+msgstr ""
+
+msgctxt "wiki.terms.mysql.title"
+msgid "MySQL"
+msgstr ""
+
+msgctxt "wiki.terms.angular.match"
+msgid "Angular"
+msgstr ""
+
+msgctxt "wiki.terms.angular.title"
+msgid "Angular (web framework)"
+msgstr ""
+
+msgctxt "wiki.terms.laravel.match"
+msgid "Laravel"
+msgstr ""
+
+msgctxt "wiki.terms.laravel.title"
+msgid "Laravel"
+msgstr ""
+
+msgctxt "wiki.terms.wordpress.match"
+msgid "WordPress"
+msgstr ""
+
+msgctxt "wiki.terms.wordpress.title"
+msgid "WordPress"
+msgstr ""
+
+msgctxt "wiki.terms.blender.match"
+msgid "Blender"
+msgstr ""
+
+msgctxt "wiki.terms.blender.title"
+msgid "Blender (software)"
+msgstr ""
+
+msgctxt "wiki.terms.aseprite.match"
+msgid "Aseprite"
+msgstr ""
+
+msgctxt "wiki.terms.aseprite.title"
+msgid "Aseprite"
+msgstr ""
+
+msgctxt "wiki.terms.cheat-engine.match"
+msgid "Cheat Engine"
+msgstr ""
+
+msgctxt "wiki.terms.cheat-engine.title"
+msgid "Cheat Engine"
+msgstr ""
+
+msgctxt "wiki.terms.python.match"
+msgid "Python"
+msgstr ""
+
+msgctxt "wiki.terms.python.title"
+msgid "Python (programming language)"
+msgstr ""
+
+msgctxt "wiki.terms.java.match"
+msgid "Java"
+msgstr ""
+
+msgctxt "wiki.terms.java.title"
+msgid "Java (programming language)"
+msgstr ""
+
+msgctxt "wiki.terms.javascript.match"
+msgid "JavaScript"
+msgstr ""
+
+msgctxt "wiki.terms.javascript.title"
+msgid "JavaScript"
+msgstr ""
+
+msgctxt "wiki.terms.android.match"
+msgid "Android"
+msgstr ""
+
+msgctxt "wiki.terms.android.title"
+msgid "Android (operating system)"
+msgstr ""
+
+msgctxt "wiki.terms.node-js.match"
+msgid "Node.js"
+msgstr ""
+
+msgctxt "wiki.terms.node-js.title"
+msgid "Node.js"
+msgstr ""
+
+msgctxt "wiki.terms.hlsl.match"
+msgid "HLSL"
+msgstr ""
+
+msgctxt "wiki.terms.hlsl.title"
+msgid "HLSL"
+msgstr ""
+
+msgctxt "wiki.terms.sveltekit.match"
+msgid "SvelteKit"
+msgstr ""
+
+msgctxt "wiki.terms.sveltekit.title"
+msgid "SvelteKit"
+msgstr ""
+
+msgctxt "wiki.terms.godot.match"
+msgid "Godot"
+msgstr ""
+
+msgctxt "wiki.terms.godot.title"
+msgid "Godot (game engine)"
+msgstr ""
+
+msgctxt "wiki.terms.unity.match"
+msgid "Unity"
+msgstr ""
+
+msgctxt "wiki.terms.unity.title"
+msgid "Unity (game engine)"
+msgstr ""
+
+msgctxt "wiki.terms.commodore-128.match"
+msgid "Commodore 128"
+msgstr ""
+
+msgctxt "wiki.terms.commodore-128.title"
+msgid "Commodore 128"
+msgstr ""
+
+msgctxt "wiki.terms.commodore.match"
+msgid "Commodore"
+msgstr ""
+
+msgctxt "wiki.terms.commodore.title"
+msgid "Commodore"
+msgstr ""
+
+msgctxt "wiki.terms.lifo.match"
+msgid "LIFO"
+msgstr ""
+
+msgctxt "wiki.terms.lifo.title"
+msgid "LIFO (computing)"
+msgstr ""
+
+msgctxt "wiki.terms.fifo.match"
+msgid "FIFO"
+msgstr ""
+
+msgctxt "wiki.terms.fifo.title"
+msgid "FIFO (computing)"
+msgstr ""
+
+msgctxt "wiki.terms.aba-problem.match"
+msgid "ABA problem"
+msgstr ""
+
+msgctxt "wiki.terms.aba-problem.title"
+msgid "ABA problem"
+msgstr ""
+
+msgctxt "wiki.terms.apple-ii.match"
+msgid "Apple II"
+msgstr ""
+
+msgctxt "wiki.terms.apple-ii.title"
+msgid "Apple II"
+msgstr ""
+
+msgctxt "wiki.terms.ntsc.match"
+msgid "NTSC"
+msgstr ""
+
+msgctxt "wiki.terms.ntsc.title"
+msgid "NTSC"
+msgstr ""
+
+msgctxt "wiki.terms.electronic-arts.match"
+msgid "Electronic Arts"
+msgstr ""
+
+msgctxt "wiki.terms.electronic-arts.title"
+msgid "Electronic Arts"
+msgstr ""
+
+msgctxt "wiki.terms.terraria.match"
+msgid "Terraria"
+msgstr ""
+
+msgctxt "wiki.terms.terraria.title"
+msgid "Terraria"
+msgstr ""
+
+msgctxt "wiki.terms.yaml.match"
+msgid "YAML"
+msgstr ""
+
+msgctxt "wiki.terms.yaml.title"
+msgid "YAML"
+msgstr ""
+
+msgctxt "wiki.terms.discord.match"
+msgid "Discord"
+msgstr ""
+
+msgctxt "wiki.terms.discord.title"
+msgid "Discord"
+msgstr ""
+
+msgctxt "wiki.terms.webgpu.match"
+msgid "WebGPU"
+msgstr ""
+
+msgctxt "wiki.terms.webgpu.title"
+msgid "WebGPU"
+msgstr ""
+
+msgctxt "wiki.terms.raii.match"
+msgid "RAII"
+msgstr ""
+
+msgctxt "wiki.terms.raii.title"
+msgid "RAII"
+msgstr ""
+
+msgctxt "wiki.terms.sparse-set.match"
+msgid "sparse sets"
+msgstr ""
+
+msgctxt "wiki.terms.sparse-set.title"
+msgid "Sparse set"
+msgstr ""
+
+msgctxt "wiki.terms.bevy.match"
+msgid "Bevy"
+msgstr ""
+
+msgctxt "wiki.terms.bevy.title"
+msgid "Bevy (game engine)"
+msgstr ""
+
+msgctxt "wiki.terms.hud.match"
+msgid "HUD"
+msgstr ""
+
+msgctxt "wiki.terms.hud.title"
+msgid "HUD"
+msgstr ""
+
+
+msgctxt "wiki.terms.battle-for-wesnoth-the.match"
+msgid "The battle for wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.battle-for-wesnoth-the.title"
+msgid "Battle for Wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.battle-for-wesnoth-2.match"
+msgid "battle for wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.battle-for-wesnoth-2.title"
+msgid "Battle for Wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.wesnoth.match"
+msgid "wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.wesnoth.title"
+msgid "Battle for Wesnoth"
+msgstr ""
+
+msgctxt "wiki.terms.html.match"
+msgid "HTML"
+msgstr ""
+
+msgctxt "wiki.terms.html.title"
+msgid "HTML"
+msgstr ""
+
+msgctxt "wiki.terms.css.match"
+msgid "CSS"
+msgstr ""
+
+msgctxt "wiki.terms.css.title"
+msgid "CSS"
+msgstr ""
+
+msgctxt "wiki.terms.fandom.match"
+msgid "Fandom"
+msgstr ""
+
+msgctxt "wiki.terms.fandom.title"
+msgid "Fandom (website)"
+msgstr ""
+
+msgctxt "wiki.terms.mos-6502.match"
+msgid "65c02"
+msgstr ""
+
+msgctxt "wiki.terms.mos-6502.title"
+msgid "MOS Technology 6502"
+msgstr ""
+
+msgctxt "wiki.terms.sprites.match"
+msgid "sprites"
+msgstr ""
+
+msgctxt "wiki.terms.sprites.title"
+msgid "Sprite (computer graphics)"
+msgstr ""
+
+msgctxt "wiki.terms.sprite.match"
+msgid "sprite"
+msgstr ""
+
+msgctxt "wiki.terms.sprite.title"
+msgid "Sprite (computer graphics)"
+msgstr ""
+
+msgctxt "wiki.terms.poedit.match"
+msgid "Poedit"
+msgstr ""
+
+msgctxt "wiki.terms.poedit.title"
+msgid "Poedit"
+msgstr ""
+
+msgctxt "wiki.terms.procedural-generation.match"
+msgid "procedural"
+msgstr ""
+
+msgctxt "wiki.terms.procedural-generation.title"
+msgid "Procedural generation"
+msgstr ""
+
+msgctxt "wiki.terms.almeria.match"
+msgid "Almería"
+msgstr ""
+
+msgctxt "wiki.terms.almeria.title"
+msgid "Almería"
+msgstr ""
+
+msgctxt "wiki.terms.software-bug.match"
+msgid "bug"
+msgstr ""
+
+msgctxt "wiki.terms.software-bug.title"
+msgid "Software bug"
+msgstr ""
+
+msgctxt "wiki.terms.microsoft-windows.match"
+msgid "Windows"
+msgstr ""
+
+msgctxt "wiki.terms.microsoft-windows.title"
+msgid "Microsoft Windows"
+msgstr ""
+
+msgctxt "wiki.terms.7400-series.match"
+msgid "74-series"
+msgstr ""
+
+msgctxt "wiki.terms.7400-series.title"
+msgid "7400-series integrated circuits"
+msgstr ""
+
+msgctxt "wiki.terms.serialization.match"
+msgid "serialization"
+msgstr ""
+
+msgctxt "wiki.terms.serialization.title"
+msgid "Serialization"
+msgstr ""
+
+msgctxt "wiki.terms.srgb.match"
+msgid "sRGB"
+msgstr ""
+
+msgctxt "wiki.terms.srgb.title"
+msgid "sRGB"
+msgstr ""
+
+msgctxt "wiki.terms.unit-testing.match"
+msgid "unit testing"
+msgstr ""
+
+msgctxt "wiki.terms.unit-testing.title"
+msgid "Unit testing"
+msgstr ""
+
+msgctxt "wiki.terms.nft.match"
+msgid "NFT"
+msgstr ""
+
+msgctxt "wiki.terms.nft.title"
+msgid "Non-fungible token"
+msgstr ""
+
+msgctxt "wiki.terms.gitlab.match"
+msgid "GitLab"
+msgstr ""
+
+msgctxt "wiki.terms.gitlab.title"
+msgid "GitLab"
+msgstr ""
+
+msgctxt "wiki.terms.github.match"
+msgid "GitHub"
+msgstr ""
+
+msgctxt "wiki.terms.github.title"
+msgid "GitHub"
+msgstr ""
+
+msgctxt "wiki.terms.ragnarok-online.match"
+msgid "Ragnarok Online"
+msgstr ""
+
+msgctxt "wiki.terms.ragnarok-online.title"
+msgid "Ragnarok Online"
+msgstr ""
+
+msgctxt "wiki.terms.ram.match"
+msgid "RAM"
+msgstr ""
+
+msgctxt "wiki.terms.ram.title"
+msgid "Random-access memory"
+msgstr ""
+
+msgctxt "wiki.terms.cmd.match"
+msgid "CMD"
+msgstr ""
+
+msgctxt "wiki.terms.cmd.title"
+msgid "Command Prompt"
+msgstr ""
+
+msgctxt "wiki.terms.wikipedia.match"
+msgid "Wikipedia"
+msgstr ""
+
+msgctxt "wiki.terms.wikipedia.title"
+msgid "Wikipedia"
+msgstr ""
+
+msgctxt "wiki.terms.windows-95.match"
+msgid "Windows 95"
+msgstr ""
+
+msgctxt "wiki.terms.windows-95.title"
+msgid "Windows 95"
+msgstr ""
+
+msgctxt "wiki.terms.rail-shooter.match"
+msgid "rail shooter"
+msgstr ""
+
+msgctxt "wiki.terms.rail-shooter.title"
+msgid "Rail shooter"
+msgstr ""
+
+msgctxt "wiki.terms.vector-graphics.match"
+msgid "vector"
+msgstr ""
+
+msgctxt "wiki.terms.vector-graphics.title"
+msgid "Vector graphics"
+msgstr ""
+
+msgctxt "wiki.terms.chiptune.match"
+msgid "chiptune"
+msgstr ""
+
+msgctxt "wiki.terms.chiptune.title"
+msgid "Chiptune"
+msgstr ""
+
+msgctxt "wiki.terms.reaper.match"
+msgid "REAPER"
+msgstr ""
+
+msgctxt "wiki.terms.reaper.title"
+msgid "REAPER"
+msgstr ""
+
+msgctxt "wiki.terms.outrun.match"
+msgid "Outrun"
+msgstr ""
+
+msgctxt "wiki.terms.outrun.title"
+msgid "Outrun"
+msgstr ""

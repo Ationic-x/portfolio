@@ -12,10 +12,9 @@ interface Term {
 const TERM_COUNT = 85;
 
 function terms(lang: Lang): Term[] {
-	const domain = ui[lang].wiki as unknown as Record<string, Record<string, string>>;
+	const domain = ui[lang].wiki as unknown as { terms?: Record<string, Record<string, string>> };
 	const out: Term[] = [];
-	for (let n = 1; n <= TERM_COUNT; n++) {
-		const entry = domain['terms' + n];
+	for (const entry of Object.values(domain.terms ?? {})) {
 		if (entry?.match && entry?.title) out.push({ match: entry.match, title: entry.title });
 	}
 	return out;
