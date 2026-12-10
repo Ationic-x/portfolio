@@ -81,8 +81,8 @@
 		element.addEventListener('pointerup', onUp);
 	}
 
-	const MIN_W = 280;
-	const MIN_H = 150;
+	const MIN_W = 500;
+	const MIN_H = 300;
 
 	type ResizeDir = 'n' | 's' | 'e' | 'w' | 'nw' | 'ne' | 'sw' | 'se';
 
