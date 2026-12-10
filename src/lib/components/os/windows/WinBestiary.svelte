@@ -1051,6 +1051,7 @@
 				<button
 					class="nav-arrow left"
 					aria-label={strings.bestiary.prev}
+					data-cursor="pointer"
 					onclick={(event) => {
 						event.stopPropagation();
 						cycleMode(0, -1);
@@ -1059,6 +1060,7 @@
 				<button
 					class="nav-arrow right"
 					aria-label={strings.bestiary.next}
+					data-cursor="pointer"
 					onclick={(event) => {
 						event.stopPropagation();
 						cycleMode(0, 1);
@@ -1088,6 +1090,7 @@
 					<button
 						class="nav-arrow left"
 						aria-label={strings.bestiary.prev}
+						data-cursor="pointer"
 						onclick={(event) => {
 							event.stopPropagation();
 							cycleMode(i, -1);
@@ -1096,6 +1099,7 @@
 					<button
 						class="nav-arrow right"
 						aria-label={strings.bestiary.next}
+						data-cursor="pointer"
 						onclick={(event) => {
 							event.stopPropagation();
 							cycleMode(i, 1);
@@ -1131,6 +1135,7 @@
 					<button
 						class="nav-arrow left"
 						aria-label={strings.bestiary.prev}
+						data-cursor="pointer"
 						onclick={(event) => {
 							event.stopPropagation();
 							cycleMode(viewerIndex, -1);
@@ -1139,6 +1144,7 @@
 					<button
 						class="nav-arrow right"
 						aria-label={strings.bestiary.next}
+						data-cursor="pointer"
 						onclick={(event) => {
 							event.stopPropagation();
 							cycleMode(viewerIndex, 1);

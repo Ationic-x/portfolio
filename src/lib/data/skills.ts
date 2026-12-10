@@ -28,8 +28,6 @@ const fixedItems = {
 	tools: ['Docker', 'Poedit', 'MySQL', 'MongoDB']
 };
 
-// History, newest first. The date is ISO and may stop at the month or the year
-// ('2025-11-07', '2025-11', '2025'); the text is skills.history.<id> in skills.po.
 const history = [
 	{ id: 'millarecs', date: '2025-11-07' },
 	{ id: 'alandalus', date: '2024-09-16' },
