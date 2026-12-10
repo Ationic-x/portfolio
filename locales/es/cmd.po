@@ -7,6 +7,10 @@ msgctxt "cmd.banner1"
 msgid "atOS [Version 0.9.0.2026]"
 msgstr "atOS [Versión 0.9.0.2026]"
 
+msgctxt "cmd.bannerCopyright"
+msgid "(c) atOS Corporation. All rights reserved."
+msgstr "(c) atOS Corporation. Todos los derechos reservados."
+
 msgctxt "cmd.helpIntro1"
 msgid "For more information on a specific command, type HELP"
 msgstr "Para obtener más información sobre un comando específico, escriba HELP"
@@ -207,6 +211,10 @@ msgctxt "cmd.pathNotFound"
 msgid "The system cannot find the path specified."
 msgstr "El sistema no puede encontrar la ruta especificada."
 
+msgctxt "cmd.unknown"
+msgid "'{cmd}' is not recognized as an internal or external command, operable program or batch file."
+msgstr "'{cmd}' no se reconoce como un comando interno o externo, programa o archivo por lotes ejecutable."
+
 msgctxt "cmd.echoState"
 msgid "ECHO is {state}."
 msgstr "ECHO está {state}."
@@ -238,6 +246,22 @@ msgstr "{n} archivo(s)"
 msgctxt "cmd.dirs"
 msgid "{n} dir(s)"
 msgstr "{n} dir(s)"
+
+msgctxt "cmd.fsDesktop"
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgctxt "cmd.fsDocuments"
+msgid "Documents"
+msgstr "Documentos"
+
+msgctxt "cmd.fsPictures"
+msgid "Pictures"
+msgstr "Imágenes"
+
+msgctxt "cmd.fsProgramFiles"
+msgid "Program Files"
+msgstr "Archivos de programa"
 
 msgctxt "cmd.accessDenied"
 msgid "Access denied."

@@ -117,7 +117,7 @@ const blueprints: Blueprint[] = [
 		type: 'other',
 		status: 'released',
 		tech: ['Photoshop'],
-		shots: ['cover.jpg', 'a2.png', 'o1.png'],
+		shots: ['cover.jpg', 'o1.png', 'a2.png'],
 		hrefs: []
 	},
 	{

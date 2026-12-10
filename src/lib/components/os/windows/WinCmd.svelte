@@ -8,6 +8,8 @@
 	const text = (key: string) => String(cmdStrings[key]);
 	const textFormat = (key: string, value: unknown) => String((cmdStrings[key] as (arg: unknown) => string)(value));
 
+	const locale = $derived(i18n.lang === 'es' ? 'es-ES' : 'en-GB');
+
 	// Fake file system of the CMD
 	interface FsDir {
 		type: 'dir';
@@ -50,58 +52,63 @@
 		exit: 'helpDetailEXIT'
 	};
 
-	const FS: FsDir = {
-		type: 'dir',
-		children: {
-			c: {
-				type: 'dir',
-				children: {
-					Users: {
-						type: 'dir',
-						children: {
-							Ationic: {
-								type: 'dir',
-								children: {
-									README: {
-										type: 'file',
-										content: text('readme')
-									},
-									'about': {
-										type: 'file',
-										content: text('aboutMe')
-									},
-									Documentos: { type: 'dir', children: {} },
-									'Imágenes': { type: 'dir', children: {} },
-									// VIRTUAL folder: caminar() intercepts it and returns the real desktop
-									Escritorio: { type: 'dir', children: {} }
-								}
-							},
-							Public: { type: 'dir', children: {} }
-						}
-					},
-					atOS: {
-						type: 'dir',
-						children: {
-							System32: {
-								type: 'dir',
-								children: {
-									'at-os.dll': { type: 'file', content: '01101000 01101111 01101100 01100001' }
+	/** The fake FS; folder names follow the system language (cmd.fs* keys). */
+	function buildFs(): FsDir {
+		return {
+			type: 'dir',
+			children: {
+				c: {
+					type: 'dir',
+					children: {
+						Users: {
+							type: 'dir',
+							children: {
+								Ationic: {
+									type: 'dir',
+									children: {
+										README: {
+											type: 'file',
+											content: text('readme')
+										},
+										'about': {
+											type: 'file',
+											content: text('aboutMe')
+										},
+										[text('fsDocuments')]: { type: 'dir', children: {} },
+										[text('fsPictures')]: { type: 'dir', children: {} },
+										// VIRTUAL folder: caminar() intercepts it and returns the real desktop
+										[text('fsDesktop')]: { type: 'dir', children: {} }
+									}
+								},
+								Public: { type: 'dir', children: {} }
+							}
+						},
+						atOS: {
+							type: 'dir',
+							children: {
+								System32: {
+									type: 'dir',
+									children: {
+										'at-os.dll': { type: 'file', content: '01101000 01101111 01101100 01100001' }
+									}
 								}
 							}
-						}
-					},
-					'Archivos de programa': {
-						type: 'dir',
-						children: {
-							paint: { type: 'dir', children: {} },
-							cmd: { type: 'dir', children: {} },
-							arcade: { type: 'dir', children: {} }
+						},
+						[text('fsProgramFiles')]: {
+							type: 'dir',
+							children: {
+								paint: { type: 'dir', children: {} },
+								cmd: { type: 'dir', children: {} },
+								arcade: { type: 'dir', children: {} }
+							}
 						}
 					}
 				}
 			}
-		}
-	};
+		};
+	}
+
+	const FS = $derived(buildFs());
 
 	let cwd = $state<string[]>(['C:', 'Users', 'Ationic']);
 
@@ -121,7 +128,7 @@
 			cwd[0] !== 'C:' ||
 			cwd[1].toLowerCase() !== 'users' ||
 			cwd[2] !== 'Ationic' ||
-			cwd[3].toLowerCase() !== 'escritorio'
+			cwd[3].toLowerCase() !== text('fsDesktop').toLowerCase()
 		) {
 			return null;
 		}
@@ -207,9 +214,9 @@
 			// the drive may come capitalized ('C:' from the cwd): i flag
 			const esUnidad = /^[a-z]:$/i.test(raw);
 			const part = esUnidad ? 'C:' : raw;
-			if (canon.join('/').toLowerCase() === 'c:/users/ationic' && part.toLowerCase() === 'escritorio') {
+			if (canon.join('/').toLowerCase() === 'c:/users/ationic' && part.toLowerCase() === text('fsDesktop').toLowerCase()) {
 				node = nodoCarpeta(null);
-				canon.push('Escritorio');
+				canon.push(text('fsDesktop'));
 				continue;
 			}
 			// the drive is looked up without the colon
@@ -263,8 +270,8 @@
 	const prompt = $derived(cwd.join('\\') + '>');
 
 	let lines = $state<string[]>([
-		'atOS [Versión 0.9.0.2026]',
-		'(c) atOS Corporation. Todos los derechos reservados.',
+		text('banner1'),
+		text('bannerCopyright'),
 		''
 	]);
 	let input = $state('');
@@ -349,7 +356,7 @@
 			case 'dir': {
 				const dir = nodeAt(cwd);
 				if (!dir) break;
-				const fecha = new Date().toLocaleDateString('es-ES');
+				const fecha = new Date().toLocaleDateString(locale);
 				if (flags.includes('/b')) {
 					for (const name of Object.keys(dir.children)) push(name);
 					break;
@@ -677,14 +684,14 @@
 				push(
 					textFormat(
 						'dateOutput',
-						new Date().toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+						new Date().toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
 					),
 					''
 				);
 				break;
 			case 'time':
 				push(
-					textFormat('timeOutput', new Date().toLocaleTimeString('es-ES')),
+					textFormat('timeOutput', new Date().toLocaleTimeString(locale)),
 					''
 				);
 				break;
@@ -708,10 +715,7 @@
 				desktop.close('cmd');
 				break;
 			default:
-				push(
-					`'${parts[0]}' no se reconoce como un comando interno o externo, programa o archivo por lotes ejecutable.`,
-					''
-				);
+				push(textFormat('unknown', parts[0]), '');
 		}
 	}
 
@@ -743,6 +747,12 @@
 	// keep the last line always in view
 	$effect(() => {
 		if (bodyEl) bodyEl.scrollTop = bodyEl.scrollHeight;
+	});
+
+	// lang drives the FS names: reset home so cwd never points at a renamed folder
+	$effect(() => {
+		void i18n.lang;
+		cwd = ['C:', 'Users', 'Ationic'];
 	});
 
 	function focusInput() {
